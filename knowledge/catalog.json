@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-29",
   "mode": "karpathy-llm-wiki",
   "schema": "knowledge/CLAUDE.md",
   "categories": {
@@ -8328,6 +8328,150 @@
       "canonicalSourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700341.pdf",
       "contentSha256": "2c41b6f244781e03208fa0f3fab1f0780989a02790cf8e172544f3d815880da3",
       "isMirror": true
+    },
+    {
+      "id": "p176",
+      "title": "PD CARYSIL 040724",
+      "originalTitle": "PD CARYSIL 040724",
+      "author": "nsearchives.nseindia.com",
+      "publisher": "nsearchives.nseindia.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-11-29",
+      "description": "PD CARYSIL 040724 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-nsearchives-nseindia-com-pd-carysil-040724.md",
+      "rawFile": "./knowledge/raw/nsearchives-nseindia-com-pd-carysil-040724.pdf",
+      "fileName": "nsearchives-nseindia-com-pd-carysil-040724.pdf",
+      "fileSize": "17495381 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "nsearchives.nseindia.com"
+      ],
+      "originalUrl": "https://nsearchives.nseindia.com/content/equities/PD_CARYSIL_040724.pdf"
+    },
+    {
+      "id": "p177",
+      "title": "ACRYSIL 03092026113928 Intimation03092026",
+      "originalTitle": "ACRYSIL 03092026113928 Intimation03092026",
+      "author": "nsearchives.nseindia.com",
+      "publisher": "nsearchives.nseindia.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-11-29",
+      "description": "ACRYSIL 03092026113928 Intimation03092026 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-nsearchives-nseindia-com-acrysil-03092026113928-intimation03092026.md",
+      "rawFile": "./knowledge/raw/nsearchives-nseindia-com-acrysil-03092026113928-intimation03092026.pdf",
+      "fileName": "nsearchives-nseindia-com-acrysil-03092026113928-intimation03092026.pdf",
+      "fileSize": "643210 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "nsearchives.nseindia.com"
+      ],
+      "originalUrl": "https://nsearchives.nseindia.com/corporate/ACRYSIL_03092026113928_Intimation03092026.pdf"
+    },
+    {
+      "id": "p178",
+      "title": "ACRYSIL 04112026141200 Outcome04112026",
+      "originalTitle": "ACRYSIL 04112026141200 Outcome04112026",
+      "author": "nsearchives.nseindia.com",
+      "publisher": "nsearchives.nseindia.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-11-29",
+      "description": "ACRYSIL 04112026141200 Outcome04112026 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-nsearchives-nseindia-com-acrysil-04112026141200-outcome04112026.md",
+      "rawFile": "./knowledge/raw/nsearchives-nseindia-com-acrysil-04112026141200-outcome04112026.pdf",
+      "fileName": "nsearchives-nseindia-com-acrysil-04112026141200-outcome04112026.pdf",
+      "fileSize": "2899427 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "nsearchives.nseindia.com"
+      ],
+      "originalUrl": "https://nsearchives.nseindia.com/corporate/ACRYSIL_04112026141200_Outcome04112026.pdf"
+    },
+    {
+      "id": "p179",
+      "title": "ACRYSIL 27112026220309 Intimation271126",
+      "originalTitle": "ACRYSIL 27112026220309 Intimation271126",
+      "author": "nsearchives.nseindia.in",
+      "publisher": "nsearchives.nseindia.in",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-11-29",
+      "description": "ACRYSIL 27112026220309 Intimation271126 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-nsearchives-nseindia-in-acrysil-27112026220309-intimation271126.md",
+      "rawFile": "./knowledge/raw/nsearchives-nseindia-in-acrysil-27112026220309-intimation271126.pdf",
+      "fileName": "nsearchives-nseindia-in-acrysil-27112026220309-intimation271126.pdf",
+      "fileSize": "545749 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "nsearchives.nseindia.in"
+      ],
+      "originalUrl": "https://nsearchives.nseindia.in/corporate/ACRYSIL_27112026220309_Intimation271126.pdf"
+    },
+    {
+      "id": "p180",
+      "title": "688568 20261128 D8CD",
+      "originalTitle": "688568 20261128 D8CD",
+      "author": "static.sse.com.cn",
+      "publisher": "static.sse.com.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-11-29",
+      "description": "688568 20261128 D8CD 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-static-sse-com-cn-688568-20261128-d8cd.md",
+      "rawFile": "",
+      "fileName": "static-sse-com-cn-688568-20261128-d8cd.pdf",
+      "fileSize": "download pending",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "static.sse.com.cn"
+      ],
+      "originalUrl": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-28/688568_20261128_D8CD.pdf"
+    },
+    {
+      "id": "p181",
+      "title": "humancapitalreport2026 en",
+      "originalTitle": "humancapitalreport2026 en",
+      "author": "calbee.co.jp",
+      "publisher": "calbee.co.jp",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-11-29",
+      "description": "humancapitalreport2026 en 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-calbee-co-jp-humancapitalreport2026-en.md",
+      "rawFile": "./knowledge/raw/calbee-co-jp-humancapitalreport2026-en.pdf",
+      "fileName": "calbee-co-jp-humancapitalreport2026-en.pdf",
+      "fileSize": "3577654 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "calbee.co.jp"
+      ],
+      "originalUrl": "https://www.calbee.co.jp/en/ir/pdf/2026/humancapitalreport2026_en.pdf"
     }
   ]
 }

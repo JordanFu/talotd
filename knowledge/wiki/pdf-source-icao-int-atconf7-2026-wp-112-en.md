@@ -47,3 +47,5 @@ status: 公开正文已读，本地下载待重试，未核最终采纳
 
 - `daily/2026-11-28.md:131`：四页会议工作文件
 - `daily-report/2026-11-28.md:40`：四页工作文件
+- `specials/ai-org-talent-mechanism/2026-11-28/01-flat-organization.md:26`：ICAO 工作文件
+- `specials/ai-org-talent-mechanism/2026-11-28/01-flat-organization.md:86`：ICAO 工作文件

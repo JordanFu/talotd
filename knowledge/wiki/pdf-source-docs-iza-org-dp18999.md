@@ -54,3 +54,5 @@ status: 已下载，已核读指定范围，完整精读状态另列
 - `specials/ai-org-talent-mechanism/2026-11-27/03-job-family-career-architecture.md:38`：IZA 讨论论文
 - `specials/ai-org-talent-mechanism/2026-11-27/03-job-family-career-architecture.md:85`：IZA 讨论论文 DP18999
 - `specials/ai-org-talent-mechanism/2026-11-27/research-audit.md:16`：IZA 原件
+- `specials/ai-org-talent-mechanism/2026-11-28/02-talent-density.md:23`：IZA 18999
+- `specials/ai-org-talent-mechanism/2026-11-28/02-talent-density.md:80`：IZA 工作论文第 18999 号

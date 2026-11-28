@@ -48,3 +48,8 @@ status: 已下载，已核读指定范围，非全部精读
 
 - `daily/2026-11-28.md:63`：正式开放期刊PDF，数据与识别
 - `daily-report/2026-11-28.md:40`：51页期刊原件
+- `specials/ai-org-talent-mechanism/2026-11-28/00-overview.md:16`：Minni 正式期刊文
+- `specials/ai-org-talent-mechanism/2026-11-28/02-talent-density.md:79`：Virginia Minni正式期刊版 PDF
+- `specials/ai-org-talent-mechanism/2026-11-28/04-promotion-system.md:35`：Minni 研究
+- `specials/ai-org-talent-mechanism/2026-11-28/04-promotion-system.md:78`：Virginia Minni｜Making the Invisible Hand Visible
+- `specials/ai-org-talent-mechanism/2026-11-28/research-audit.md:16`：Minni 期刊原件
