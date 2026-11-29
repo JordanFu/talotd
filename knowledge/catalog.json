@@ -8403,17 +8403,17 @@
     },
     {
       "id": "p179",
-      "title": "ACRYSIL 27112026220309 Intimation271126",
-      "originalTitle": "ACRYSIL 27112026220309 Intimation271126",
-      "author": "nsearchives.nseindia.in",
-      "publisher": "nsearchives.nseindia.in",
-      "sourceType": "media",
+      "title": "Carysil：汇报变化与高级管理人员披露分类",
+      "originalTitle": "Intimation of change in Senior Management Personnel",
+      "author": "Carysil Limited、印度国家证券交易所",
+      "publisher": "Carysil Limited、印度国家证券交易所",
+      "sourceType": "company-primary",
       "topics": [
         "AI组织设计"
       ],
-      "date": "",
+      "date": "2026-11-27",
       "uploadDate": "2026-11-29",
-      "description": "ACRYSIL 27112026220309 Intimation271126 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "岗位图谱应分别记工作职责、汇报关系与对外披露身份，不能把一个分类的退出翻译成离职或降级。 证据L2限材料事实；两页原件及附件完整阅读。",
       "summaryFile": "./knowledge/wiki/pdf-source-nsearchives-nseindia-in-acrysil-27112026220309-intimation271126.md",
       "rawFile": "./knowledge/raw/nsearchives-nseindia-in-acrysil-27112026220309-intimation271126.pdf",
       "fileName": "nsearchives-nseindia-in-acrysil-27112026220309-intimation271126.pdf",
@@ -8472,6 +8472,54 @@
         "calbee.co.jp"
       ],
       "originalUrl": "https://www.calbee.co.jp/en/ir/pdf/2026/humancapitalreport2026_en.pdf"
+    },
+    {
+      "id": "p182",
+      "title": "Espresa：福利取得成本与参与的客户数据",
+      "originalTitle": "2027 Lifestyle Spending Account Benchmark and Trends Report",
+      "author": "Espresa",
+      "publisher": "Espresa",
+      "sourceType": "industry",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "首发日未核（2027版，2025—2026年数据）",
+      "uploadDate": "2026-11-29",
+      "description": "员工没有使用福利，可能是取得过程麻烦，而不只是额度低或需求不足。 证据L2限材料事实；第2—3、6、40—43页；不是56页全文精读。",
+      "summaryFile": "./knowledge/wiki/pdf-source-espresa-com-2027-lifestyle-spending-account-lsa-benchmark-and-trends-report.md",
+      "rawFile": "./knowledge/raw/espresa-com-2027-lifestyle-spending-account-lsa-benchmark-and-trends-report.pdf",
+      "fileName": "espresa-com-2027-lifestyle-spending-account-lsa-benchmark-and-trends-report.pdf",
+      "fileSize": "8478889 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "espresa.com"
+      ],
+      "originalUrl": "https://www.espresa.com/wp-content/uploads/2027-Lifestyle-Spending-Account-LSA-Benchmark-and-Trends-Report.pdf"
+    },
+    {
+      "id": "p183",
+      "title": "纽约联储：到了办公室仍远程协作",
+      "originalTitle": "Remote Work from the Office",
+      "author": "Natalia Emanuel、Emma Harrington、纽约联储",
+      "publisher": "Natalia Emanuel、Emma Harrington、纽约联储",
+      "sourceType": "academic",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "2026-10",
+      "uploadDate": "2026-11-29",
+      "description": "需要同地工作的究竟是哪项任务、哪些同事，比统计每人到岗几天更接近协作问题。 证据L2限材料事实；摘要、数据、测量及主要解释相关页；不是29页逐页精读。",
+      "summaryFile": "./knowledge/wiki/pdf-source-newyorkfed-org-sr1211.md",
+      "rawFile": "./knowledge/raw/newyorkfed-org-sr1211.pdf",
+      "fileName": "newyorkfed-org-sr1211.pdf",
+      "fileSize": "873580 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "Natalia Emanuel、Emma Harrington、纽约联储"
+      ],
+      "originalUrl": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1211.pdf"
     }
   ]
 }
