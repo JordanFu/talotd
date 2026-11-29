@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "mode": "karpathy-llm-wiki",
   "schema": "knowledge/CLAUDE.md",
   "categories": {
@@ -8520,6 +8520,128 @@
         "Natalia Emanuel、Emma Harrington、纽约联储"
       ],
       "originalUrl": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1211.pdf"
+    },
+    {
+      "id": "p184",
+      "title": "4594633",
+      "originalTitle": "4594633",
+      "author": "dgstb.dg.gov.cn",
+      "publisher": "dgstb.dg.gov.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-11-30",
+      "description": "4594633 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-dgstb-dg-gov-cn-4594633.md",
+      "rawFile": "",
+      "fileName": "dgstb-dg-gov-cn-4594633.pdf",
+      "fileSize": "download pending",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "dgstb.dg.gov.cn"
+      ],
+      "originalUrl": "https://dgstb.dg.gov.cn/attachment/0/442/442386/4594633.pdf"
+    },
+    {
+      "id": "p185",
+      "title": "FINPIPE2 28112026183415 Outcome",
+      "originalTitle": "FINPIPE2 28112026183415 Outcome",
+      "author": "nsearchives.nseindia.com",
+      "publisher": "nsearchives.nseindia.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-11-30",
+      "description": "FINPIPE2 28112026183415 Outcome 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-nsearchives-nseindia-com-finpipe2-28112026183415-outcome.md",
+      "rawFile": "./knowledge/raw/nsearchives-nseindia-com-finpipe2-28112026183415-outcome.pdf",
+      "fileName": "nsearchives-nseindia-com-finpipe2-28112026183415-outcome.pdf",
+      "fileSize": "275970 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "nsearchives.nseindia.com"
+      ],
+      "originalUrl": "https://nsearchives.nseindia.com/corporate/FINPIPE2_28112026183415_Outcome.pdf"
+    },
+    {
+      "id": "p186",
+      "title": "TATAMOTORSSJS 28112026184334 NSEBSEPotsalBallot",
+      "originalTitle": "TATAMOTORSSJS 28112026184334 NSEBSEPotsalBallot",
+      "author": "nsearchives.nseindia.com",
+      "publisher": "nsearchives.nseindia.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-11-30",
+      "description": "TATAMOTORSSJS 28112026184334 NSEBSEPotsalBallot 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-nsearchives-nseindia-com-tatamotorssjs-28112026184334-nsebsepotsalballot.md",
+      "rawFile": "./knowledge/raw/nsearchives-nseindia-com-tatamotorssjs-28112026184334-nsebsepotsalballot.pdf",
+      "fileName": "nsearchives-nseindia-com-tatamotorssjs-28112026184334-nsebsepotsalballot.pdf",
+      "fileSize": "751085 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "nsearchives.nseindia.com"
+      ],
+      "originalUrl": "https://nsearchives.nseindia.com/corporate/TATAMOTORSSJS_28112026184334_NSEBSEPotsalBallot.pdf"
+    },
+    {
+      "id": "p187",
+      "title": "TML2 28112026180102 Final BSENSE Letter Notice 1",
+      "originalTitle": "TML2 28112026180102 Final BSENSE Letter Notice 1",
+      "author": "nsearchives.nseindia.in",
+      "publisher": "nsearchives.nseindia.in",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-11-30",
+      "description": "TML2 28112026180102 Final BSENSE Letter Notice 1 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-nsearchives-nseindia-in-tml2-28112026180102-final-bsense-letter-notice-1.md",
+      "rawFile": "./knowledge/raw/nsearchives-nseindia-in-tml2-28112026180102-final-bsense-letter-notice-1.pdf",
+      "fileName": "nsearchives-nseindia-in-tml2-28112026180102-final-bsense-letter-notice-1.pdf",
+      "fileSize": "4992144 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "nsearchives.nseindia.in"
+      ],
+      "originalUrl": "https://nsearchives.nseindia.in/corporate/TML2_28112026180102_Final_BSENSE_Letter_Notice_1.pdf"
+    },
+    {
+      "id": "p188",
+      "title": "W020211227626977039770",
+      "originalTitle": "W020211227626977039770",
+      "author": "mohrss.gov.cn",
+      "publisher": "mohrss.gov.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计",
+        "人才发展"
+      ],
+      "date": "",
+      "uploadDate": "2026-11-30",
+      "description": "W020211227626977039770 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计、人才发展。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-mohrss-gov-cn-w020211227626977039770.md",
+      "rawFile": "",
+      "fileName": "mohrss-gov-cn-w020211227626977039770.pdf",
+      "fileSize": "download pending",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "人才发展",
+        "mohrss.gov.cn"
+      ],
+      "originalUrl": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202112/W020211227626977039770.pdf"
     }
   ]
 }

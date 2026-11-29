@@ -48,3 +48,6 @@ status: 已下载，已核读指定范围，不将下载当作精读
 ## 被引用位置
 
 - `daily/2026-11-29.md:46`：供应商56页报告，数据口径及取得方式
+- `specials/ai-org-talent-mechanism/2026-11-29/00-overview.md:18`：Espresa 报告
+- `specials/ai-org-talent-mechanism/2026-11-29/02-talent-density.md:34`：Espresa 生活方式福利账户报告
+- `specials/ai-org-talent-mechanism/2026-11-29/02-talent-density.md:117`：Espresa｜2027 Lifestyle Spending Account Benchmark and Trends Report

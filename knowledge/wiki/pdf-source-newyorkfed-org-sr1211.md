@@ -48,3 +48,7 @@ status: 已下载，已核读指定范围，不将下载当作精读
 ## 被引用位置
 
 - `daily/2026-11-29.md:28`：纽约联储工作论文1211号
+- `specials/ai-org-talent-mechanism/2026-11-29/00-overview.md:16`：纽约联储工作论文
+- `specials/ai-org-talent-mechanism/2026-11-29/01-flat-organization.md:23`：纽约联储工作论文
+- `specials/ai-org-talent-mechanism/2026-11-29/01-flat-organization.md:78`：纽约联储工作论文 1211
+- `specials/ai-org-talent-mechanism/2026-11-29/research-audit.md:15`：纽约联储 1211
