@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-30T01:46:44.336Z",
+  "generatedAt": "2026-11-30T01:59:15.719Z",
   "module": "automation",
   "qualityStatus": "warn",
   "chains": {
     "infoFeed": {
       "qualityStatus": "warn",
-      "latestDate": "2026-11-29",
-      "latestCardCount": 11,
-      "newFactCount": 5
+      "latestDate": "2026-11-30",
+      "latestCardCount": 10,
+      "newFactCount": 3
     },
     "infoDelivery": {
       "checkedAt": "2026-11-29T21:26:04.699Z",
@@ -68,13 +68,13 @@
     "knowledgeLint": {
       "qualityStatus": "pass",
       "latestCatalogDate": "2026-11-30",
-      "reportCount": 329,
+      "reportCount": 331,
       "privatePathLeakCount": 0
     },
     "linkCheck": {
       "qualityStatus": "warn",
       "brokenCount": 0,
-      "checkedAt": "2026-11-30T01:43:21.444Z"
+      "checkedAt": "2026-11-30T01:58:15.401Z"
     },
     "githubActionsFallback": {
       "status": "pass",

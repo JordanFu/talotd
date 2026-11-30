@@ -41,6 +41,7 @@ status: 10页实施方案全文已读；决赛技术文件与实际结果未取�
 
 ## 被引用位置
 
+- `daily/2026-11-30.md:27`：官方实施方案
 - `specials/ai-org-talent-mechanism/2026-11-29/00-overview.md:13`：官方赛制
 - `specials/ai-org-talent-mechanism/2026-11-29/00-overview.md:17`：东莞官方赛制
 - `specials/ai-org-talent-mechanism/2026-11-29/02-talent-density.md:18`：东莞市科技局实施方案

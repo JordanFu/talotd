@@ -306,9 +306,9 @@
 | [FINPIPE2 28112026183415 Outcome](wiki/pdf-source-nsearchives-nseindia-com-finpipe2-28112026183415-outcome.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 6 次 |
 | [GENUSPOWER 21112026190617 ESAR Grant](wiki/pdf-source-nsearchives-nseindia-com-genuspower-21112026190617-esar-grant.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 6 次 |
 | [PAYTM 22082026104603 SEDisclosureDispatchofLettertoShareholders](wiki/pdf-source-nsearchives-nseindia-com-paytm-22082026104603-sedisclosuredispatchoflettertoshareholders.md) | nsearchives.nseindia.com | AI组织设计、绩效管理 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
-| [TATAMOTORSSJS 28112026184334 NSEBSEPotsalBallot](wiki/pdf-source-nsearchives-nseindia-com-tatamotorssjs-28112026184334-nsebsepotsalballot.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 7 次 |
+| [Tata乘用车：流动与绩效权益延续条件](wiki/pdf-source-nsearchives-nseindia-com-tatamotorssjs-28112026184334-nsebsepotsalballot.md) | Tata Motors Passenger Vehicles Limited | AI组织设计 | 首页、资格、归属与调动相关条款（含第14—16页）；非21页全文精读。 | 已下载；已核指定范围，非全文精读 |
 | [Carysil：汇报变化与高级管理人员披露分类](wiki/pdf-source-nsearchives-nseindia-in-acrysil-27112026220309-intimation271126.md) | Carysil Limited、印度国家证券交易所 | AI组织设计 | Carysil调整汇报与披露分类，两名负责人并非离职 | 已下载；已读指定范围，非效果验证 |
-| [TML2 28112026180102 Final BSENSE Letter Notice 1](wiki/pdf-source-nsearchives-nseindia-in-tml2-28112026180102-final-bsense-letter-notice-1.md) | nsearchives.nseindia.in | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
+| [Tata商用车：不同法人资格与独立激励计划](wiki/pdf-source-nsearchives-nseindia-in-tml2-28112026180102-final-bsense-letter-notice-1.md) | Tata Motors Limited | AI组织设计 | 首页、拟决议、资格及相关处置页（含第17、20页）；非103页全文精读。 | 已下载；已核指定范围，非全文精读 |
 | [NIST.AI.800 2.ipd](wiki/pdf-source-nvlpubs-nist-gov-nist-ai-800-2-ipd.md) | nvlpubs.nist.gov | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [complaint oai cyber](wiki/pdf-source-oag-ca-gov-complaint-oai-cyber.md) | oag.ca.gov | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [ccc89881 22bc 45fd 9550 c4c4faaace84](wiki/pdf-source-paper-people-com-cn-ccc89881-22bc-45fd-9550-c4c4faaace84.md) | paper.people.com.cn | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
@@ -413,6 +413,8 @@
 | [2026072000261](wiki/pdf-source-www1-hkexnews-hk-2026072000261.md) | www1.hkexnews.hk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [2026111600419 c](wiki/pdf-source-www1-hkexnews-hk-2026111600419-c.md) | www1.hkexnews.hk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 11 次 |
 | [美团2026年第三季度业绩公告：同内容镜像，未精读](wiki/pdf-source-www1-hkexnews-hk-2026112700341.md) | 美团、香港交易所 | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
+| [ST中珠：员工持股草案中的公司原因退出](wiki/pdf-source-file-finance-sina-com-cn-12728450.md) | 中珠医疗控股股份有限公司 | AI组织设计 | 先读同源HTML出资、解锁及处置，下载成功后补核PDF第1—3、29—30页风险与退出；非34页全文精读。 | 已下载；已核指定范围，非全文精读 |
+| [保险业带病工作干预：2025预印本与正式摘要不可混用](wiki/pdf-source-assets-eu-researchsquare-com-7fcec35b-145c-48ad-a4b8-061a1ca3ea3e.md) | Christoph Golz等、Research Square | AI组织设计 | 预印本设计、课程开发、测量及结果；正式版仅发表页摘要、资助与伦理说明，正式完整方法及PDF未取得。 | 已下载；已核指定范围，非全文精读 |
 <!-- PDF_AUTO_INDEX_END -->
 
 ## 操作日志

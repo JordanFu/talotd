@@ -51,7 +51,7 @@ DWN.jsp 已作为日报/周报 PDF 证据源入库，当前需要完成结构化
 
 ## 被引用位置
 
-- `specials/ai-org-talent-mechanism/2026-09-23/01-flat-organization.md:219`：韩国国土交通部｜Korail 五家子公司整合为三家公司方案 PDF
+- `specials/ai-org-talent-mechanism/2026-09-23/03-job-family-career-architecture.md:199`：韩国国土交通部｜Korail 五家子公司整合为三家方案
 
 ## 后续精读任务
 

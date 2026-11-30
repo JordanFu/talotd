@@ -8616,17 +8616,17 @@
     },
     {
       "id": "p186",
-      "title": "TATAMOTORSSJS 28112026184334 NSEBSEPotsalBallot",
-      "originalTitle": "TATAMOTORSSJS 28112026184334 NSEBSEPotsalBallot",
-      "author": "nsearchives.nseindia.com",
-      "publisher": "nsearchives.nseindia.com",
-      "sourceType": "media",
+      "title": "Tata乘用车：流动与绩效权益延续条件",
+      "originalTitle": "Tata乘用车：流动与绩效权益延续条件",
+      "author": "Tata Motors Passenger Vehicles Limited",
+      "publisher": "Tata Motors Passenger Vehicles Limited",
+      "sourceType": "company-primary",
       "topics": [
         "AI组织设计"
       ],
-      "date": "",
+      "date": "2026-11-28",
       "uploadDate": "2026-11-30",
-      "description": "TATAMOTORSSJS 28112026184334 NSEBSEPotsalBallot 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "解释内部流动时，把接收法人、任职连续和权益归属一起说明，不能只说仍在同一集团。 阅读：首页、资格、归属与调动相关条款（含第14—16页）；非21页全文精读。 不作为实际员工收益验证。",
       "summaryFile": "./knowledge/wiki/pdf-source-nsearchives-nseindia-com-tatamotorssjs-28112026184334-nsebsepotsalballot.md",
       "rawFile": "./knowledge/raw/nsearchives-nseindia-com-tatamotorssjs-28112026184334-nsebsepotsalballot.pdf",
       "fileName": "nsearchives-nseindia-com-tatamotorssjs-28112026184334-nsebsepotsalballot.pdf",
@@ -8640,17 +8640,17 @@
     },
     {
       "id": "p187",
-      "title": "TML2 28112026180102 Final BSENSE Letter Notice 1",
-      "originalTitle": "TML2 28112026180102 Final BSENSE Letter Notice 1",
-      "author": "nsearchives.nseindia.in",
-      "publisher": "nsearchives.nseindia.in",
-      "sourceType": "media",
+      "title": "Tata商用车：不同法人资格与独立激励计划",
+      "originalTitle": "Tata商用车：不同法人资格与独立激励计划",
+      "author": "Tata Motors Limited",
+      "publisher": "Tata Motors Limited",
+      "sourceType": "company-primary",
       "topics": [
         "AI组织设计"
       ],
-      "date": "",
+      "date": "2026-11-28发送；通知落款2026-10-31",
       "uploadDate": "2026-11-30",
-      "description": "TML2 28112026180102 Final BSENSE Letter Notice 1 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "解释内部流动时，把接收法人、任职连续和权益归属一起说明，不能只说仍在同一集团。 阅读：首页、拟决议、资格及相关处置页（含第17、20页）；非103页全文精读。 不作为实际员工收益验证。",
       "summaryFile": "./knowledge/wiki/pdf-source-nsearchives-nseindia-in-tml2-28112026180102-final-bsense-letter-notice-1.md",
       "rawFile": "./knowledge/raw/nsearchives-nseindia-in-tml2-28112026180102-final-bsense-letter-notice-1.pdf",
       "fileName": "nsearchives-nseindia-in-tml2-28112026180102-final-bsense-letter-notice-1.pdf",
@@ -8687,6 +8687,54 @@
         "mohrss.gov.cn"
       ],
       "originalUrl": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202112/W020211227626977039770.pdf"
+    },
+    {
+      "id": "p189",
+      "title": "ST中珠：员工持股草案中的公司原因退出",
+      "originalTitle": "ST中珠：员工持股草案中的公司原因退出",
+      "author": "中珠医疗控股股份有限公司",
+      "publisher": "中珠医疗控股股份有限公司",
+      "sourceType": "company-primary",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "2026-11-28公告；草案落款11月",
+      "uploadDate": "2026-11-30",
+      "description": "员工是否自愿认购，与离开时是否保留增值收益，是两个需要分别解释的问题。 阅读：先读同源HTML出资、解锁及处置，下载成功后补核PDF第1—3、29—30页风险与退出；非34页全文精读。 不作为实际员工收益验证。",
+      "summaryFile": "./knowledge/wiki/pdf-source-file-finance-sina-com-cn-12728450.md",
+      "rawFile": "./knowledge/raw/file-finance-sina-com-cn-12728450.pdf",
+      "fileName": "file-finance-sina-com-cn-12728450.pdf",
+      "fileSize": "268809 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "file.finance.sina.com.cn"
+      ],
+      "originalUrl": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2026/2026-11/2026-11-28/12728450.PDF"
+    },
+    {
+      "id": "p190",
+      "title": "保险业带病工作干预：2025预印本与正式摘要不可混用",
+      "originalTitle": "保险业带病工作干预：2025预印本与正式摘要不可混用",
+      "author": "Christoph Golz等、Research Square",
+      "publisher": "Christoph Golz等、Research Square",
+      "sourceType": "academic",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "2025-07-30预印本v1",
+      "uploadDate": "2026-11-30",
+      "description": "课程前后评分变好，不等于主管行为、工作积压和替班负担也改善。 阅读：预印本设计、课程开发、测量及结果；正式版仅发表页摘要、资助与伦理说明，正式完整方法及PDF未取得。 不作为实际员工收益验证。",
+      "summaryFile": "./knowledge/wiki/pdf-source-assets-eu-researchsquare-com-7fcec35b-145c-48ad-a4b8-061a1ca3ea3e.md",
+      "rawFile": "./knowledge/raw/assets-eu-researchsquare-com-7fcec35b-145c-48ad-a4b8-061a1ca3ea3e.pdf",
+      "fileName": "assets-eu-researchsquare-com-7fcec35b-145c-48ad-a4b8-061a1ca3ea3e.pdf",
+      "fileSize": "1049661 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "assets-eu.researchsquare.com"
+      ],
+      "originalUrl": "https://assets-eu.researchsquare.com/files/rs-6975318/v1/7fcec35b-145c-48ad-a4b8-061a1ca3ea3e.pdf?c=1753865858"
     }
   ]
 }

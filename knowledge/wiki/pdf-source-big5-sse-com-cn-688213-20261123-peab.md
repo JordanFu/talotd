@@ -42,7 +42,7 @@ status: 5页公告全文已读；未回溯完整激励计划与个人兑现
 
 - `specials/ai-org-talent-mechanism/2026-11-23/00-overview.md:23`：思特威公司公告
 - `specials/ai-org-talent-mechanism/2026-11-23/00-overview.md:171`：思特威上交所公告
-- `specials/ai-org-talent-mechanism/2026-11-23/02-talent-density.md:300`：上交所 PDF
+- `specials/ai-org-talent-mechanism/2026-11-23/02-talent-density.md:300`：上交所 PDF：
 - `specials/ai-org-talent-mechanism/2026-11-23/04-promotion-system.md:24`：思特威公司公告
 - `specials/ai-org-talent-mechanism/2026-11-23/04-promotion-system.md:236`：思特威上交所公告
 - `specials/ai-org-talent-mechanism/2026-11-23/information-candidates.md:16`：上交所公告 PDF

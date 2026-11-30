@@ -1,56 +1,53 @@
 ---
-title: TATAMOTORSSJS 28112026184334 NSEBSEPotsalBallot
-source: nsearchives.nseindia.com
-date: 待核验
+title: Tata乘用车：流动与绩效权益延续条件
+source: Tata Motors Passenger Vehicles Limited
+date: 2026-11-28
 ingested: 2026-11-30
 sourceFile: ../raw/nsearchives-nseindia-com-tatamotorssjs-28112026184334-nsebsepotsalballot.pdf
 sourceUrl: https://nsearchives.nseindia.com/corporate/TATAMOTORSSJS_28112026184334_NSEBSEPotsalBallot.pdf
-tags: [AI组织设计]
-status: 已下载原始PDF，已生成结构化初筛卡片
+tags: [AI组织设计, 证据边界]
+status: 已下载，已读指定范围，非全文精读
 ---
 
-# TATAMOTORSSJS 28112026184334 NSEBSEPotsalBallot
+# Tata乘用车：流动与绩效权益延续条件
 
 ## 一句话判断
 
-TATAMOTORSSJS 28112026184334 NSEBSEPotsalBallot 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。
+解释内部流动时，把接收法人、任职连续和权益归属一起说明，不能只说仍在同一集团。
 
 ## 入库状态
 
-- **来源机构**：nsearchives.nseindia.com
-- **来源类型**：media
+- **来源机构**：Tata Motors Passenger Vehicles Limited
+- **来源类型**：company-primary
 - **原文 URL**：https://nsearchives.nseindia.com/corporate/TATAMOTORSSJS_28112026184334_NSEBSEPotsalBallot.pdf
 - **原始文件**：`knowledge/raw/nsearchives-nseindia-com-tatamotorssjs-28112026184334-nsebsepotsalballot.pdf`
-- **入库日期**：2026-11-30
-- **证据层级**：线索层优先；未完成精读前不进入结论层。
+- **日期口径**：2026-11-28
+- **证据层级**：L2，限已核范围，来源可信度不等于机制有效。
+- **实际阅读**：首页、资格、归属与调动相关条款（含第14—16页）；非21页全文精读。
+- **重试状态**：本地原件可用，无待重试；阅读范围另记。
+- **文件校验**：751085字节，21页，无内嵌脚本、未加密；SHA-256为`028ca3be196535448dac7171715ba1f02af0c66139655da4769eb62dec0c6c77`。
 
-## 核心内容
+## 核心内容与限制
 
-- 当前已完成来源、引用位置和原文状态建档，避免证据散落在日报正文。
-- 尚未完成报告级摘要、关键数据口径和可复用框架抽取。
-- 需要判断它支撑的是组织设计、岗位族群、职级序列、薪酬激励，还是仅作为行业背景。
+乘用车通知对本公司与全资子公司间调动，按雇佣未中断延续；调往其他指定实体则按任职期间比例处理。计划还把公司及个人绩效、归属、行权分开。商用车另案请求扩展至非上市子公司及两个指名实体，并非一切关联企业均有资格。
 
-## 你需要关注
+只是新发送通知及提案，不证明已实际开票、获批、授予、归属或留才。乘用车读首页及资格、归属、调动条款；商用车读首页、拟决议及资格相关页，非103页精读。额度不是人数；印度个案条款不能直接作为本组织法律规则。
 
-- 先确认发布日期、样本口径、行业范围和是否为一手材料。
-- 区分可形成结论的事实、只能作为 Context 的专家观点，以及仍需追踪的单点线索。
-- 如果报告只提供宏观背景，不应强行写入岗位/薪酬改革结论。
+## 对OD与HR的使用
 
-## 与近期研究主题的相关性
+流动与薪酬负责人可在员工接受岗位前，用一页现有规则说明接收法人、工作连续、权益变化和可咨询人；核是否减少临近调动才发现的损失与重复沟通，不把集团品牌相同当待遇自动延续。
 
-| 研究主题 | 相关性 | 可怎么用 |
-|---|---|---|
-| AI 组织改革 | 待验证 | 需精读后判断是否有流程、权责、岗位或治理内容。 |
-| 岗位/职级/族群 | 待验证 | 需确认是否包含岗位结构、职业通道或管理层级变化。 |
-| 薪酬/激励 | 待验证 | 需确认是否包含薪酬带宽、技能溢价、项目激励或稀缺人才定价。 |
+## 后续核验
 
-## 对日报/周报的使用方式
+员工从哪个法人转到哪个法人，服务年限、未归属权益和行权期限怎样变化？
 
-- 先放入知识库线索层，后续按主题补充到日报/周报证据地图。
-- 精读后再决定是否拆成概念页、企业案例页或机制模板。
+## 与已有知识的关联
+
+区分资格、实际工作任务、任职连续、收益取得和正式人事决定。不同发行人、研究版本与员工选择不能合并，旧标准也不自动成为企业职级。
 
 ## 被引用位置
 
+- `daily/2026-11-30.md:10`：乘用车21页通知，相关资格及归属条款
 - `specials/ai-org-talent-mechanism/2026-11-29/00-overview.md:14`：乘用车 NSE 原件
 - `specials/ai-org-talent-mechanism/2026-11-29/02-talent-density.md:20`：印度国家证券交易所原件
 - `specials/ai-org-talent-mechanism/2026-11-29/02-talent-density.md:115`：Tata Motors Passenger Vehicles｜NSE 股东表决通知
@@ -58,16 +55,3 @@ TATAMOTORSSJS 28112026184334 NSEBSEPotsalBallot 已作为日报/周报 PDF 证�
 - `specials/ai-org-talent-mechanism/2026-11-29/04-promotion-system.md:76`：Tata Motors Passenger Vehicles｜NSE 股东通知原件
 - `specials/ai-org-talent-mechanism/2026-11-29/information-candidates.md:8`：Tata Motors Passenger Vehicles 乘用车 NSE 原件
 - `specials/ai-org-talent-mechanism/2026-11-29/research-audit.md:12`：塔塔乘用车 PDF
-
-## 后续精读任务
-
-- 核验报告发布日期、作者/机构、样本范围和数据口径。
-- 抽取可支撑“执行层分工合并 vs 核心专家深化”的直接证据。
-- 抽取可支撑“岗位改革背后是激励资源再配置”的薪酬、技能溢价或预算配置证据。
-- 判断是否需要拆成独立概念页、企业案例页或机制模板。
-
-## 与已有知识的关联
-
-- [[AI-First 运营模型]]
-- [[技能为本的组织]]
-- [[能力-判断评估矩阵]]
