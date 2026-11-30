@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:25:02.402Z",
+  "generatedAt": "2026-11-30T01:35:43.465Z",
   "module": "topic-projects",
   "project": {
     "id": "ai-org-talent-mechanism",
@@ -10006,9 +10006,9 @@
   ],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-11-29T21:26:04.654Z",
+    "checkedAt": "2026-11-30T01:43:21.444Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6135,
+    "firstPartyChecked": 6154,
     "externalWarnings": 22,
     "brokenCount": 0,
     "publicScanBridge": [
@@ -10021,6 +10021,11 @@
         "ok": true,
         "status": 200,
         "url": "https://jordanfu.github.io/org-intelligence-info/"
+      },
+      {
+        "ok": true,
+        "status": 200,
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-11-30.html"
       }
     ]
   },

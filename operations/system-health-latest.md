@@ -1,6 +1,6 @@
 # 系统健康状态
 
-> 自动生成：2026-11-29T21:26:05.733Z
+> 自动生成：2026-11-30T01:46:44.251Z
 
 ## 一眼判断
 
@@ -35,8 +35,8 @@
 
 - Catalog 日期：2026-11-30
 - 知识源：4
-- 报告 / 知识页：328
-- 待重试 PDF：21
+- 报告 / 知识页：329
+- 待重试 PDF：19
 - 本地或私有路径泄露：0
 - 缺失 summaryFile：0
 
@@ -57,7 +57,7 @@
 
 - 一方断链数：0
 - 外部链接 warning：22
-- 公开扫描桥接：ok:200、ok:200
+- 公开扫描桥接：ok:200、ok:200、ok:200
 
 ## 质量语义
 
@@ -72,7 +72,6 @@
 - ⚠️ external link not hard-checked in Phase 1
 - ⚠️ external link not hard-checked in Phase 1
 - ⚠️ knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。
-- ⚠️ external link not hard-checked in Phase 1
 - ⚠️ 信息库交付待核验：scheduled
 - ⚠️ 信息库质量为 warn
 - ⚠️ 专题研究状态为 warn

@@ -1085,6 +1085,37 @@
       ]
     },
     {
+      "id": "local-knowledge-review-2026-11-30",
+      "title": "本地知识库定期 Review（2026-11-30）",
+      "originalTitle": "Local Knowledge Base Review 2026-11-30",
+      "author": "Codex",
+      "publisher": "OD Intelligence Center",
+      "sourceType": "internal",
+      "topics": [
+        "知识管理",
+        "AI组织设计",
+        "组织机制",
+        "人才发展",
+        "晋升",
+        "People/HR",
+        "AI fluency"
+      ],
+      "date": "2026-11-30",
+      "uploadDate": "2026-11-30",
+      "description": "本周知识库巡检报告，覆盖180个公开PDF引用、39张近期PDF卡、4张重点卡结构化补齐、仓库恢复、信息流与专题连续性、链接、生命周期、重复映射和隐私边界。",
+      "summaryFile": "./knowledge/wiki/local-knowledge-review-2026-11-30.md",
+      "fileName": "generated review report",
+      "fileSize": "wiki page",
+      "tags": [
+        "知识管理",
+        "定期Review",
+        "资料治理",
+        "PDF入库",
+        "AI组织设计",
+        "People/HR"
+      ]
+    },
+    {
       "id": "local-knowledge-review-2026-11-23",
       "title": "本地知识库定期 Review（2026-11-23）",
       "originalTitle": "Local Knowledge Base Review 2026-11-23",
@@ -7752,25 +7783,27 @@
     },
     {
       "id": "p153",
-      "title": "688213 20261123 PEAB",
+      "title": "思特威：派息后的限制性股票授予价调整不等于新增激励",
       "originalTitle": "688213 20261123 PEAB",
-      "author": "big5.sse.com.cn",
-      "publisher": "big5.sse.com.cn",
-      "sourceType": "media",
+      "author": "思特威（上海）电子科技股份有限公司",
+      "publisher": "思特威（上海）电子科技股份有限公司、上海证券交易所",
+      "sourceType": "company-primary",
       "topics": [
-        "AI组织设计"
+        "长期激励",
+        "薪酬治理"
       ],
-      "date": "",
+      "date": "2026-11-23",
       "uploadDate": "2026-11-24",
-      "description": "688213 20261123 PEAB 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "派息后的授予价调整是原计划的经济口径维护，不是新增授予、晋升奖励或已兑现收入。5页法定公告全文已读，激励效果与个人收益未核。",
       "summaryFile": "./knowledge/wiki/pdf-source-big5-sse-com-cn-688213-20261123-peab.md",
       "rawFile": "./knowledge/raw/big5-sse-com-cn-688213-20261123-peab.pdf",
       "fileName": "big5-sse-com-cn-688213-20261123-peab.pdf",
       "fileSize": "116582 bytes",
       "tags": [
-        "PDF自动入库",
-        "AI组织设计",
-        "big5.sse.com.cn"
+        "PDF结构化来源卡",
+        "长期激励",
+        "归属",
+        "公司公告"
       ],
       "originalUrl": "https://big5.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-23/688213_20261123_PEAB.pdf"
     },
@@ -8153,25 +8186,29 @@
     },
     {
       "id": "p169",
-      "title": "press release rws establishes symbiosis ai living lab to accelerate technology adoption and workfor",
+      "title": "圣淘沙 SYMBIOSIS：把 AI 试点、岗位重设计与员工训练放进同一现场",
       "originalTitle": "press release rws establishes symbiosis ai living lab to accelerate technology adoption and workfor",
-      "author": "rwsentosa.com",
-      "publisher": "rwsentosa.com",
-      "sourceType": "media",
+      "author": "Resorts World Sentosa、IMDA、Singapore Tourism Board",
+      "publisher": "Resorts World Sentosa、IMDA、Singapore Tourism Board",
+      "sourceType": "company-primary",
       "topics": [
-        "AI组织设计"
+        "AI组织设计",
+        "AI fluency",
+        "员工净收益"
       ],
-      "date": "",
+      "date": "2026-11-27",
       "uploadDate": "2026-11-28",
-      "description": "press release rws establishes symbiosis ai living lab to accelerate technology adoption and workfor 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "现场试验把机器人、流程重设计、技能评估与训练放在同一运行环境，但公告计划和自报不能证明员工减负或跨行业可复制。9页全文已读。",
       "summaryFile": "./knowledge/wiki/pdf-source-rwsentosa-com-press-release-rws-establishes-symbiosis-ai-living-lab-to-accelerate-technology-ado.md",
       "rawFile": "./knowledge/raw/rwsentosa-com-press-release-rws-establishes-symbiosis-ai-living-lab-to-accelerate-technology-ado.pdf",
       "fileName": "rwsentosa-com-press-release-rws-establishes-symbiosis-ai-living-lab-to-accelerate-technology-ado.pdf",
       "fileSize": "871553 bytes",
       "tags": [
-        "PDF自动入库",
+        "PDF结构化来源卡",
         "AI组织设计",
-        "rwsentosa.com"
+        "岗位重设计",
+        "AI fluency",
+        "试点治理"
       ],
       "originalUrl": "https://www.rwsentosa.com/-/jssmedia/project/non-gaming/rwsentosa/press-release/pdf/en/2026/press-release--rws-establishes-symbiosis-ai-living-lab-to-accelerate-technology-adoption-and-workfor.pdf?hash=A164C04AB8DFA1932E44B89ADD8F0343&rev=2c0d5e6f969b4d3ca383ec405ab38ae4&sc_lang=en"
     },
@@ -8451,25 +8488,30 @@
     },
     {
       "id": "p181",
-      "title": "humancapitalreport2026 en",
+      "title": "卡乐比：人力制度从结果承诺转向角色贡献、过程与流动",
       "originalTitle": "humancapitalreport2026 en",
-      "author": "calbee.co.jp",
-      "publisher": "calbee.co.jp",
-      "sourceType": "media",
+      "author": "Calbee, Inc.",
+      "publisher": "Calbee, Inc.",
+      "sourceType": "company-primary",
       "topics": [
-        "AI组织设计"
+        "People/HR",
+        "绩效管理",
+        "人才流动",
+        "AI fluency"
       ],
-      "date": "",
+      "date": "2026-10-23",
       "uploadDate": "2026-11-29",
-      "description": "humancapitalreport2026 en 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "17年来首次人力制度改革增加组织问题解决、团队过程与日常行为评价，并配套角色薪酬、流动、继任和真实项目式DX培养；公司自报不证明改革效果。",
       "summaryFile": "./knowledge/wiki/pdf-source-calbee-co-jp-humancapitalreport2026-en.md",
       "rawFile": "./knowledge/raw/calbee-co-jp-humancapitalreport2026-en.pdf",
       "fileName": "calbee-co-jp-humancapitalreport2026-en.pdf",
       "fileSize": "3577654 bytes",
       "tags": [
-        "PDF自动入库",
-        "AI组织设计",
-        "calbee.co.jp"
+        "PDF结构化来源卡",
+        "People/HR",
+        "绩效管理",
+        "人才流动",
+        "AI fluency"
       ],
       "originalUrl": "https://www.calbee.co.jp/en/ir/pdf/2026/humancapitalreport2026_en.pdf"
     },
@@ -8523,25 +8565,28 @@
     },
     {
       "id": "p184",
-      "title": "4594633",
+      "title": "东莞 AI 训练师竞赛：考核范围不是企业 AI fluency 或晋升标准",
       "originalTitle": "4594633",
-      "author": "dgstb.dg.gov.cn",
-      "publisher": "dgstb.dg.gov.cn",
-      "sourceType": "media",
+      "author": "东莞市人力资源和社会保障局、东莞市科学技术局等",
+      "publisher": "东莞市人力资源和社会保障局、东莞市科学技术局等",
+      "sourceType": "official-primary",
       "topics": [
-        "AI组织设计"
+        "AI fluency",
+        "职业技能",
+        "人才发展"
       ],
-      "date": "",
+      "date": "2026-10-12",
       "uploadDate": "2026-11-30",
-      "description": "4594633 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "官方竞赛用理论初赛加实操决赛选拔AI训练师，但一次竞赛与证书不能直接替代企业岗位标准、持续绩效或晋升证据。10页方案全文已读。",
       "summaryFile": "./knowledge/wiki/pdf-source-dgstb-dg-gov-cn-4594633.md",
-      "rawFile": "",
+      "rawFile": "./knowledge/raw/dgstb-dg-gov-cn-4594633.pdf",
       "fileName": "dgstb-dg-gov-cn-4594633.pdf",
-      "fileSize": "download pending",
+      "fileSize": "274046 bytes",
       "tags": [
-        "PDF自动入库",
-        "AI组织设计",
-        "dgstb.dg.gov.cn"
+        "PDF结构化来源卡",
+        "AI fluency",
+        "职业技能",
+        "评价治理"
       ],
       "originalUrl": "https://dgstb.dg.gov.cn/attachment/0/442/442386/4594633.pdf"
     },
@@ -8632,9 +8677,9 @@
       "uploadDate": "2026-11-30",
       "description": "W020211227626977039770 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计、人才发展。相关性：待评估：需精读后确定。",
       "summaryFile": "./knowledge/wiki/pdf-source-mohrss-gov-cn-w020211227626977039770.md",
-      "rawFile": "",
+      "rawFile": "./knowledge/raw/mohrss-gov-cn-w020211227626977039770.pdf",
       "fileName": "mohrss-gov-cn-w020211227626977039770.pdf",
-      "fileSize": "download pending",
+      "fileSize": "244300 bytes",
       "tags": [
         "PDF自动入库",
         "AI组织设计",
