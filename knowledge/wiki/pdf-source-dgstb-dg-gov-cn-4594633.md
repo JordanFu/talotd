@@ -52,6 +52,10 @@ status: 10页实施方案全文已读；决赛技术文件与实际结果未取�
 - `specials/ai-org-talent-mechanism/2026-11-29/04-promotion-system.md:78`：东莞市官方技术文件
 - `specials/ai-org-talent-mechanism/2026-11-29/information-candidates.md:7`：官方竞赛实施方案
 - `specials/ai-org-talent-mechanism/2026-11-29/research-audit.md:11`：官方实施方案
+- `specials/ai-org-talent-mechanism/2026-11-30/02-talent-density.md:35`：官方赛制
+- `specials/ai-org-talent-mechanism/2026-11-30/02-talent-density.md:131`：东莞市科技局｜2026 年人工智能训练师竞赛实施方案
+- `specials/ai-org-talent-mechanism/2026-11-30/04-promotion-system.md:31`：人工智能训练师竞赛官方附件
+- `specials/ai-org-talent-mechanism/2026-11-30/04-promotion-system.md:72`：东莞｜人工智能训练师竞赛官方附件
 
 ## 后续核验
 

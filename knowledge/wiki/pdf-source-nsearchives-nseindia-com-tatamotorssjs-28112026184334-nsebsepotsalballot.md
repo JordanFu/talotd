@@ -55,3 +55,5 @@ status: 已下载，已读指定范围，非全文精读
 - `specials/ai-org-talent-mechanism/2026-11-29/04-promotion-system.md:76`：Tata Motors Passenger Vehicles｜NSE 股东通知原件
 - `specials/ai-org-talent-mechanism/2026-11-29/information-candidates.md:8`：Tata Motors Passenger Vehicles 乘用车 NSE 原件
 - `specials/ai-org-talent-mechanism/2026-11-29/research-audit.md:12`：塔塔乘用车 PDF
+- `specials/ai-org-talent-mechanism/2026-11-30/02-talent-density.md:36`：长期股权激励股东表决通知
+- `specials/ai-org-talent-mechanism/2026-11-30/02-talent-density.md:132`：Tata Motors Passenger Vehicles｜NSE 股东表决通知
