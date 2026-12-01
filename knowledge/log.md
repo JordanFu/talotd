@@ -1,5 +1,13 @@
 # 知识库操作日志
 
+## [2026-12-01] update | 工时知情、启动条件与真实接手
+
+- 信息库精选11条：6条新披露、5条旧线补读，另记指定公众号及跨角色净负担缺口。调查公布、公司缴款执行、未来组织决定、人员自述和独立结果分别判断，不以满意、头衔、股数或调用量代替员工收益。
+- 必需摄入扫描190个公开PDF地址，172个可用、18个失败，保留公开URL、引用上下文与重试；不同地址不保证内容独立。新增两份原件为日本裁量劳动调查107页和人头马君度财报11页，四份国誉、藤仓及纳博特斯克原件为已有缓存，不计新下载。
+- 整理5张实际阅读摘要：日本调查仅读第1、2、6、7页，国誉两份共5页正文、藤仓1页全文，纳博特斯克只核首正文页，图未逐项解析。另有财报索引，文本失真、组织条款未读通；组织收缩判断来自具名路透正文，不由未读PDF增加独立验证。
+- 六份原件分别核格式、页数、无脚本、未加密与SHA-256，目录同步中文题名、机构、日期口径、来源类型和阅读限制。其他人工卡正文、历史每日及11月月报不改，仅刷新审核过的引用。
+- 本轮实际阅读补出工时分母、启动与重启范围、保护记录时间和接手容量；指定公众号原文与长期净收益仍不足。W48与11月月报保留原截止范围，W49及12月月报未到期，不以更新、下载或测试宣布质量恢复。
+
 ## [2026-11-30] update | 流动权益、任务环境与11月综合
 
 - 信息库9条精选：3条近窗新披露、6条旧线补读，另记指定公众号、近期新增与员工后效缺口。三条重点分别核法人流动权益、公司原因退出与任务所需空间；旧研究、正式发表和预定生效不计新事件。
@@ -557,7 +565,7 @@
 
 ## [2026-12-01] ingest | 日报 PDF 证据源自动入库
 - 从 daily、daily-report、specials、analysis 中扫描 PDF URL，按知识库 Raw/Wiki/Catalog 规则自动建档。
-- 本次识别 172 个唯一 PDF 来源：155 个已下载原始 PDF，17 个保留 URL 与引用上下文待重试。
+- 本次识别 190 个唯一 PDF 来源：172 个已下载原始 PDF，18 个保留 URL 与引用上下文待重试。
 - 已下载：itb dia 6351 email 0（引用 4 次）
 - 已下载：itb lat dir ai 6454 web 0（引用 17 次）
 - 已下载：GoogleATLASv1（引用 7 次）
@@ -581,6 +589,8 @@
 - 已下载：from a welfare state to a working state full report（引用 7 次）
 - 已下载：思特威：派息后的限制性股票授予价调整不等于新增激励（引用 11 次）
 - 已下载：赛微微电：骨干覆盖与权益归属条件（引用 9 次）
+- 已下载：Character.AI / Disney：破产交易与过渡服务法院文件（引用 2 次）
+- 已下载：OpenAI Hugging Face Incident Technical Report（引用 1 次）
 - 已下载：the participation economy（引用 5 次）
 - 已下载：OpenAI×Upwork 自由职业研究：AI任务包变大不等于个人薪酬溢价（引用 8 次）
 - 已下载：the ai jobs transition framework report（引用 3 次）
@@ -591,8 +601,10 @@
 - 已下载：f232578（引用 24 次）
 - 已下载：NTEN与Bridgespan：非营利组织AI采用与治理调查（引用 1 次）
 - 已下载：WP 10 26 Managers as gatekeepers comp 0（引用 9 次）
+- 已下载：accord（引用 1 次）
 - 已下载：AFGE v OPM（引用 5 次）
 - 已下载：东莞 AI 训练师竞赛：考核范围不是企业 AI fluency 或晋升标准（引用 15 次）
+- 已下载：Canaries August2026（引用 2 次）
 - 已下载：任务扩展实验：工具辅助与独立理解分开看（引用 10 次）
 - 已下载：Mercer and Eightfold Pay for Skills（引用 2 次）
 - 已下载：new skill price（引用 3 次）
@@ -621,7 +633,7 @@
 - 已下载：Fortum：业务与支持职责调整（引用 3 次）
 - 已下载：BCG：AI-First Organization（引用 3 次）
 - 待重试：BCG Executive Perspectives AI First Companies Win the Future Issue1 10June2025（引用 3 次）
-- 已下载：letter（引用 4 次）
+- 已下载：letter（引用 7 次）
 - 已下载：engineering progression framework v2 0（引用 1 次）
 - 已下载：PD CARYSIL 040724（引用 1 次）
 - 已下载：ACRYSIL 03092026113928 Intimation03092026（引用 2 次）
@@ -633,6 +645,7 @@
 - 已下载：Carysil：汇报变化与高级管理人员披露分类（引用 11 次）
 - 已下载：Tata商用车：不同法人资格与独立激励计划（引用 4 次）
 - 已下载：NIST.AI.800 2.ipd（引用 1 次）
+- 已下载：complaint oai cyber（引用 1 次）
 - 已下载：ccc89881 22bc 45fd 9550 c4c4faaace84（引用 1 次）
 - 待重试：6456498（引用 6 次）
 - 待重试：7088100（引用 2 次）
@@ -652,9 +665,11 @@
 - 已下载：6277baa6 0f7b 4fbe 9c7c ceb3e0e9b325 flatland（引用 16 次）
 - 已下载：万通发展：期权授予与实际兑现的边界（引用 4 次）
 - 待重试：688568 20261128 D8CD（引用 1 次）
-- 已下载：47382ae415a209fd161bc19a1f9b3704（引用 1 次）
-- 已下载：gov.uscourts.cand.474095.38.0（引用 1 次）
-- 已下载：gov.uscourts.cand.474095.59.0（引用 4 次）
+- 已下载：47382ae415a209fd161bc19a1f9b3704（引用 3 次）
+- 已下载：e048dfed72bc718f7986a83f23c8e294（引用 2 次）
+- 已下载：gov.uscourts.cand.474095.38.0（引用 2 次）
+- 已下载：gov.uscourts.cand.474095.59.0（引用 6 次）
+- 已下载：gov.uscourts.cand.474171.1.0（引用 2 次）
 - 已下载：interviewing at google deepmind（引用 10 次）
 - 已下载：TSG 2026 HR运营模式调查：团队变瘦不等于角色更清楚（引用 2 次）
 - 已下载：主管与岗位匹配：现有人才的长期配置（引用 7 次）
@@ -662,8 +677,10 @@
 - 待重试：BCG：AI Radar 2026（引用 2 次）
 - 待重试：BCG + MIT Sloan：The Emerging Agentic Enterprise（引用 8 次）
 - 待重试：2026 global investor survey jul 2026（引用 1 次）
-- 已下载：Anthropic：Employment at Anthropic（引用 1 次）
-- 已下载：Claude Opus 5 System Card（引用 4 次）
+- 已下载：Anthropic：Employment at Anthropic（引用 3 次）
+- 已下载：Anthropic公共利益报告相关PDF（正文待核读）（引用 1 次）
+- 已下载：Claude Opus 5 System Card（引用 6 次）
+- 已下载：8a665c85eec3a63b4d86287b9255657016f50e29（引用 1 次）
 - 已下载：AIHR：HR Priorities 2026 Report（引用 1 次）
 - 已下载：Whitepaper Impact of AI on U.S. Labor Market 2026 R2 1（引用 18 次）
 - 已下载：152198（引用 1 次）
@@ -676,6 +693,7 @@
 - 已下载：芝加哥联储：人工智能的任务收益与职业体验（引用 4 次）
 - 待重试：the impact of agentic ai on network operations（引用 4 次）
 - 已下载：人工智能相关劳动力需求的近期演变：招聘与在职薪酬分开看（引用 9 次）
+- 已下载：j rita lin order（引用 2 次）
 - 已下载：德勤：从试点到规模化——打造AI原生企业（引用 4 次）
 - 已下载：us spans and layers for the modern organization 2020（引用 3 次）
 - 已下载：Espresa：福利取得成本与参与的客户数据（引用 4 次）
@@ -683,12 +701,16 @@
 - 已下载：EY：Future of Pay Report 2026（引用 182 次）
 - 已下载：pip faq 2026（引用 6 次）
 - 已下载：美联储 AI与美国经济综述：初级就业信号主要来自被引研究（引用 9 次）
+- 已下载：Anthropic IPO 自由撰写招股材料：公开资本市场原件锚点（引用 1 次）
 - 已下载：2026081700406（引用 1 次）
+- 已下载：USCOURTS cand 4 22 md 03047 133（引用 1 次）
 - 已下载：12 087 bc50bde2 3016 457a 9bee dc988cb1056b（引用 8 次）
 - 已下载：26 090 96f92aa0 37d9 4789 beaa 5c0cb87a4032（引用 5 次）
 - 已下载：ENEOS：跨法人经营与战略资源权（引用 8 次）
 - 待重试：HiBob 2026 report AI maturity benchmarks and where the workforce stand（引用 5 次）
-- 已下载：2026090400829 c（引用 3 次）
+- 已下载：MiniMax：IPO 后股份激励计划授出奖励公告（引用 1 次）
+- 已下载：2026090400829 c（引用 5 次）
+- 已下载：美团2026年第三季度业绩公告：未精读来源索引（引用 1 次）
 - 已下载：航空工作文件：有效人工监督的实际条件（引用 4 次）
 - 已下载：cesifo1 wp12373（引用 3 次）
 - 已下载：ILO Brief ASEAN AI v11 clean（引用 2 次）
@@ -699,10 +721,11 @@
 - 已下载：20251126 1en（引用 4 次）
 - 已下载：可乐丽：客户导向与商业化职能承接（引用 10 次）
 - 待重试：McKinsey：The State of Organizations 2026（引用 1 次）
+- 已下载：001773621（引用 1 次）
 - 已下载：W020211227626977039770（引用 2 次）
 - 待重试：DWN.jsp（引用 1 次）
 - 待重试：DWN.jsp（引用 1 次）
-- 已下载：News Release 20261130 3（引用 7 次）
+- 已下载：纳博特斯克：既有转型部门的挂靠调整（引用 8 次）
 - 已下载：绩效预测论文：模型分数不等于用工依据（引用 1 次）
 - 已下载：AI可靠性下降中的人工监督：逐笔复核不足，需系统级监测（引用 4 次）
 - 已下载：纽约联储：到了办公室仍远程协作（引用 5 次）
@@ -719,17 +742,20 @@
 - 已下载：2026 global ai jobs barometer full report（引用 1 次）
 - 已下载：2026 global ai jobs barometer global findings（引用 2 次）
 - 已下载：monitoring early effects of ai on the labour market（引用 10 次）
-- 已下载：140120261130588370（引用 7 次）
-- 已下载：140120261130588820（引用 4 次）
-- 已下载：140120261130588897（引用 3 次）
+- 已下载：藤仓：持股会公司层缴款完成与实际参与规模（引用 8 次）
+- 已下载：国誉：组织归并与执行负责人身份分别核验（引用 5 次）
+- 已下载：国誉：年度委任的职责、任期与监督（引用 4 次）
+- 已下载：CP EN H1 26 27（引用 1 次）
 - 已下载：圣淘沙 SYMBIOSIS：把 AI 试点、岗位重设计与员工训练放进同一现场（引用 2 次）
 - 已下载：20260828（引用 9 次）
+- 待重试：a2026 annualxreportxwebxfi（引用 1 次）
 - 已下载：SKT智能体治理：真人责任、停止与退出（引用 16 次）
 - 待重试：it job family career ladder matrix software engineer（引用 1 次）
 - 已下载：Vistry区域重组：经营单元合并不等于管理层级减少（引用 1 次）
 - 已下载：investor day presentation 2026（引用 16 次）
-- 已下载：2026072000261（引用 1 次）
-- 已下载：2026111600419 c（引用 10 次）
+- 已下载：2026072000261（引用 3 次）
+- 已下载：2026111600419 c（引用 11 次）
+- 已下载：美团2026年第三季度业绩公告：同内容镜像，未精读（引用 2 次）
 ## [2026-11-30] ingest | 日报 PDF 证据源自动入库
 - 从 daily、daily-report、specials、analysis 中扫描 PDF URL，按知识库 Raw/Wiki/Catalog 规则自动建档。
 - 本次识别 172 个唯一 PDF 来源：155 个已下载原始 PDF，17 个保留 URL 与引用上下文待重试。
