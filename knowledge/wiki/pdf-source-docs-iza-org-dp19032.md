@@ -42,6 +42,11 @@ status: 已形成注明阅读范围的来源摘要
 ## 被引用位置
 
 - `daily/2026-12-02.md:85`：IZA DP19032原件及方法
+- `specials/ai-org-talent-mechanism/2026-12-02/00-overview.md:18`：IZA 工作论文
+- `specials/ai-org-talent-mechanism/2026-12-02/01-flat-organization.md:73`：IZA 分工研究原文
+- `specials/ai-org-talent-mechanism/2026-12-02/02-talent-density.md:33`：分工与同事学习工作论文
+- `specials/ai-org-talent-mechanism/2026-12-02/02-talent-density.md:77`：分工与同事学习工作论文
+- `specials/ai-org-talent-mechanism/2026-12-02/03-job-family-career-architecture.md:73`：IZA 分工与同事学习讨论论文原件，DP 19032
 
 ## 与已有知识的关联
 

@@ -42,6 +42,7 @@ status: 已形成注明阅读范围的来源摘要
 ## 被引用位置
 
 - `daily/2026-12-02.md:67`：九页进展资料，重点第4与8页
+- `specials/ai-org-talent-mechanism/2026-12-02/04-promotion-system.md:51`：四国电力：人才战略进展原件，重点第 4、8 页
 
 ## 与已有知识的关联
 

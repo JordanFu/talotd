@@ -574,7 +574,7 @@
 
 ## [2026-12-02] ingest | 日报 PDF 证据源自动入库
 - 从 daily、daily-report、specials、analysis 中扫描 PDF URL，按知识库 Raw/Wiki/Catalog 规则自动建档。
-- 本次识别 177 个唯一 PDF 来源：160 个已下载原始 PDF，17 个保留 URL 与引用上下文待重试。
+- 本次识别 180 个唯一 PDF 来源：163 个已下载原始 PDF，17 个保留 URL 与引用上下文待重试。
 - 已下载：itb dia 6351 email 0（引用 4 次）
 - 已下载：itb lat dir ai 6454 web 0（引用 17 次）
 - 已下载：GoogleATLASv1（引用 7 次）
@@ -611,7 +611,7 @@
 - 已下载：AFGE v OPM（引用 5 次）
 - 已下载：东莞 AI 训练师竞赛：考核范围不是企业 AI fluency 或晋升标准（引用 15 次）
 - 已下载：任务扩展实验：工具辅助与独立理解分开看（引用 10 次）
-- 已下载：IZA：分工的产出、协调与学习取舍（引用 1 次）
+- 已下载：IZA：分工的产出、协调与学习取舍（引用 6 次）
 - 已下载：Mercer and Eightfold Pay for Skills（引用 2 次）
 - 已下载：new skill price（引用 3 次）
 - 已下载：12713325（引用 2 次）
@@ -647,6 +647,7 @@
 - 已下载：FINPIPE2 28112026183415 Outcome（引用 6 次）
 - 已下载：GENUSPOWER 21112026190617 ESAR Grant（引用 6 次）
 - 已下载：PAYTM 22082026104603 SEDisclosureDispatchofLettertoShareholders（引用 1 次）
+- 已下载：PERSISTENTUSER1 01122026133530 PSLPressReleaseDecember12026signed（引用 3 次）
 - 已下载：Tata乘用车：流动与绩效权益延续条件（引用 10 次）
 - 已下载：Carysil：汇报变化与高级管理人员披露分类（引用 11 次）
 - 已下载：Tata商用车：不同法人资格与独立激励计划（引用 4 次）
@@ -698,7 +699,7 @@
 - 已下载：us spans and layers for the modern organization 2020（引用 3 次）
 - 已下载：Espresa：福利取得成本与参与的客户数据（引用 4 次）
 - 已下载：Experis AI规模化调查：旧岗扩责与新专业角色并存（引用 10 次）
-- 已下载：EY：Future of Pay Report 2026（引用 187 次）
+- 已下载：EY：Future of Pay Report 2026（引用 182 次）
 - 已下载：pip faq 2026（引用 6 次）
 - 已下载：美联储 AI与美国经济综述：初级就业信号主要来自被引研究（引用 9 次）
 - 已下载：2026081700406（引用 1 次）
@@ -721,7 +722,7 @@
 - 已下载：W020211227626977039770（引用 2 次）
 - 待重试：DWN.jsp（引用 1 次）
 - 待重试：DWN.jsp（引用 1 次）
-- 已下载：纳博特斯克：既有转型部门的挂靠调整（引用 8 次）
+- 已下载：纳博特斯克：既有转型部门的挂靠调整（引用 10 次）
 - 已下载：绩效预测论文：模型分数不等于用工依据（引用 1 次）
 - 已下载：AI可靠性下降中的人工监督：逐笔复核不足，需系统级监测（引用 4 次）
 - 已下载：纽约联储：到了办公室仍远程协作（引用 5 次）
@@ -735,6 +736,8 @@
 - 已下载：orgvue ai research ebook 2026 final（引用 1 次）
 - 已下载：Payscale：2026 Compensation Best Practices Report（引用 20 次）
 - 已下载：For Every Future Report Pearson 1（引用 3 次）
+- 已下载：Transcript of the investoranalyst call held on Oct 23 2026（引用 1 次）
+- 已下载：press release persistent launches forward deployed engineering program integrated with microsoft foundry（引用 5 次）
 - 已下载：Prudential日本：销售激励与客户保护整改计划（引用 1 次）
 - 已下载：2026 global ai jobs barometer full report（引用 1 次）
 - 已下载：2026 global ai jobs barometer global findings（引用 2 次）
@@ -748,7 +751,7 @@
 - 已下载：SKT智能体治理：真人责任、停止与退出（引用 16 次）
 - 待重试：it job family career ladder matrix software engineer（引用 1 次）
 - 已下载：Vistry区域重组：经营单元合并不等于管理层级减少（引用 1 次）
-- 已下载：四国电力：360试行与人才制度改革进展（引用 1 次）
+- 已下载：四国电力：360试行与人才制度改革进展（引用 2 次）
 - 已下载：investor day presentation 2026（引用 16 次）
 - 已下载：2026072000261（引用 1 次）
 - 已下载：2026111600419 c（引用 10 次）

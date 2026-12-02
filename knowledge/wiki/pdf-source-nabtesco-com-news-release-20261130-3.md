@@ -55,3 +55,5 @@ status: 已下载，已核读指定范围，不将下载当精读
 - `specials/ai-org-talent-mechanism/2026-11-30/03-job-family-career-architecture.md:140`：纳博特斯克｜总部组织调整原件
 - `specials/ai-org-talent-mechanism/2026-11-30/information-candidates.md:7`：纳博特斯克原件
 - `specials/ai-org-talent-mechanism/2026-11-30/research-audit.md:11`：纳博特斯克原件
+- `specials/ai-org-talent-mechanism/2026-12-02/01-flat-organization.md:37`：原件
+- `specials/ai-org-talent-mechanism/2026-12-02/01-flat-organization.md:73`：纳博特斯克组织改编原件
