@@ -8762,25 +8762,27 @@
     },
     {
       "id": "p192",
-      "title": "ir 261130",
-      "originalTitle": "ir 261130",
-      "author": "kewpie.com",
-      "publisher": "kewpie.com",
-      "sourceType": "media",
+      "title": "丘比：接班内定与正式到任分开",
+      "originalTitle": "代表取締役の異動（内定）に関するお知らせ",
+      "author": "丘比（Kewpie）",
+      "publisher": "丘比（Kewpie）",
+      "sourceType": "company-primary",
       "topics": [
-        "AI组织设计"
+        "组织设计",
+        "人才机制"
       ],
-      "date": "",
+      "date": "2026-11-30",
       "uploadDate": "2026-11-30",
-      "description": "ir 261130 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "董事会11月30日内定继任者，正式到任仍待2027年2月25日股东大会及董事会。商用市场负责人转任后原岗位如何交接未披露，不可将履历当全员能力模型。 阅读范围：1页全文已读。",
       "summaryFile": "./knowledge/wiki/pdf-source-kewpie-com-ir-261130.md",
       "rawFile": "./knowledge/raw/kewpie-com-ir-261130.pdf",
       "fileName": "kewpie-com-ir-261130.pdf",
       "fileSize": "77757 bytes",
       "tags": [
         "PDF自动入库",
-        "AI组织设计",
-        "kewpie.com"
+        "组织设计",
+        "人才机制",
+        "丘比（Kewpie）"
       ],
       "originalUrl": "https://www.kewpie.com/ir/pdf/ir_261130.pdf"
     },
@@ -8927,6 +8929,84 @@
         "remy-cointreau.com"
       ],
       "originalUrl": "https://www.remy-cointreau.com/app/uploads/2026/11/CP-EN-H1_26-27.pdf"
+    },
+    {
+      "id": "p199",
+      "title": "IZA：分工的产出、协调与学习取舍",
+      "originalTitle": "The Division of Labor: Productivity, Coordination, and Learning",
+      "author": "IZA",
+      "publisher": "IZA",
+      "sourceType": "academic",
+      "topics": [
+        "组织设计",
+        "人才机制"
+      ],
+      "date": "2026-10",
+      "uploadDate": "2026-12-02",
+      "description": "论文结合挪威行政记录、问卷与随机情境。975名员工、814名管理者的情境选择不是实际组织重组；同事缺勤也可能改变工作负荷。分工有当期产出收益和同事学习取舍，不能一概要求增加重复劳动。 阅读范围：摘要、引言、数据方法、同事缺勤识别及情境实验已读，主编核封面与摘要；99页附录未逐页核查。",
+      "summaryFile": "./knowledge/wiki/pdf-source-docs-iza-org-dp19032.md",
+      "rawFile": "./knowledge/raw/docs-iza-org-dp19032.pdf",
+      "fileName": "docs-iza-org-dp19032.pdf",
+      "fileSize": "1953096 bytes",
+      "tags": [
+        "PDF自动入库",
+        "组织设计",
+        "人才机制",
+        "IZA"
+      ],
+      "originalUrl": "https://docs.iza.org/dp19032.pdf"
+    },
+    {
+      "id": "p200",
+      "title": "Prudential日本：销售激励与客户保护整改计划",
+      "originalTitle": "業務改善計画書の提出について",
+      "author": "Prudential日本集团",
+      "publisher": "Prudential日本集团",
+      "sourceType": "company-primary",
+      "topics": [
+        "组织设计",
+        "人才机制"
+      ],
+      "date": "2026-11-30",
+      "uploadDate": "2026-12-02",
+      "description": "回应10月9日监管命令的计划提交公告。销售控制与销售策略分设，评价和报酬拟纠正新契约偏重；管理层评价纳入客户保护等因素。计划不等于整改完成；另有日常活动管理，不能据此声称员工净减负。 阅读范围：两页公告正文已读，三份详细整改附件未读。",
+      "summaryFile": "./knowledge/wiki/pdf-source-prudential-co-jp-20261130-1.md",
+      "rawFile": "./knowledge/raw/prudential-co-jp-20261130-1.pdf",
+      "fileName": "prudential-co-jp-20261130-1.pdf",
+      "fileSize": "165461 bytes",
+      "tags": [
+        "PDF自动入库",
+        "组织设计",
+        "人才机制",
+        "Prudential日本集团"
+      ],
+      "originalUrl": "https://www.prudential.co.jp/assets_item/28/20261130_1.pdf"
+    },
+    {
+      "id": "p201",
+      "title": "四国电力：360试行与人才制度改革进展",
+      "originalTitle": "人材戦略の取り組み状況について",
+      "author": "四国电力",
+      "publisher": "四国电力",
+      "sourceType": "company-primary",
+      "topics": [
+        "组织设计",
+        "人才机制"
+      ],
+      "date": "2026-11-30",
+      "uploadDate": "2026-12-02",
+      "description": "人才战略自2025年9月已有，360为试行，2027年度一对一沟通及职级、评价和报酬另有改革计划。相邻披露不能证明360分数已直接决定工资。部门支持金也不能证明同事有时间代接原工作。 阅读范围：九页材料可提取正文已读，重点核第1、4、8页；未逐图核查所有数值，不称全部精读。",
+      "summaryFile": "./knowledge/wiki/pdf-source-yonden-co-jp-pr008.md",
+      "rawFile": "./knowledge/raw/yonden-co-jp-pr008.pdf",
+      "fileName": "yonden-co-jp-pr008.pdf",
+      "fileSize": "2351146 bytes",
+      "tags": [
+        "PDF自动入库",
+        "组织设计",
+        "人才机制",
+        "四国电力"
+      ],
+      "originalUrl": "https://www.yonden.co.jp/press/2026/__icsFiles/afieldfile/2026/11/30/pr008.pdf"
     }
   ]
 }
