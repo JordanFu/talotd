@@ -9058,27 +9058,81 @@
     },
     {
       "id": "p204",
-      "title": "press release persistent launches forward deployed engineering program integrated with microsoft foundry",
-      "originalTitle": "press release persistent launches forward deployed engineering program integrated with microsoft foundry",
-      "author": "persistent.com",
-      "publisher": "persistent.com",
-      "sourceType": "media",
+      "title": "Persistent：驻场工程把评价与治理纳入交付",
+      "originalTitle": "Persistent Launches Forward Deployed Engineering Program Integrated with Microsoft Foundry to Accelerate Enterprise Agentic AI Adoption",
+      "author": "Persistent Systems",
+      "publisher": "Persistent Systems",
+      "sourceType": "company-primary",
       "topics": [
-        "AI组织设计"
+        "组织设计",
+        "证据边界"
       ],
-      "date": "",
+      "date": "2026-12-01",
       "uploadDate": "2026-12-02",
-      "description": "press release persistent launches forward deployed engineering program integrated with microsoft foundry 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "公司公布把资深工程团队嵌入客户组织的计划，并将参考架构、评价与人工监督纳入职责。宣布的是交付设计，未有客户项目周期、正常工时或净维护负担的独立结果。 阅读范围：三页全文已读；既有缓存本轮补读，不计新下载。另一份长财报会议记录未因在库而计作已读。",
       "summaryFile": "./knowledge/wiki/pdf-source-persistent-com-press-release-persistent-launches-forward-deployed-engineering-program-integrated.md",
       "rawFile": "./knowledge/raw/persistent-com-press-release-persistent-launches-forward-deployed-engineering-program-integrated.pdf",
       "fileName": "persistent-com-press-release-persistent-launches-forward-deployed-engineering-program-integrated.pdf",
       "fileSize": "236997 bytes",
       "tags": [
         "PDF自动入库",
-        "AI组织设计",
-        "persistent.com"
+        "组织设计",
+        "证据边界",
+        "Persistent Systems"
       ],
       "originalUrl": "https://www.persistent.com/wp-content/uploads/2026/12/press-release-persistent-launches-forward-deployed-engineering-program-integrated-with-microsoft-foundry.pdf"
+    },
+    {
+      "id": "p205",
+      "title": "Character.AI：竞买结果通知原件索引（未核正文）",
+      "originalTitle": "Notice of Winning Bidder（文件元数据标题）",
+      "author": "美国破产法院案卷、Stretto公开托管",
+      "publisher": "美国破产法院案卷、Stretto公开托管",
+      "sourceType": "regulatory",
+      "topics": [
+        "组织设计",
+        "证据边界"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-03",
+      "description": "该公开链接由组织情报程序跟踪引入，本轮完成原件缓存与引用定位，未逐条核读正文；不能凭自动入库认定法院批准、交割、员工迁移或用户数据责任已转移。 阅读范围：仅核文件格式与元数据，五页正文未读；索引不计精读或组织机制沉淀。",
+      "summaryFile": "./knowledge/wiki/pdf-source-cases-stretto-com-1493912022680000000159.md",
+      "rawFile": "./knowledge/raw/cases-stretto-com-1493912022680000000159.pdf",
+      "fileName": "cases-stretto-com-1493912022680000000159.pdf",
+      "fileSize": "299433 bytes",
+      "tags": [
+        "PDF自动入库",
+        "组织设计",
+        "证据边界",
+        "美国破产法院案卷、Stretto公开托管"
+      ],
+      "originalUrl": "https://cases.stretto.com/public/x936/14939/PLEADINGS/1493912022680000000159.pdf"
+    },
+    {
+      "id": "p206",
+      "title": "多州出售异议文件：公开原件索引（未核正文）",
+      "originalTitle": "The Coalition of States Objection to the Debtors Additional Stalking Horse Sale（文件名索引，正式文题待核）",
+      "author": "俄勒冈州司法部门公开托管",
+      "publisher": "俄勒冈州司法部门公开托管",
+      "sourceType": "regulatory",
+      "topics": [
+        "组织设计",
+        "证据边界"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-03",
+      "description": "公开来源经组织情报引用进入扫描，本轮仅缓存及定位，未核正文、附件与法律主张。异议存在、法院采纳、最终交易条件与实际数据处理是不同事实，不能由文件下载合并成结论。 阅读范围：152页文件正文及附件未读；仅核格式、页数、安全元数据与校验和，不能计作已读报告。",
+      "summaryFile": "./knowledge/wiki/pdf-source-doj-state-or-us-the-coalition-of-states-objection-to-the-debtors-additional-stalking-horse-sale.md",
+      "rawFile": "./knowledge/raw/doj-state-or-us-the-coalition-of-states-objection-to-the-debtors-additional-stalking-horse-sale.pdf",
+      "fileName": "doj-state-or-us-the-coalition-of-states-objection-to-the-debtors-additional-stalking-horse-sale.pdf",
+      "fileSize": "49202740 bytes",
+      "tags": [
+        "PDF自动入库",
+        "组织设计",
+        "证据边界",
+        "俄勒冈州司法部门公开托管"
+      ],
+      "originalUrl": "https://www.doj.state.or.us/wp-content/uploads/2026/11/The-Coalition-of-States-Objection-to-the-Debtors-Additional-Stalking-Horse-Sale.pdf"
     }
   ]
 }
