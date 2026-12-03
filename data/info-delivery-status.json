@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T02:45:48.255Z",
+  "checkedAt": "2026-12-03T12:42:31.293Z",
   "module": "info-delivery",
   "date": "2026-12-03",
   "timezone": "Asia/Shanghai",
@@ -14,5 +14,5 @@
   "issues": [],
   "remoteErrors": [],
   "receiptMeaning": "只确认当日文件、审计状态及线上内容一致，不代表人工已认可内容价值。",
-  "runUrl": "https://github.com/JordanFu/talotd/actions/runs/47022267581"
+  "runUrl": "https://github.com/JordanFu/talotd/actions/runs/47108026379"
 }
