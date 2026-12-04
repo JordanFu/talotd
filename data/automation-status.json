@@ -33,10 +33,10 @@
       "runUrl": "https://github.com/JordanFu/talotd/actions/runs/47267902573"
     },
     "topicProjects": {
-      "qualityStatus": "warn",
+      "qualityStatus": "pass",
       "today": "2026-12-04",
-      "todayStatus": "scheduled",
-      "latestFormalDate": "2026-12-02",
+      "todayStatus": "formal",
+      "latestFormalDate": "2026-12-04",
       "pendingRerunDates": [
         "2026-12-03",
         "2026-12-01",
