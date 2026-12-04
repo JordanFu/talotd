@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:01:01.147Z",
+  "generatedAt": "2026-12-04T02:16:13.899Z",
   "module": "automation",
   "qualityStatus": "warn",
   "chains": {
@@ -10,13 +10,13 @@
       "newFactCount": 5
     },
     "infoDelivery": {
-      "checkedAt": "2026-12-03T16:01:00.602Z",
+      "checkedAt": "2026-12-04T02:16:13.138Z",
       "module": "info-delivery",
       "date": "2026-12-04",
       "timezone": "Asia/Shanghai",
       "scheduledAt": "09:40",
       "deadline": "11:30",
-      "status": "scheduled",
+      "status": "running-window",
       "qualityStatus": "warn",
       "cardCount": 0,
       "gapRecordCount": 0,
@@ -30,12 +30,12 @@
       ],
       "remoteErrors": [],
       "receiptMeaning": "只确认当日文件、审计状态及线上内容一致，不代表人工已认可内容价值。",
-      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/47145163961"
+      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/47250076822"
     },
     "topicProjects": {
       "qualityStatus": "warn",
-      "today": "2026-12-03",
-      "todayStatus": "fallback",
+      "today": "2026-12-04",
+      "todayStatus": "scheduled",
       "latestFormalDate": "2026-12-02",
       "pendingRerunDates": [
         "2026-12-03",
@@ -69,14 +69,14 @@
     },
     "knowledgeLint": {
       "qualityStatus": "pass",
-      "latestCatalogDate": "2026-12-03",
+      "latestCatalogDate": "2026-12-04",
       "reportCount": 347,
       "privatePathLeakCount": 0
     },
     "linkCheck": {
       "qualityStatus": "warn",
       "brokenCount": 0,
-      "checkedAt": "2026-12-03T16:01:00.552Z"
+      "checkedAt": "2026-12-04T02:16:13.084Z"
     },
     "githubActionsFallback": {
       "status": "pass",
@@ -100,15 +100,14 @@
       "criticalIssues": []
     },
     "localFormalTask": {
-      "status": "manual-check-required",
+      "status": "scheduled",
       "evidence": "仅根据 topic-projects manifest 判断；无法从云端伪造本地正式运行完成。"
     }
   },
   "warnings": [
-    "信息库交付待核验：scheduled",
+    "信息库交付待核验：running-window",
     "信息库质量为 warn",
     "专题研究状态为 warn",
-    "本地正式任务无法确认已完成，需要人工补跑或等待正式自动化",
     "专题待正式重跑 27 天"
   ],
   "criticalIssues": [],
