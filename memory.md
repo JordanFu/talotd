@@ -30,3 +30,10 @@
 - **受影响日期：**2026-11-29；首次同步时本地提交为 `a9f87e2c`。
 - **原因：**首次 `git pull --rebase origin main` 连接 GitHub HTTPS 443 超时，无合并或 rebase 冲突。先以官方 API 只读确认远端提交，再通过同一远端重试。
 - **恢复状态：**重试成功，正式主工作目录快进至 `24d98b2c`，与远端读数相符；确认后才写入报告。不遗留待恢复的 rebase 或未同步工作区。
+
+## 2026-12-04｜仓库缺失与网络阻塞（通过只读 GitHub 连接写回）
+
+- **受影响日期：**2026-12-04。
+- **原因：**开工时 /private/tmp/ODIC-current 不是完整 Git 仓库；重新 clone 与 shell GitHub 访问均因 DNS Could not resolve host: github.com 失败。
+- **恢复动作：**使用 GitHub 只读连接核对远端 12/4 信息卡，并通过受控 GitHub 内容更新将四专题、总览、HTML、首页入口、manifest、项目状态、候选和审计写回 main；本地完整 rebase 与 Pages 在线回执仍待网络恢复。
+- **限制：**指定公众号和上游 12/4 日志仍未取得；本次不修改 digest、daily、daily-report、knowledge 正文。
