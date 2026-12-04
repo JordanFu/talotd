@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:14:05.448Z",
+  "generatedAt": "2026-12-04T21:33:57.884Z",
   "module": "info-feed",
   "qualityStatus": "fail",
   "latestDate": "2026-12-04",
@@ -1043,7 +1043,9 @@
     "最新日期同一子主题超过 40%：43%；需要关注广谱雷达覆盖。",
     "external link not hard-checked in Phase 1"
   ],
-  "criticalIssues": [],
+  "criticalIssues": [
+    "一方内部链接存在断链：1 条；需先运行或修复链接检查。"
+  ],
   "brokenLinks": [
     {
       "type": "public-scan",
@@ -1054,7 +1056,7 @@
     }
   ],
   "links": {
-    "checkedAt": "2026-12-04T19:16:41.635Z",
+    "checkedAt": "2026-12-04T21:35:05.343Z",
     "qualityStatus": "fail",
     "firstPartyChecked": 6326,
     "externalWarnings": 12,

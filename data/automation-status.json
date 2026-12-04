@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:16:42.143Z",
+  "generatedAt": "2026-12-04T21:35:06.061Z",
   "module": "automation",
   "qualityStatus": "fail",
   "chains": {
@@ -10,7 +10,7 @@
       "newFactCount": 3
     },
     "infoDelivery": {
-      "checkedAt": "2026-12-04T19:16:41.678Z",
+      "checkedAt": "2026-12-04T21:35:05.398Z",
       "module": "info-delivery",
       "date": "2026-12-05",
       "timezone": "Asia/Shanghai",
@@ -30,7 +30,7 @@
       ],
       "remoteErrors": [],
       "receiptMeaning": "只确认当日文件、审计状态及线上内容一致，不代表人工已认可内容价值。",
-      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/47406081629"
+      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/47429773086"
     },
     "topicProjects": {
       "qualityStatus": "fail",
@@ -76,7 +76,7 @@
     "linkCheck": {
       "qualityStatus": "fail",
       "brokenCount": 1,
-      "checkedAt": "2026-12-04T19:16:41.635Z"
+      "checkedAt": "2026-12-04T21:35:05.343Z"
     },
     "githubActionsFallback": {
       "status": "pass",
