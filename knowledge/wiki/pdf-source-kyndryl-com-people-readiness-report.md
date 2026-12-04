@@ -62,6 +62,16 @@ people readiness report 已作为日报/周报 PDF 证据源入库，当前需�
 ## 被引用位置
 
 - `daily/2026-12-04.md:64`：Kyndryl 2026 People Readiness Report
+- `specials/ai-org-talent-mechanism/2026-12-04/00-overview.md:22`：Kyndryl报告
+- `specials/ai-org-talent-mechanism/2026-12-04/01-flat-organization.md:42`：报告
+- `specials/ai-org-talent-mechanism/2026-12-04/01-flat-organization.md:78`：Kyndryl People Readiness Report
+- `specials/ai-org-talent-mechanism/2026-12-04/02-talent-density.md:20`：Kyndryl 报告
+- `specials/ai-org-talent-mechanism/2026-12-04/02-talent-density.md:91`：Kyndryl People Readiness Report
+- `specials/ai-org-talent-mechanism/2026-12-04/03-job-family-career-architecture.md:46`：报告 PDF
+- `specials/ai-org-talent-mechanism/2026-12-04/03-job-family-career-architecture.md:81`：Kyndryl People Readiness Report
+- `specials/ai-org-talent-mechanism/2026-12-04/04-promotion-system.md:58`：报告
+- `specials/ai-org-talent-mechanism/2026-12-04/04-promotion-system.md:98`：Kyndryl 2026 People Readiness Report
+- `specials/ai-org-talent-mechanism/2026-12-04/information-candidates.md:10`：报告 PDF
 
 ## 后续精读任务
 

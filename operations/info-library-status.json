@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:53:54.724Z",
+  "generatedAt": "2026-12-04T19:14:05.448Z",
   "module": "info-feed",
   "qualityStatus": "warn",
   "latestDate": "2026-12-04",
@@ -426,11 +426,11 @@
   },
   "homepageBridge": {
     "digestLatestDate": "2026-12-04",
-    "latestScanDate": "2026-12-03",
+    "latestScanDate": "2026-12-04",
     "freshnessStatus": "pass",
     "ageDays": 1,
     "maxAgeDays": 1,
-    "latestScanUrl": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-03.html",
+    "latestScanUrl": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-04.html",
     "publicMirrorUrl": "https://jordanfu.github.io/org-intelligence-info/",
     "checkedBy": "scripts/check-public-links.js",
     "status": "pending-link-check"
@@ -1045,11 +1045,23 @@
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": null,
-    "qualityStatus": "pending",
-    "firstPartyChecked": 0,
-    "externalWarnings": 0,
-    "brokenCount": 0
+    "checkedAt": "2026-12-04T08:00:12.593Z",
+    "qualityStatus": "warn",
+    "firstPartyChecked": 6316,
+    "externalWarnings": 12,
+    "brokenCount": 0,
+    "publicScanBridge": [
+      {
+        "ok": true,
+        "status": 200,
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-03.html"
+      },
+      {
+        "ok": true,
+        "status": 200,
+        "url": "https://jordanfu.github.io/org-intelligence-info/"
+      }
+    ]
   },
   "governance": "信息库负责广谱前沿雷达；专题项目负责假设检验；知识库负责长期复利，三者分开治理、周期互补。"
 }

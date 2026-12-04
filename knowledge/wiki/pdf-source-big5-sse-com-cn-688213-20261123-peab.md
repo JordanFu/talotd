@@ -49,8 +49,6 @@ status: 5页公告全文已读；未回溯完整激励计划与个人兑现
 - `specials/ai-org-talent-mechanism/2026-11-23/research-audit.md:27`：思特威上交所公告
 - `specials/ai-org-talent-mechanism/weekly/2026-W48-detailed.md:249`：思特威上交所公告
 - `specials/ai-org-talent-mechanism/weekly/2026-W48.md:249`：思特威上交所公告
-- `specials/ai-org-talent-mechanism/weekly/latest-detailed.md:249`：思特威上交所公告
-- `specials/ai-org-talent-mechanism/weekly/latest.md:249`：思特威上交所公告
 
 ## 后续核验
 
