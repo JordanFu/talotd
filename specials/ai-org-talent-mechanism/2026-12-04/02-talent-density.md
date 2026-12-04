@@ -1,53 +1,93 @@
 # 2026-12-04｜专题二：高人才密度与复合型人才机制
 
-> 语言规则：正文统一中文主叙事；必要英文术语采用“中文（English）”首次括注，禁止在中文句子中直接夹杂 manager、owner、workflow、rubric 等 ABC 表达。
+> 读者应该带走什么：今天能确认的是培训、岗位设计与人才治理被放进同一条链条里；不能把证书、招聘职责或自报晋升直接当作高密度人才已经形成。真正要追的是谁拿到真实任务、谁得到指导与授权、谁获得可核的回报。
 
-> 研究状态记录 / 非决策稿：本文件只用于记录“自动化已触发但尚未完成正式研究”的状态，不能作为 CEO 决策稿。正式日报必须由四课题代理、四渠道代理和主代理交叉证伪后重跑；若未完成，不用通用判断冒充结论。
+> 取证窗口：北京时间 12/3 18:00—12/4 18:00。对于 12 月 2 日以前发生的披露，只作背景或持续追踪，不重复计算为今日新增。调查、自报、招聘和公告均按证据等级拆开。
 
-## 今日一句话结论
+## 1. 今日一句话专题判断
 
-今日暂不形成正式结论：当前仅完成兜底记录，缺少当日新增一手事实、反例、薪酬/JD 信号和多源互证，不满足 CEO 决策质量门槛。
+**高人才密度的瓶颈不是“有没有课程”，而是培训、真实工作样本、岗位授权和回报是否连成可复核的链条；今日没有足够证据证明培训后晋升、留任或净生产力已经改善。**
 
-## 今日核心判断
+## 2. 今日新增事实
 
-1. **不升级为结论。可信度：低。** 现有来源池只能说明这些方向值得追踪，不能证明今日发生了新的岗位、职级、薪酬或组织改革事实。
-2. **必须补齐上下文后再判断。可信度：高。** 正式研究需要还原主体、时间线、改革动作、员工影响、薪酬/激励承接和争议信息，否则只是信息堆叠。
-3. **宁可标注缺口，也不输出空泛总结。可信度：高。** 兜底自动化的价值是提醒缺口与触发重跑，不是生成看似完整但不可追溯的报告。
+1. **AI Ready Ohio 分开公布认证与岗位结果。** 项目方称 2026 年有 3,025 人获证、试点以来 3,402 人获证、累计 5,030 张证书和 1,400 多家组织参与；参与者自报 100 多人晋升或扩责、70 多人获得新岗位，并称 67% 的参与者和组织把 AI 带入日常工作。[项目方原文](https://www.aireadyamerica.org/news/ai-ready-ohio-beat-its-2026-goal)（L2：项目方记录；晋升、新聘和应用为参与者自报，非雇主核验）。
+2. **赛诺菲拟任命正式 CPO 进入执行委员会。** 公司 12 月 2 日公告任命 Khadija Ben Hammada 为 Chief People Officer，拟加入执行委员会并直接向 CEO 汇报，计划 2027 年 3 月 5 日生效；公告未披露预算、具体授权或员工制度变化。[赛诺菲公告](https://www.sanofi.com/en/media-room/press-releases/2026/2026-12-02-06-30-00-3413647)（L2：公司一手，但为未来生效安排）。
+3. **Oakleaf 公开招聘把岗位架构、职级、激励和系统实施放到一个临时项目岗位。** Reward & Job Architecture Lead 负责全球岗位架构、职级、2027 激励框架、薪资范围、薪酬定位、校准、透明薪酬和 Workday-ready 岗位资料，项目涉及 17 个国家和 1,000 多名员工，合同六个月、最高 600 英镑/天。[招聘全文](https://www.oakleafpartnership.com/jobs/interim-reward-and-job-architecture-lead-6-months-cr-016331)（L1：招聘方原文；匿名客户、未到岗、报价上限不等于实际薪酬）。
 
-## 今日背景材料
+## 3. 今日核心判断
 
-- 来源池中 IBM、Microsoft、Deloitte、McKinsey、Mercer、EY、Payscale 等材料仍可作为后续研究入口，但今日未完成逐条复核，暂不形成结论。
-- 继续关注 岗位与工作流重设计、智能体治理、基于技能的薪酬 和 薪酬带宽 等方向，但必须用当日新证据验证。
-- 当前最重要的缺口不是“缺文字”，而是缺新增事实、证据解释、反例、落地细节和可追溯来源之间的逻辑链。
+1. **把“训练参加”与“岗位胜任”拆成不同验收点。可信度：高（机制判断）。** 证据基础：Ohio 将证书、晋升自报、新岗位自报分别列出；没有雇主回执和分母。重要性：否则证书数量会被误读为人才密度或生产力提升。反例：小型企业可能口头完成转岗、未公开记录，需后续核实。
+2. **高密度人才机制必须提供可比的真实工作机会。可信度：中。** 证据基础：项目方称组织应用 AI，但没有说明谁获得真实任务、导师或正常工时；Kyndryl 调查报告的背景结果显示员工准备度与组织采用率可能不匹配。[Kyndryl 报告](https://www.kyndryl.com/content/dam/kyndrylprogram/doc/en/2026/people-readiness-report.pdf)。重要性：若项目只把机会给已经被看见的人，组织会把资源差异误判为能力差异。
+3. **人才治理进入经营层，不等于人才密度已经提升。可信度：高（边界判断）。** 证据基础：赛诺菲拟任 CPO 进入执行委员会、直报 CEO，但尚无预算、决策权限和结果。重要性：要跟踪负责人是否有能力改变岗位、培训和奖励接口，而不只是头衔。
+4. **复合型人才的评价应同时看交付、风险复核和求助判断。可信度：中。** 证据基础：Oakleaf 岗位把架构、激励、系统字段和校准放在一起；Kyndryl 旧线提醒岗位重设计与治理准备可能脱节。重要性：只看模型或作品速度会忽略隐私、异常处理、跨团队责任。
 
-## 今日新增证据地图
+## 4. 背景材料与案例事实还原
 
-| 渠道 | 当前状态 | 必须补齐 |
+### 案例 A：AI Ready Ohio
+
+- **背景：** 项目面向州内企业和员工开展 AI 训练，2026 年度结果于 12 月 1 日公布，属于持续项目后续披露，不是今日新建制度。
+- **时间线：** 年度认证数、累计证书、参与组织数先公布；随后将晋升、扩责和新岗位作为参与者自报结果展示。
+- **动作与机制：** 课程、认证和组织参与被放在同一项目叙事中；但原文没有给出按参与者资格、培训完成、岗位变化和雇主确认分层的完整分母。
+- **结果与争议：** 可确认项目方记录的认证与组织参与；不能确认晋升是正式任命、薪酬变化还是临时扩责，也不能把节省时间的估算当实测净收益。
+- **可借鉴点：** 建立“训练—作品—岗位—实付”四张已有数据表，追踪同一人群。
+- **不可照搬点：** 不把自报百分比和证书数直接转成企业 KPI 或人才密度结论。
+
+### 案例 B：赛诺菲人才负责人治理位置
+
+- **背景：** 公司先有临时负责人安排，再公告外部 CPO 拟于 2027 年 3 月生效并进入执行委员会。
+- **动作与机制：** 负责人直报 CEO，拟在经营层讨论组织与人才议题；公告没有给出具体预算、团队规模和决策清单。
+- **结果与争议：** 可确认的是拟任、拟入执委和拟生效日期；不能写成已经获得授权、完成制度改革或带来员工晋升。
+- **可借鉴点：** 对人才负责人同时记录汇报线、预算、治理接口、任命生效和前任交接。
+- **不可照搬点：** 不以进入执行委员会自动判断人才密度或组织绩效提升。
+
+### 案例 C：Oakleaf Reward & Job Architecture Lead
+
+- **背景：** 并购整合后，匿名客户为全球岗位和奖励项目招聘六个月临时负责人。
+- **动作与机制：** JD 把岗位族群、职级、薪资带、激励框架、薪酬校准、透明薪酬和 Workday 字段联动。
+- **结果与争议：** 只能确认企业希望购买一套复合能力；不能确认客户已完成岗位映射、录用结果、薪酬公平或员工留任。
+- **可借鉴点：** 高密度人才的工作样本应跨架构、数据、沟通和系统落地，而不是一项模型技能。
+- **不可照搬点：** 招聘上限 600 英镑/天不是普遍市场薪酬，也不等于内部员工实际获得溢价。
+
+## 5. Context层：暂不形成结论，但提示我们关注……
+
+- Kyndryl 报告称 57% 受访组织报告广泛 AI 采用、仅 23% 认为员工已准备好、79% 担心 AI 跑在能力和治理前面；它是供应商调查，不能外推所有企业，也不能证明岗位重设计有效。
+- Cognizant 旧线将岗位标成 current、evolving、future，并称薪酬、职级、汇报经理和绩效流程暂不改变。这提示岗位状态可以先于职级变化，但原始内部备忘录未取得，不能写成正式制度。[Mint报道](https://www.livemint.com/companies/cognizant-to-tie-job-titles-to-ai-adoption-in-major-workforce-revamp/amp-11794319497907.html)
+- Boston Scientific 招聘摘要把 AI 岗位设计与 workforce planning、绩效和 Total Rewards 相连；页面正文受系统限制，准确首发时间、到岗和权限待核。[招聘页](https://bostonscientific.eightfold.ai/careers/job/563602811835918?hl=es)
+- 指定公众号「AI组织进化论」原文仍未取得；覆盖缺口不等于没有内容。
+
+## 6. 证据地图
+
+| 渠道 | 本轮证据 | 可支持／不可支持 |
 |---|---|---|
-| 官方/一手 | 待检索 | 公司公告、IR/SEC、官方博客、制度手册、招聘页原文 |
-| 权威媒体与案例 | 待检索 | Reuters/FT/WSJ/咨询报告中的事实、时间线、争议 |
-| 社媒/职场平台 | 待检索 | 只收线索，不当结论；记录关键词和待验证方向 |
-| 招聘 JD 与薪酬 | 待检索 | 头衔、职责、薪资区间、职级、地区、个人贡献者/管理者 边界 |
+| 官方公司公告 | 赛诺菲 CPO 任命 | 支持拟任、生效时间、汇报对象；不支持授权和员工结果 |
+| 项目与研究报告 | AI Ready Ohio、Kyndryl | 支持项目记录和调查口径；不支持晋升因果、实际净节省或留任 |
+| 招聘与薪酬 | Oakleaf、Boston Scientific | 支持岗位职责和市场线索；不支持到岗、实际付薪和组织结果 |
+| 媒体与内部线索 | Cognizant 旧线、12/3 晨库 | 作为背景和追踪线索；未取得原始制度的不得升级为事实 |
 
-## 线索层
+## 7. 对我们的行动启发
 
-- 追踪 FDE、AI 工作流负责人、智能体运营、AI 治理（AI governance）、基于技能的薪酬等头衔是否形成稳定 岗位族群。
-- 追踪中国公司是否用技能标签、稀缺系数、项目激励替代新增岗位序列。
-- 追踪“执行层角色变宽”与“核心专家能力深化”是否同时出现，而不是只看单向趋势。
+选择一个低风险、真实交付场景做试点，例如客服知识助手的答案核验。为参与者提供相同脱敏材料、工具、导师和正常工时；先观察解释错误、升级求助和复核质量，再决定是否扩大项目。
 
-## 待补齐的落地问题
+- **识别：** 同岗位候选人用结构化工作样本，看归因、反例和风险判断，不用作品数量替代胜任。
+- **发现：** 公布项目机会、名额、支持与选入依据，允许自荐和轮换；不要求员工额外写证明性日报。
+- **激励：** 临时项目奖金、专项津贴、正式岗位和股权分开记录；先核实实付，再谈留任。
+- **授权：** 明确哪些数据可用、谁签字、何时暂停、如何撤回；先减旧任务再增加学习任务。
+- **留任：** 30/90/180 日追踪同一人群获得的任务、授权、薪酬、返工和可避免加班；不采个人会话或私用提示词。
 
-正式重跑必须回答：复合型人才的能力证据是什么、是否有招聘/JD/薪酬信号、是否存在验证和治理能力的溢价、组织如何避免把“少招人”包装成高人才密度。
+**管理层该问：** 我们说某个人“还没准备好”时，是否给过与已入选者相当的工具、时间、导师和真实任务？培训后拿到的是带薪成长和决定权，还是更多责任？
 
-## 来源索引
+## 8. 待验证清单与下一步搜索路径
 
-- [IBM Think 2026 recap](https://www.ibm.com/think/news/think-2026-ai-recap)：智能体式 AI（agentic AI）规模化、Bob 工具、治理与生产率
-- [Microsoft Work Trend Index 2026](https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization)：人机协同能动性（human-agent agency）、运营模式重设计（operating model redesign）
-- [Deloitte：人机协同 AI 运营模式](https://www.deloitte.com/us/en/insights/topics/talent/operating-models-for-humans-ai-agents.html)：84% 的公司尚未围绕 AI 重新设计岗位；智能体运营模式
-- [McKinsey：AI 优先技术人才体系](https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/designing-an-end-to-end-technology-workforce-for-the-ai-first-era)：AI 优先技术人才、深度专家、产品/平台模式
-- [Mercer Global Talent Trends 2026](https://www.mercer.com/about/newsroom/mercer-s-global-talent-trends-2026-report/)：工作重设计、技能作为价值货币、人机协作
-- [EY Future of Pay 2026](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/newsroom/2026/02/ey-future-of-pay-report-2026.pdf)：AI 技能溢价、基于技能的薪酬、退出条款（sunset clauses）
-- [Payscale 2026 薪酬最佳实践报告](https://www.payscale.com/press-releases/2026-compensation-best-practices-report)：AI 技能薪酬、薪酬公平
-- [CHRO Association 2026 Survey](https://www.chro.org/documents/d/guest/2026_chro_survey_key_findings_p)：中层阻力、CHRO 议题
-- [OD Intelligence Center 知识库](./knowledge/wiki/zhiyinlou-hr-thematic-index-2026-05-13.md)：AI+HR、薪酬福利、组织发展精读池
-- [微信公众号「AI组织进化论」](wechat:AI组织进化论)：国内垂直内容源；作为背景材料和线索源使用，拿到原文链接或多源互证后才能进入结论层
+1. 补 AI Ready Ohio 的雇主核验、晋升/新岗位分母、重复人和 90 天后工作质量。
+2. 跟踪赛诺菲 2027 年 3 月 5 日任命生效、预算、团队和人才治理议程。
+3. 核 Oakleaf 客户实际录用、岗位映射、薪资校准和 Workday 字段上线，区分报价与实付。
+4. 对照 Kyndryl 调查样本和行业差异，寻找同一企业的岗位设计、培训参与和员工负担数据。
+
+## 9. 来源索引
+
+- [AI Ready Ohio 结果](https://www.aireadyamerica.org/news/ai-ready-ohio-beat-its-2026-goal)
+- [赛诺菲公告](https://www.sanofi.com/en/media-room/press-releases/2026/2026-12-02-06-30-00-3413647)
+- [Oakleaf Reward & Job Architecture Lead](https://www.oakleafpartnership.com/jobs/interim-reward-and-job-architecture-lead-6-months-cr-016331)
+- [Kyndryl People Readiness Report](https://www.kyndryl.com/content/dam/kyndrylprogram/doc/en/2026/people-readiness-report.pdf)
+- [Cognizant 旧线报道](https://www.livemint.com/companies/cognizant-to-tie-job-titles-to-ai-adoption-in-major-workforce-revamp/amp-11794319497907.html)
+- [Boston Scientific招聘页](https://bostonscientific.eightfold.ai/careers/job/563602811835918?hl=es)
