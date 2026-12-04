@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-04T02:16:13.899Z",
+  "generatedAt": "2026-12-04T04:37:39.480Z",
   "module": "automation",
-  "qualityStatus": "warn",
+  "qualityStatus": "fail",
   "chains": {
     "infoFeed": {
-      "qualityStatus": "warn",
+      "qualityStatus": "fail",
       "latestDate": "2026-12-03",
       "latestCardCount": 11,
       "newFactCount": 5
     },
     "infoDelivery": {
-      "checkedAt": "2026-12-04T02:16:13.138Z",
+      "checkedAt": "2026-12-04T04:37:38.967Z",
       "module": "info-delivery",
       "date": "2026-12-04",
       "timezone": "Asia/Shanghai",
       "scheduledAt": "09:40",
       "deadline": "11:30",
-      "status": "running-window",
-      "qualityStatus": "warn",
+      "status": "overdue",
+      "qualityStatus": "fail",
       "cardCount": 0,
       "gapRecordCount": 0,
       "localReady": false,
@@ -30,7 +30,7 @@
       ],
       "remoteErrors": [],
       "receiptMeaning": "只确认当日文件、审计状态及线上内容一致，不代表人工已认可内容价值。",
-      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/47250076822"
+      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/47267902573"
     },
     "topicProjects": {
       "qualityStatus": "warn",
@@ -105,11 +105,12 @@
     }
   },
   "warnings": [
-    "信息库交付待核验：running-window",
     "信息库质量为 warn",
     "专题研究状态为 warn",
     "专题待正式重跑 27 天"
   ],
-  "criticalIssues": [],
+  "criticalIssues": [
+    "信息库当日交付未完成：overdue"
+  ],
   "operatingRule": "GitHub Actions 只能兜底、审计和记录状态；正式研究完成只能由 formal 条件确认。"
 }
