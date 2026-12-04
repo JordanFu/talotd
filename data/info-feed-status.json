@@ -1,9 +1,5 @@
 {
-<<<<<<< HEAD
-  "generatedAt": "2026-12-04T02:15:18.330Z",
-=======
-  "generatedAt": "2026-12-04T05:28:18.634Z",
->>>>>>> 6a71e717 (auto-sync: 2026-12-04 14:00 - 更新数据)
+  "generatedAt": "2026-12-04T07:53:54.724Z",
   "module": "info-feed",
   "qualityStatus": "warn",
   "latestDate": "2026-12-04",
@@ -1050,17 +1046,10 @@
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-<<<<<<< HEAD
-    "checkedAt": "2026-12-04T02:16:13.084Z",
+    "checkedAt": "2026-12-04T08:00:12.593Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6295,
-    "externalWarnings": 26,
-=======
-    "checkedAt": "2026-12-04T05:28:20.893Z",
-    "qualityStatus": "warn",
-    "firstPartyChecked": 6290,
+    "firstPartyChecked": 6316,
     "externalWarnings": 12,
->>>>>>> 6a71e717 (auto-sync: 2026-12-04 14:00 - 更新数据)
     "brokenCount": 0,
     "publicScanBridge": [
       {
