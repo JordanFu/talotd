@@ -9133,6 +9133,32 @@
         "俄勒冈州司法部门公开托管"
       ],
       "originalUrl": "https://www.doj.state.or.us/wp-content/uploads/2026/11/The-Coalition-of-States-Objection-to-the-Debtors-Additional-Stalking-Horse-Sale.pdf"
+    },
+    {
+      "id": "p207",
+      "title": "people readiness report",
+      "originalTitle": "people readiness report",
+      "author": "kyndryl.com",
+      "publisher": "kyndryl.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计",
+        "人才发展"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-04",
+      "description": "people readiness report 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计、人才发展。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-kyndryl-com-people-readiness-report.md",
+      "rawFile": "./knowledge/raw/kyndryl-com-people-readiness-report.pdf",
+      "fileName": "kyndryl-com-people-readiness-report.pdf",
+      "fileSize": "9960902 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "人才发展",
+        "kyndryl.com"
+      ],
+      "originalUrl": "https://www.kyndryl.com/content/dam/kyndrylprogram/doc/en/2026/people-readiness-report.pdf"
     }
   ]
 }
