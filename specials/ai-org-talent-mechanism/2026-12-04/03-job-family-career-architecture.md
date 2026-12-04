@@ -1,53 +1,82 @@
-# 2026-12-04｜专题三：岗位、族群、序列持续建设
+# 2026-12-04｜专题三：岗位、族群、序列的持续建设
 
-> 语言规则：正文统一中文主叙事；必要英文术语采用“中文（English）”首次括注，禁止在中文句子中直接夹杂 manager、owner、workflow、rubric 等 ABC 表达。
+> 读者应该带走什么：今天新增的是岗位架构与奖励项目被放进同一个治理问题，而不是“AI岗位已经统一”。先用岗位状态、职责和技能标签记录变化；只有职责稳定、级差可评价、预算与市场证据连续出现，才新增职族或序列。
 
-> 研究状态记录 / 非决策稿：本文件只用于记录“自动化已触发但尚未完成正式研究”的状态，不能作为 CEO 决策稿。正式日报必须由四课题代理、四渠道代理和主代理交叉证伪后重跑；若未完成，不用通用判断冒充结论。
+> 取证窗口：北京时间 2026-12-03 18:00—2026-12-04 18:00。招聘、调查、公告和项目计划分层；均不自动等于已任用、已生效或已产生薪酬结果。
 
-## 今日一句话结论
+## 1. 今日一句话专题判断
 
-今日暂不形成正式结论：当前仅完成兜底记录，缺少当日新增一手事实、反例、薪酬/JD 信号和多源互证，不满足 CEO 决策质量门槛。
+Oakleaf 的 Reward & Job Architecture Lead 招聘把岗位映射、职级、薪资区间、2027 激励和 Workday-ready 资料放进同一个整合项目，说明岗位架构需要同时连接奖励和系统；但它仍是匿名客户的临时岗位，不能写成已完成的岗位序列变革。
 
-## 今日核心判断
+## 2. 今日新增事实（可追溯）
 
-1. **不升级为结论。可信度：低。** 现有来源池只能说明这些方向值得追踪，不能证明今日发生了新的岗位、职级、薪酬或组织改革事实。
-2. **必须补齐上下文后再判断。可信度：高。** 正式研究需要还原主体、时间线、改革动作、员工影响、薪酬/激励承接和争议信息，否则只是信息堆叠。
-3. **宁可标注缺口，也不输出空泛总结。可信度：高。** 兜底自动化的价值是提醒缺口与触发重跑，不是生成看似完整但不可追溯的报告。
+1. **Oakleaf 招聘方公开 Reward & Job Architecture Lead。** 职位覆盖 17 个国家、1000 多名员工的并购整合，负责全球岗位架构、职级、2027 激励框架、薪资范围、薪酬定位、校准、透明薪酬及 Workday-ready 岗位资料；英国远程六个月合同，报价最高 600 英镑/天。[招聘全文](https://www.oakleafpartnership.com/jobs/interim-reward-and-job-architecture-lead-6-months-cr-016331)（L2，招聘方原文；客户匿名、结果待核）。
+2. **工信部“智赋万企”通知把前线部署工程师作为探索方向。** 政策服务链包括需求诊断、方案设计、快速开发、部署验证和迭代优化，并要求分层培训管理人员与技术人员。[工信部通知](https://www.miit.gov.cn/jgsj/qyj/wjfb/art/2026/art_e0077ad6688145278b094975cb3097c0.html)（L2，政策设计；不是现有企业编制或招聘结果）。
+3. **Boston Scientific 招聘摘要把 AI 岗位设计连接到绩效和 Total Rewards。** 公开摘要描述 HR Director 将与 Talent Management、Total Rewards、workforce planning、招聘和绩效连接，并承担组织变革与人员焦虑议题；页面正文与到岗状态未完全取得。[公开招聘摘要](https://bostonscientific.eightfold.ai/careers/job/563602811835918?hl=es)（L1，招聘线索）。
 
-## 今日背景材料
+## 3. 今日核心判断
 
-- 来源池中 IBM、Microsoft、Deloitte、McKinsey、Mercer、EY、Payscale 等材料仍可作为后续研究入口，但今日未完成逐条复核，暂不形成结论。
-- 继续关注 岗位与工作流重设计、智能体治理、基于技能的薪酬 和 薪酬带宽 等方向，但必须用当日新证据验证。
-- 当前最重要的缺口不是“缺文字”，而是缺新增事实、证据解释、反例、落地细节和可追溯来源之间的逻辑链。
+1. **岗位架构必须与奖励、系统字段和治理人一起设计。可信度：高（限机制需求）。** 证据基础：Oakleaf 职责同时覆盖职级、薪资带、激励、校准和 Workday 资料。为什么重要：只有把岗位、级差、奖金资格与系统写回连起来，员工才知道岗位变化是否会影响回报；但招聘职责不能证明项目已落地。
+2. **AI变化的第一步可用“状态标签”而非新序列。可信度：中。** 证据基础：Cognizant 旧线报道把角色分为 current/evolving/future，并暂不改变薪酬、职级、经理和绩效流程。[Mint报道](https://www.livemint.com/companies/cognizant-to-tie-job-titles-to-ai-adoption-in-major-workforce-revamp/amp-11794319497907.html)是媒体转述，未取得内部备忘录全文。为什么重要：状态标签能承载工作变化，又避免把探索直接固化为降级或加薪。
+3. **驻企部署工程师是职责链，不是自动独立职族。可信度：中。** 证据基础：工信部通知的五步链条与 Persistent 前线工程计划均强调交付、治理和验证。为什么重要：若同类职责只在试点期出现，用项目角色与技能标签更灵活；只有持续有岗位需求、独立能力级差和预算，才有必要建序列。
+4. **岗位架构与薪酬带宽的变化需要市场和内部证据同时成立。可信度：高（方法判断）。** 证据基础：Oakleaf 的薪资报价是临时岗位上限，不是客户员工市场价；Boston Scientific 只是招聘摘要。为什么重要：JD 的薪酬或标题不能直接证明组织为关键人才扩带宽；需核同岗多来源薪酬、任用数量和内部公平。
 
-## 今日新增证据地图
+## 4. 背景材料与案例事实还原
 
-| 渠道 | 当前状态 | 必须补齐 |
+### 案例 A：Oakleaf 临时整合负责人
+
+- **背景：** 并购后匿名客户需要在 17 个国家、1000 多名员工范围内整合岗位架构和奖励。
+- **时间线：** 11 月 13 日公开招聘，申请截止 12 月 11 日；岗位计划为六个月、持续到 2027 年 5 月。
+- **动作与机制：** 由一名临时负责人把岗位映射、职级、薪资范围、市场定位、激励、校准、透明薪酬和 Workday 资料串成一个项目。
+- **结果：** 招聘文本未披露候选人到岗、岗位映射完成度、员工薪酬变化或系统上线结果。
+- **争议与阻碍：** 匿名客户、临时制与多国法规可能使统一岗位和薪带难度很高；不能用 600 英镑/天推断内部员工薪酬。
+- **可借鉴点：** 用一个真实岗位贯通职责、级别、薪酬、激励资格和系统字段，设定例外审批人。
+- **不可照搬点：** 不能把临时岗位、咨询报价或 Workday-ready 描述当作制度已生效。
+
+### 案例 B：工信部“前线部署工程师”探索
+
+- **背景与动作：** 政策要求面向中小企业开展需求诊断、设计、开发、部署验证和迭代优化，探索产业一线部署工程师驻场服务。
+- **时间线：** 12 月 2 日发布，新华社同源材料在 12 月 2 日 19:38（北京时间）公开，处于近窗。
+- **结果与争议：** 目前只看到政策目标，没有首批企业名单、岗位说明、培训人数、岗位等级或项目交付结果。
+- **可借鉴点：** 用五步链条写职责和交接，再按数据、安全、业务拍板等专业技能拆标签。
+- **不可照搬点：** 政策目标不等于企业已经新增岗位或形成稳定职族。
+
+## 5. Context 层：暂不形成结论，但提示我们关注……
+
+- Kyndryl 2026 People Readiness 报告称 57% 受访组织广泛采用 AI、仅 23% 认为员工已准备好，并提到岗位重设计与治理政策缺口；这是供应商调查，不能外推到全部企业或实际薪酬。[报告 PDF](https://www.kyndryl.com/content/dam/kyndrylprogram/doc/en/2026/people-readiness-report.pdf)
+- Cognizant “current/evolving/future”三态岗位模型来自媒体取得的内部备忘录，报道说薪酬、职级和汇报线暂不改变；尚无公司公开全文和后续制度，暂不形成通用模式结论。
+- Boston Scientific 招聘摘要可能显示组织转型负责人将岗位设计接到 Total Rewards，但页面正文受系统限制；暂不判断岗位已到岗或已形成 AI 序列。
+
+## 6. 证据地图
+
+| 渠道 | 证据 | 边界 |
 |---|---|---|
-| 官方/一手 | 待检索 | 公司公告、IR/SEC、官方博客、制度手册、招聘页原文 |
-| 权威媒体与案例 | 待检索 | Reuters/FT/WSJ/咨询报告中的事实、时间线、争议 |
-| 社媒/职场平台 | 待检索 | 只收线索，不当结论；记录关键词和待验证方向 |
-| 招聘 JD 与薪酬 | 待检索 | 头衔、职责、薪资区间、职级、地区、个人贡献者/管理者 边界 |
+| 官方/政策 | 工信部通知、新华社转载 | 支持职责链和政策目标；不支持已任用或成效 |
+| 公司/制度 | Kyndryl 报告、Cognizant 媒体转述 | 调查与转述，方法和时点有限 |
+| 招聘/JD/薪酬 | Oakleaf、Boston Scientific | 支持岗位需求和报价，不支持实际到岗、内部薪带或实施结果 |
+| 内部知识源 | 近日报告与知识卡的岗位状态、岗位维护、奖励分离原则 | 用于校准事实-判断边界，不作为独立外部证据 |
+| 社媒/职场 | 指定公众号原文未取得 | 覆盖缺口，不把未读当作无变化 |
 
-## 线索层
+## 7. 对我们的行动启发
 
-- 追踪 FDE、AI 工作流负责人、智能体运营、AI 治理（AI governance）、基于技能的薪酬等头衔是否形成稳定 岗位族群。
-- 追踪中国公司是否用技能标签、稀缺系数、项目激励替代新增岗位序列。
-- 追踪“执行层角色变宽”与“核心专家能力深化”是否同时出现，而不是只看单向趋势。
+**管理含义：** 今天不新增通用 AI 序列。先建立一张“岗位状态—职责链—技能标签—级别—薪资带—激励资格—系统字段—治理人”映射表，并在一个低风险项目中跑两个周期。
 
-## 待补齐的落地问题
+- **只用技能标签：** 需求仍在试点、职责依赖原岗位、没有稳定预算或岗位数量不足时，使用“部署验证、数据治理、工作流设计”等技能标签。
+- **使用项目角色/专项激励：** 同类任务短期集中且需承担交付风险时，使用项目角色、专项津贴或里程碑奖金；记录实际任务、工时、授权和到账，不把标题变化当晋升。
+- **新建职族/序列：** 连续 2—3 个周期有同类职责、稳定岗位数量、独立能力级差、可比较交付、市场报价和长期预算，并能明确晋升与申诉规则时，提交岗位评审。
+- **不新增序列：** 仅凭一个招聘 JD、政策用语、供应商报告或关键员工个案提出扩带宽时不新增；先验证是否是单人保留诉求、项目峰值或临时稀缺。
 
-正式重跑必须回答：是新建岗位族群、保留技能标签，还是调整薪酬带宽和项目激励；必须同时验证岗位合并与专家岗位深化。
+## 8. 待验证清单与下一步搜索路径
 
-## 来源索引
+1. 跟 Oakleaf 客户后续招聘、任命和 Workday 上线信息，核岗位映射、例外审批、职级和实际奖励变化。
+2. 追工信部首批“前线部署工程师”项目，获取岗位说明、培训小时、部署验收、数据安全责任和企业雇主回执。
+3. 补 Boston Scientific 正文和任命结果，核岗位是否连接绩效、总奖励和 workforce planning 的实际决策权限。
+4. 找 Cognizant 三态标签后续正式制度，区分状态标记与薪酬、职级、汇报线的生效关系。
 
-- [IBM Think 2026 recap](https://www.ibm.com/think/news/think-2026-ai-recap)：智能体式 AI（agentic AI）规模化、Bob 工具、治理与生产率
-- [Microsoft Work Trend Index 2026](https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization)：人机协同能动性（human-agent agency）、运营模式重设计（operating model redesign）
-- [Deloitte：人机协同 AI 运营模式](https://www.deloitte.com/us/en/insights/topics/talent/operating-models-for-humans-ai-agents.html)：84% 的公司尚未围绕 AI 重新设计岗位；智能体运营模式
-- [McKinsey：AI 优先技术人才体系](https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/designing-an-end-to-end-technology-workforce-for-the-ai-first-era)：AI 优先技术人才、深度专家、产品/平台模式
-- [Mercer Global Talent Trends 2026](https://www.mercer.com/about/newsroom/mercer-s-global-talent-trends-2026-report/)：工作重设计、技能作为价值货币、人机协作
-- [EY Future of Pay 2026](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/newsroom/2026/02/ey-future-of-pay-report-2026.pdf)：AI 技能溢价、基于技能的薪酬、退出条款（sunset clauses）
-- [Payscale 2026 薪酬最佳实践报告](https://www.payscale.com/press-releases/2026-compensation-best-practices-report)：AI 技能薪酬、薪酬公平
-- [CHRO Association 2026 Survey](https://www.chro.org/documents/d/guest/2026_chro_survey_key_findings_p)：中层阻力、CHRO 议题
-- [OD Intelligence Center 知识库](./knowledge/wiki/zhiyinlou-hr-thematic-index-2026-05-13.md)：AI+HR、薪酬福利、组织发展精读池
-- [微信公众号「AI组织进化论」](wechat:AI组织进化论)：国内垂直内容源；作为背景材料和线索源使用，拿到原文链接或多源互证后才能进入结论层
+## 9. 来源索引
+
+- [Oakleaf Reward & Job Architecture Lead](https://www.oakleafpartnership.com/jobs/interim-reward-and-job-architecture-lead-6-months-cr-016331)
+- [工信部“智赋万企”通知](https://www.miit.gov.cn/jgsj/qyj/wjfb/art/2026/art_e0077ad6688145278b094975cb3097c0.html)
+- [Boston Scientific 招聘摘要](https://bostonscientific.eightfold.ai/careers/job/563602811835918?hl=es)
+- [Kyndryl People Readiness Report](https://www.kyndryl.com/content/dam/kyndrylprogram/doc/en/2026/people-readiness-report.pdf)
+- [Cognizant 三态岗位报道](https://www.livemint.com/companies/cognizant-to-tie-job-titles-to-ai-adoption-in-major-workforce-revamp/amp-11794319497907.html)
