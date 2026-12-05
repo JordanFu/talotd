@@ -1,18 +1,19 @@
 {
-  "generatedAt": "2026-12-04T21:33:57.756Z",
+  "generatedAt": "2026-12-05T04:43:44.333Z",
   "module": "topic-projects",
   "project": {
     "id": "ai-org-talent-mechanism",
     "title": "AI时代组织与人才机制四课题研究",
     "root": "specials/ai-org-talent-mechanism"
   },
-  "qualityStatus": "fail",
-  "latestFormalDate": "2026-12-04",
+  "qualityStatus": "warn",
+  "latestFormalDate": "2026-12-02",
   "latestAnyDate": "2026-12-05",
   "today": "2026-12-05",
   "todayStatus": "scheduled",
   "latestStatus": "scheduled",
   "pendingRerunDates": [
+    "2026-12-04",
     "2026-12-03",
     "2026-12-01",
     "2026-10-12",
@@ -43,8 +44,8 @@
   ],
   "statusCounts": {
     "scheduled": 1,
-    "formal": 179,
-    "fallback": 27
+    "fallback": 28,
+    "formal": 178
   },
   "statusDefinitions": {
     "formal": "正式决策稿：00-overview、四专题 Markdown、正式入口均存在，且无兜底/待重跑关键词，质量门禁未明确失败。",
@@ -60,58 +61,63 @@
       "isFormal": false,
       "isFallback": false,
       "needsRerun": false,
-      "overview": "specials/ai-org-talent-mechanism/2026-12-05/00-overview.html",
-      "overviewMarkdown": "specials/ai-org-talent-mechanism/2026-12-05/00-overview.md",
-      "index": "specials/ai-org-talent-mechanism/2026-12-05/index.html",
+      "overview": null,
+      "overviewMarkdown": null,
+      "index": null,
       "topicReports": [
         {
           "title": "overview",
-          "markdown": "specials/ai-org-talent-mechanism/2026-12-05/00-overview.md",
-          "html": "specials/ai-org-talent-mechanism/2026-12-05/00-overview.html",
-          "exists": true
+          "markdown": null,
+          "html": null,
+          "exists": false
         },
         {
           "title": "flat-organization",
-          "markdown": "specials/ai-org-talent-mechanism/2026-12-05/01-flat-organization.md",
-          "html": "specials/ai-org-talent-mechanism/2026-12-05/01-flat-organization.html",
-          "exists": true
+          "markdown": null,
+          "html": null,
+          "exists": false
         },
         {
           "title": "talent-density",
-          "markdown": "specials/ai-org-talent-mechanism/2026-12-05/02-talent-density.md",
-          "html": "specials/ai-org-talent-mechanism/2026-12-05/02-talent-density.html",
-          "exists": true
+          "markdown": null,
+          "html": null,
+          "exists": false
         },
         {
           "title": "job-family-career-architecture",
-          "markdown": "specials/ai-org-talent-mechanism/2026-12-05/03-job-family-career-architecture.md",
-          "html": "specials/ai-org-talent-mechanism/2026-12-05/03-job-family-career-architecture.html",
-          "exists": true
+          "markdown": null,
+          "html": null,
+          "exists": false
         },
         {
           "title": "promotion-system",
-          "markdown": "specials/ai-org-talent-mechanism/2026-12-05/04-promotion-system.md",
-          "html": "specials/ai-org-talent-mechanism/2026-12-05/04-promotion-system.html",
-          "exists": true
+          "markdown": null,
+          "html": null,
+          "exists": false
         }
       ],
-      "missingRequired": [],
-      "hasFormalEntry": true,
+      "missingRequired": [
+        "00-overview.md",
+        "01-flat-organization.md",
+        "02-talent-density.md",
+        "03-job-family-career-architecture.md",
+        "04-promotion-system.md"
+      ],
+      "hasFormalEntry": false,
       "qualityGate": {
-        "path": "specials/ai-org-talent-mechanism/quality/2026-12-05.md",
-        "status": "warn-or-unknown"
+        "path": null,
+        "status": "not-found"
       },
       "qualityIssues": [
-        "正文包含兜底/非决策稿/待正式重跑关键词",
-        "未到今日 18:00 正式自动化运行时间；现有内容仅作状态记录"
+        "未到今日 18:00 正式自动化运行时间"
       ]
     },
     {
       "date": "2026-12-04",
-      "status": "formal",
-      "isFormal": true,
-      "isFallback": false,
-      "needsRerun": false,
+      "status": "fallback",
+      "isFormal": false,
+      "isFallback": true,
+      "needsRerun": true,
       "overview": "specials/ai-org-talent-mechanism/2026-12-04/00-overview.html",
       "overviewMarkdown": "specials/ai-org-talent-mechanism/2026-12-04/00-overview.md",
       "index": "specials/ai-org-talent-mechanism/2026-12-04/index.html",
@@ -151,9 +157,11 @@
       "hasFormalEntry": true,
       "qualityGate": {
         "path": "specials/ai-org-talent-mechanism/quality/2026-12-04.md",
-        "status": "pass-or-warn"
+        "status": "warn-or-unknown"
       },
-      "qualityIssues": []
+      "qualityIssues": [
+        "正文包含兜底/非决策稿/待正式重跑关键词"
+      ]
     },
     {
       "date": "2026-12-03",
@@ -10255,42 +10263,12 @@
       ]
     }
   ],
-  "brokenLinks": [
-    {
-      "type": "public-scan",
-      "sourceFile": "data/info-feed-status.json",
-      "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-04.html",
-      "reason": "public scan bridge returned 404",
-      "status": 404
-    }
-  ],
+  "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-04T21:35:05.343Z",
-    "qualityStatus": "fail",
-    "firstPartyChecked": 6326,
-    "externalWarnings": 12,
-    "brokenCount": 1,
-    "publicScanBridge": [
-      {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-03.html"
-      },
-      {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/"
-      },
-      {
-        "ok": false,
-        "hardBroken": true,
-        "status": 404,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-04.html",
-        "reason": "public scan bridge returned 404"
-      }
-    ]
-  },
-  "warnings": [
-    "external link not hard-checked in Phase 1"
-  ]
+    "checkedAt": null,
+    "qualityStatus": "pending",
+    "firstPartyChecked": 0,
+    "externalWarnings": 0,
+    "brokenCount": 0
+  }
 }
