@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:26:58.935Z",
+  "generatedAt": "2026-12-05T18:49:33.600Z",
   "module": "info-feed",
   "qualityStatus": "warn",
   "latestDate": "2026-12-05",
@@ -425,7 +425,7 @@
     "digestLatestDate": "2026-12-05",
     "latestScanDate": "2026-12-05",
     "freshnessStatus": "pass",
-    "ageDays": 0,
+    "ageDays": 1,
     "maxAgeDays": 1,
     "latestScanUrl": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-05.html",
     "publicMirrorUrl": "https://jordanfu.github.io/org-intelligence-info/",
@@ -1043,14 +1043,15 @@
   },
   "warnings": [
     "最新日期非缺口信息卡少于 8 条：当前 7 条；已有缺口记录，不能用缺口记录凑数量。",
-    "最新日期“新增事实”少于 5 条：当前 4 条；已有缺口记录，首页应诚实显示可信新增不足。"
+    "最新日期“新增事实”少于 5 条：当前 4 条；已有缺口记录，首页应诚实显示可信新增不足。",
+    "external link not hard-checked in Phase 1"
   ],
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-05T09:28:45.096Z",
+    "checkedAt": "2026-12-05T18:50:25.481Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6325,
+    "firstPartyChecked": 6352,
     "externalWarnings": 30,
     "brokenCount": 0,
     "publicScanBridge": [
