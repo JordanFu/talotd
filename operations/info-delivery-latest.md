@@ -2,8 +2,9 @@
 
 - 检查日期：2026-12-05（北京时间）
 - 截止时间：11:30
-- 状态：overdue / fail
+- 状态：publish-pending / fail
 - 线上内容一致：未确认
-- 卡片数：10（缺口 1）
+- 卡片数：8（缺口 1）
 
-- digest 与 daily 当日卡片编号不一致
+- 线上 manifest 未匹配当日内容
+- 线上 manifest 存在阻断项
