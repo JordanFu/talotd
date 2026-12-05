@@ -1,53 +1,99 @@
 # 2026-12-05｜专题四：未来组织的晋升机制
 
-> 语言规则：正文统一中文主叙事；必要英文术语采用“中文（English）”首次括注，禁止在中文句子中直接夹杂 manager、owner、workflow、rubric 等 ABC 表达。
+> 读者应该带走什么：今天可核到的是工具治理回滚、训练闸门、人员转向和 HR 工作转型岗位，**不是正式晋升制度已经改变**。项目贡献、岗位价值变化、临时激励与正式授级必须分开核验。
+>
+> 取证窗口：北京时间 12 月 4 日 18:00—12 月 5 日 18:00。上游 12 月 4 日为缺失自然日，指定公众号原文仍未取得。
 
-> 研究状态记录 / 非决策稿：本文件只用于记录“自动化已触发但尚未完成正式研究”的状态，不能作为 CEO 决策稿。正式日报必须由四课题代理、四渠道代理和主代理交叉证伪后重跑；若未完成，不用通用判断冒充结论。
+## 1. 今日一句话专题判断
 
-## 今日一句话结论
+本窗口没有可确认的高置信正式晋升规则新增；更稳妥的方向是固定窗口负责预算和校准，项目制与岗位价值变化只触发窗口外评审，任何授级都要有连续交付、真实权限、薪酬生效和申诉记录。
 
-今日暂不形成正式结论：当前仅完成兜底记录，缺少当日新增一手事实、反例、薪酬/JD 信号和多源互证，不满足 CEO 决策质量门槛。
+## 2. 今日新增事实
 
-## 今日核心判断
+1. **腾讯工具治理试点拟从统一比例改为部门预算。** 多家媒体转述 12 月 4 日内部帖，称 12 月 7 日起取消外部模型额度比例限制，由各部门在预算内结合业务和员工实际分配，报道提到前期调研不充分与员工选择权。[IT之家](https://www.ithome.com/1/037/284.htm)、[凤凰网](https://tech.ifeng.com/c/8yaa9TSz0vG)、[东方财富](https://finance.eastmoney.com/a/202612053948147432.html)均指向同一内部帖。该事实支持政策回滚和预算口径，不证明产生晋升、调薪或绩效变化。
+2. **Anthropic公开训练暂停与人员转向安全等工作。** 公司负责人 11 月 30 日说明下一代模型训练至少延后六周，部分技术人员转向安全、对齐、监测和防护；Responsible Scaling Policy规定风险评估、审批与部署门槛。[负责人原文](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)、[政策](https://www.anthropic.com/responsible-scaling-policy)。这支持临时任务转向和治理责任链，不证明人员已正式换岗、获得新职级或进入快速晋升通道。
+3. **Intuit官方招聘将 HR 工作流、Agent 边界和体验目标放在同一岗位。** 职位要求识别高价值工作流、定义人和 Agent 边界、制定复用标准，并与 COE、HRBP、HR Tech 和 Agentic Builder协同；“三倍生产力”是目标。[Intuit官方职位页](https://jobs.intuit.com/en/job/mountain-view/manager-people-and-places-ai-driven-work-transformation/27595/104133868688)只能证明职责需求，不证明到岗、晋升或目标达成。
+4. **AI Ready Ohio的职业结果仍是参与者自报。** 项目方披露认证、证书与参与者自报晋升/扩责、新岗位；未有雇主核验、同一人分母、正式任命或薪酬记录。[项目方原文](https://www.aireadyamerica.org/news/ai-ready-ohio-beat-its-2026-goal)。因此不构成今日正式晋升事实。
 
-1. **不升级为结论。可信度：低。** 现有来源池只能说明这些方向值得追踪，不能证明今日发生了新的岗位、职级、薪酬或组织改革事实。
-2. **必须补齐上下文后再判断。可信度：高。** 正式研究需要还原主体、时间线、改革动作、员工影响、薪酬/激励承接和争议信息，否则只是信息堆叠。
-3. **宁可标注缺口，也不输出空泛总结。可信度：高。** 兜底自动化的价值是提醒缺口与触发重跑，不是生成看似完整但不可追溯的报告。
+## 3. 今日核心判断
 
-## 今日背景材料
+1. **政策回滚不是晋升规则变化。可信度：高。** 证据基础：腾讯媒体转述只涉及工具额度、部门预算和员工选择权，没有职级、评价或薪酬条款。为什么重要：不能把工具可得性改善误写为个人晋升或绩效加权。
+2. **临时任务转向不自动触发授级。可信度：高。** Anthropic披露人员可能转向安全工作，但没有人员名单、任命、授权、级差或实付证据。为什么重要：应先记录新责任是否持续、是否拥有独立决策权，再判断岗位价值变化。
+3. **岗位架构和激励可以先做项目制校准。可信度：中。** Intuit JD把工作流、Agent边界、体验与跨团队协作放在一项职责中，但仍是招聘目标。为什么重要：项目制评审可先验证交付和权限，避免一次性创建永久序列。
+4. **固定窗口与即时晋升可以并存。可信度：中，机制建议。** 固定窗口负责预算和横向校准；当责任持续两个以上周期、决策权扩大且证据可复核时，允许窗口外评审，但标准、委员会和申诉路径不能降低。
+5. **薪酬与晋升必须分账。可信度：高。** 项目奖金、专项津贴、股权解锁、临时带宽和正式职级各有不同生效条件；今天没有公开证据证明任何一项已形成新的普遍晋升规则。
 
-- 来源池中 IBM、Microsoft、Deloitte、McKinsey、Mercer、EY、Payscale 等材料仍可作为后续研究入口，但今日未完成逐条复核，暂不形成结论。
-- 继续关注 岗位与工作流重设计、智能体治理、基于技能的薪酬 和 薪酬带宽 等方向，但必须用当日新证据验证。
-- 当前最重要的缺口不是“缺文字”，而是缺新增事实、证据解释、反例、落地细节和可追溯来源之间的逻辑链。
+## 4. 重点案例事实还原
 
-## 今日新增证据地图
+### 背景材料
 
-| 渠道 | 当前状态 | 必须补齐 |
+本专题把晋升拆为固定窗口、即时评审、项目制认可、岗位价值变化触发和能力认证五类通道；公告、招聘、自报与政策回滚只提供信号，不替代正式任命、权限和实付记录。
+
+### 案例 A：腾讯工具治理回滚
+
+- **背景与时间线：**媒体转述内部帖，拟自 12 月 7 日取消统一 Token 比例限制，改由部门预算分配。
+- **动作与机制：**从统一比例改为部门预算，再由部门结合业务和员工实际分配，不限制模型类别。
+- **结果与争议：**尚未到生效日；预算审批、例外处理、等待和返工变化未核。该调整不含职级、晋升或薪酬条款。
+- **可借鉴点：**工具政策回滚可以作为组织反馈机制的观察点，追踪员工选择权和交付阻塞是否变化。
+- **不可照搬点：**不把预算放权写成个人授权，也不把政策纠偏当作绩效改善。
+
+### 案例 B：Anthropic训练闸门与人员转向
+
+- **背景与时间线：**负责人 11 月 30 日说明训练延后，部分技术人员转向安全、对齐、监测和防护；政策文件规定风险评估、审批和部署门槛。
+- **动作与机制：**风险评估→审批→训练暂停或资源转向→满足条件后重启；公开材料未披露授级与薪酬。
+- **结果与争议：**可核的是公司声明和政策框架；人员原岗位如何回接、谁能批准重启、是否有独立否决权待核。
+- **可借鉴点：**把人员转向、责任回接、证据复核和重启条件写进项目评价。
+- **不可照搬点：**不从临时转向推断正式调岗、快速晋升或安全治理已有效。
+
+### 案例 C：Intuit HR工作转型岗位
+
+- **背景与时间线：**12 月 4 日官方招聘，职责覆盖工作流识别、Agent边界、复用标准和跨 COE/HRBP/HR Tech 协作。
+- **动作与机制：**先定义工作流和人机边界，再连接体验与生产力目标；岗位仍属招聘信号。
+- **结果与争议：**没有到岗、实际绩效、职级和薪酬数据；三倍目标不是实测。
+- **可借鉴点：**用工作样本和可复核责任评估窗口外晋升候选人。
+- **不可照搬点：**不把JD职责或目标直接转为晋升条件。
+
+## 5. Context层：暂不形成结论，但提示我们关注……
+
+- AI Ready Ohio的参与者自报晋升/扩责缺雇主回执，不可计算晋升率或培训因果。
+- 八家公司共同支持后量子加密标准，属于外部标准协作，不等于任何一家公司已完成内部岗位、预算或晋升迁移。[OpenAI联合声明](https://openai.com/index/joint-statement-post-quantum-cryptography/)
+- 有赞旧线提到项目制和 AI 工作单元，但项目资源冲突、绩效归属和失败责任未公开。[智东西报道](https://news.sina.cn/ai/2026-11-27/detail-inkaewua5386739.d.html)
+- 上游 12 月 4 日为缺失自然日，指定「AI组织进化论」原文仍未取得；不以覆盖空白推断晋升制度没有变化。
+
+## 6. 证据地图
+
+| 渠道 | 今日读到的证据 | 能说明／不能说明 |
 |---|---|---|
-| 官方/一手 | 待检索 | 公司公告、IR/SEC、官方博客、制度手册、招聘页原文 |
-| 权威媒体与案例 | 待检索 | Reuters/FT/WSJ/咨询报告中的事实、时间线、争议 |
-| 社媒/职场平台 | 待检索 | 只收线索，不当结论；记录关键词和待验证方向 |
-| 招聘 JD 与薪酬 | 待检索 | 头衔、职责、薪资区间、职级、地区、个人贡献者/管理者 边界 |
+| 官方／一手 | Anthropic负责人原文、Responsible Scaling Policy、Intuit官方JD、OpenAI联合声明 | 支持治理职责、招聘目标和外部标准；不支持正式授级或实付 |
+| 权威媒体／公司案例 | 腾讯内部帖转述、Character.AI程序节点、有赞旧线 | 支持政策和程序线索；同根转述及旧线不构成晋升制度互证 |
+| 报告／项目 | AI Ready Ohio、Akkodis、METR | 支持项目记录、调查或评估；缺雇主匹配与职级薪酬闭环 |
+| 招聘／薪酬 | Intuit HR工作转型岗位 | 支持职责组合；不证明到岗、岗位价值评审或晋升 |
+| 社媒／职场 | 指定公众号未取得 | 覆盖缺口，不形成结论 |
+| 内部信息库 | daily/2026-12-05及历史专题 | 用于去重和边界校准，不作为第二条外部证据 |
 
-## 线索层
+## 7. 对我们行动的启发
 
-- 追踪 FDE、AI 工作流负责人、智能体运营、AI 治理（AI governance）、基于技能的薪酬等头衔是否形成稳定 岗位族群。
-- 追踪中国公司是否用技能标签、稀缺系数、项目激励替代新增岗位序列。
-- 追踪“执行层角色变宽”与“核心专家能力深化”是否同时出现，而不是只看单向趋势。
+**管理层该问：** 这次工具政策变化带来的是谁的选择权、预算权和责任变化？转向安全或工作转型的人，是否得到真实决策权、时间和薪酬承接，还是只是承担更多临时任务？
 
-## 待补齐的落地问题
+- **固定晋升窗口：**用于预算、横向校准和跨团队公平，要求正式岗位需求、连续交付和可比较证据。
+- **窗口外即时晋升：**仅在岗位价值发生可核变化、责任持续至少两个周期、同等标准评审和独立校准都满足时触发。
+- **项目制晋升：**先给项目角色、项目奖金或专项津贴，明确项目结束后的岗位回接和申诉，不自动转长期职级。
+- **能力认证与同行评审：**要求可复核工作样本、风险判断、异常回接和同级评审；证书、参与量和调用量只能作为线索。
+- **人才委员会与薪酬校准：**分开确认岗位价值、正式授级、生效日、薪酬实付和预算来源，避免把一次性奖励包装成职业承诺。
+- **数据与隐私：**只用已有工作记录、审批和支付数据，不采个人对话、私用提示词或新增证明性日报。
 
-正式重跑必须回答：AI 贡献如何进入晋升证据包、谁负责验证与质量、是否有校准机制、是否存在调岗降薪和劳动合规风险。
+## 8. 待验证清单与下一步搜索路径
 
-## 来源索引
+1. 核腾讯 12 月 7 日政策是否按时生效，部门预算、例外和返工记录怎样变化；不从回滚直接推晋升。
+2. 追 Anthropic 安全人员转向的任命、责任回接、审批人、独立否决权和薪酬承接。
+3. 核 Intuit 岗位到岗后工作流范围、3倍目标定义、绩效/晋升评价和员工体验验收。
+4. 取得 Ohio 雇主核验和分母，分开认证、自报晋升、正式任命、薪酬和 90 天交付。
+5. 补指定公众号和缺失 12 月 4 日上游日志；保持缺口，不用搜索空白替代内容。
 
-- [IBM Think 2026 recap](https://www.ibm.com/think/news/think-2026-ai-recap)：智能体式 AI（agentic AI）规模化、Bob 工具、治理与生产率
-- [Microsoft Work Trend Index 2026](https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization)：人机协同能动性（human-agent agency）、运营模式重设计（operating model redesign）
-- [Deloitte：人机协同 AI 运营模式](https://www.deloitte.com/us/en/insights/topics/talent/operating-models-for-humans-ai-agents.html)：84% 的公司尚未围绕 AI 重新设计岗位；智能体运营模式
-- [McKinsey：AI 优先技术人才体系](https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/designing-an-end-to-end-technology-workforce-for-the-ai-first-era)：AI 优先技术人才、深度专家、产品/平台模式
-- [Mercer Global Talent Trends 2026](https://www.mercer.com/about/newsroom/mercer-s-global-talent-trends-2026-report/)：工作重设计、技能作为价值货币、人机协作
-- [EY Future of Pay 2026](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/newsroom/2026/02/ey-future-of-pay-report-2026.pdf)：AI 技能溢价、基于技能的薪酬、退出条款（sunset clauses）
-- [Payscale 2026 薪酬最佳实践报告](https://www.payscale.com/press-releases/2026-compensation-best-practices-report)：AI 技能薪酬、薪酬公平
-- [CHRO Association 2026 Survey](https://www.chro.org/documents/d/guest/2026_chro_survey_key_findings_p)：中层阻力、CHRO 议题
-- [OD Intelligence Center 知识库](./knowledge/wiki/zhiyinlou-hr-thematic-index-2026-05-13.md)：AI+HR、薪酬福利、组织发展精读池
-- [微信公众号「AI组织进化论」](wechat:AI组织进化论)：国内垂直内容源；作为背景材料和线索源使用，拿到原文链接或多源互证后才能进入结论层
+## 9. 来源索引
+
+- [腾讯工具治理报道：IT之家](https://www.ithome.com/1/037/284.htm)、[凤凰网](https://tech.ifeng.com/c/8yaa9TSz0vG)、[东方财富](https://finance.eastmoney.com/a/202612053948147432.html)
+- [Anthropic负责人原文](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)、[Responsible Scaling Policy](https://www.anthropic.com/responsible-scaling-policy)、[METR评估](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)
+- [Intuit官方招聘](https://jobs.intuit.com/en/job/mountain-view/manager-people-and-places-ai-driven-work-transformation/27595/104133868688)
+- [AI Ready Ohio](https://www.aireadyamerica.org/news/ai-ready-ohio-beat-its-2026-goal)、[Akkodis研究发布](https://www.akkodis.com/en/newsroom/press-releases/enterprises-are-not-engineered-for-next-wave-ai-akkodis-report-finds)
+- [OpenAI后量子加密联合声明](https://openai.com/index/joint-statement-post-quantum-cryptography/)、[有赞旧线报道](https://news.sina.cn/ai/2026-11-27/detail-inkaewua5386739.d.html)、[Character.AI程序入口](https://cases.stretto.com/chartech/)
