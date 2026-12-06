@@ -1,53 +1,93 @@
-# 2026-12-06｜专题三：岗位、族群、序列持续建设
+# 2026-12-06｜专题三：岗位、族群、序列的持续建设
 
-> 语言规则：正文统一中文主叙事；必要英文术语采用“中文（English）”首次括注，禁止在中文句子中直接夹杂 manager、owner、workflow、rubric 等 ABC 表达。
+> 读者应该带走什么：今天新增证据支持“先重画责任链，再决定是否改岗位序列”。Sphera 的客户组织整合、AI Career Atlas 的岗位族群监测与 Payscale 的薪酬错位，均不能单独证明新序列已经形成。
+>
+> 取证窗口：北京时间 12 月 5 日 18:00—12 月 6 日 18:00。任命、招聘、调查和咨询框架分别记录；12 月 6 日上游独立日志与指定公众号原文未取得。
 
-> 研究状态记录 / 非决策稿：本文件只用于记录“自动化已触发但尚未完成正式研究”的状态，不能作为 CEO 决策稿。正式日报必须由四课题代理、四渠道代理和主代理交叉证伪后重跑；若未完成，不用通用判断冒充结论。
+## 1. 今日一句话专题判断
 
-## 今日一句话结论
+岗位建设的优先级应是：先把客户结果、交付专业、技能层级和回报字段对齐，再判断是用技能标签、项目角色、临时津贴，还是新建岗位族群；今日没有足够证据证明某个 AI 岗位序列已经稳定成型。
 
-今日暂不形成正式结论：当前仅完成兜底记录，缺少当日新增一手事实、反例、薪酬/JD 信号和多源互证，不满足 CEO 决策质量门槛。
+## 2. 今日新增事实
 
-## 今日核心判断
+1. **Sphera 将客户成功、实施、支持与咨询纳入同一客户组织。** 媒体报道新任 Chief Customer Officer 同时接管上述职能；原文未给出整合后的层级、预算、绩效归属或客户结果。[ITPro报道](https://www.itpro.com/it-leadership/sphera-names-travis-skidmore-as-chief-customer-officer)（L2，任命及职责范围可核，效果未核）。
+2. **AI Career Atlas 监测到公开 AI 岗位月度回落，但应用交付与基础设施仍是大类。** 12 月 1 日监测 80 家 AI 公司 9,202 个开放岗位，较上月可比样本少 221 个；软件工程、基础设施硬件和 FDE/应用交付数量居前，安全岗位略增、研究工程岗位减少。[12月指数](https://aicareeratlas.com/index/2026-12/)（L2，公开职位监测，不是编制表或实际入职）。
+3. **Payscale 报告显示 AI 技能预期加薪与实际获得存在差距。** 调查称 56% 员工期待因发展 AI 技能获得加薪，16% 表示实际获得；61% 组织正在重写职位说明，近半数认为薪酬基准已不适配。[Payscale报告](https://d1ai435zjuj0jf.cloudfront.net/featured-content/ai-workforce-impact-report)（L1/L2，调查口径，样本与因果待核）。
 
-1. **不升级为结论。可信度：低。** 现有来源池只能说明这些方向值得追踪，不能证明今日发生了新的岗位、职级、薪酬或组织改革事实。
-2. **必须补齐上下文后再判断。可信度：高。** 正式研究需要还原主体、时间线、改革动作、员工影响、薪酬/激励承接和争议信息，否则只是信息堆叠。
-3. **宁可标注缺口，也不输出空泛总结。可信度：高。** 兜底自动化的价值是提醒缺口与触发重跑，不是生成看似完整但不可追溯的报告。
+## 3. 今日核心判断
 
-## 今日背景材料
+1. **职责整合不等于岗位合并。可信度：高。** Sphera 的四类客户职能被放入同一组织，但结果、专业交付、支持升级和咨询知识可能仍需不同能力与级差；未披露旧新组织图，不能写成减层或取消序列。
+2. **公开岗位数量变化不能直接决定族群收敛。可信度：高。** AI Career Atlas 的样本减少可能来自发布节奏、公司样本或岗位下架；只有把软件工程、FDE、基础设施和安全按责任、技能和薪带比较，才有架构意义。
+3. **职位说明与薪酬基准不同步会把技能升级变成额外劳动。可信度：中高。** Payscale 的调查提示员工预期与实付存在落差，但没有企业级前后对照；需要回到具体岗位的新增任务、级别证据和实际到账。
+4. **AI岗位架构需要“工作结果”而非工具名称作为主键。可信度：高，方法判断。** FDE、AI工作流、基础设施和安全岗位可能使用相同工具，却承担不同客户结果、风险责任和交接边界。
 
-- 来源池中 IBM、Microsoft、Deloitte、McKinsey、Mercer、EY、Payscale 等材料仍可作为后续研究入口，但今日未完成逐条复核，暂不形成结论。
-- 继续关注 岗位与工作流重设计、智能体治理、基于技能的薪酬 和 薪酬带宽 等方向，但必须用当日新证据验证。
-- 当前最重要的缺口不是“缺文字”，而是缺新增事实、证据解释、反例、落地细节和可追溯来源之间的逻辑链。
+## 4. 重点案例事实还原
 
-## 今日新增证据地图
+### 背景材料
 
-| 渠道 | 当前状态 | 必须补齐 |
+岗位序列的新增门槛仍是：职责持续出现、可评价的独立级差、稳定预算与市场需求、以及可解释的晋升和薪酬承接。招聘、调查和任命材料只说明信号或设计。
+
+### 案例 A：Sphera 客户组织整合
+
+- **背景：**客户成功、实施、支持和咨询被放入同一客户组织。
+- **动作：**任命新的客户负责人，同时接管多种客户职能。
+- **机制问题：**续约结果谁负责，实施质量谁复核，支持异常谁升级，咨询知识如何复用。
+- **结果与争议：**媒体未披露层级、预算、绩效或客户结果；不能把“合并”写成协同已经改善。
+- **可借鉴：**先沿一条客户任务画结果、交接、升级和专业复核，再定义岗位边界。
+- **不可照搬：**不因高管任命或部门合并直接取消专业序列。
+
+### 案例 B：AI Career Atlas 岗位族群监测
+
+- **时间线：**12 月 1 日公开监测，样本覆盖 80 家 AI 公司。
+- **动作：**按公开岗位统计软件工程、基础设施、FDE/应用交付、安全和研究工程等族群。
+- **机制问题：**FDE 与通用工程岗位是否承担不同客户责任，安全岗位是否有独立否决权，职位下降是否来自需求或发布节奏。
+- **结果与争议：**监测可提示供给结构，却不能证明到岗、薪酬、裁员或组织收缩。
+- **可借鉴：**把岗位数量当雷达，进一步核对职责、级别、地域和薪带。
+- **不可照搬：**不把月度岗位变化当作新增或取消岗位序列的充分条件。
+
+### 案例 C：Payscale 薪酬与职位说明错位
+
+- **背景：**调查同时观察员工加薪预期、组织职位说明重写和薪酬基准适配度。
+- **动作：**企业重写职位说明，但员工实际加薪比例低于预期。
+- **机制问题：**新增 AI 任务是否改变岗位价值，是否进入职级评审，谁批准带宽调整，员工能否申诉。
+- **结果与争议：**调查未提供具体企业的实际到账和岗位前后对照；不能据此推出所有 AI 技能都应单独溢价。
+
+## 5. Context层：暂不形成结论，但提示我们关注
+
+- Sphera 的组织整合可能减少接口，也可能把专业升级、售后异常和咨询交付集中到同一管理队列，净负担方向未明。
+- AI Career Atlas 的 FDE/基础设施/安全岗位数量变化是弱结构信号；没有职责版本、招聘完成率和岗位取消原因，暂不形成序列趋势结论。
+- Payscale 的技能溢价调查与 Intuit 等招聘目标可以互相提示，但不是同一企业或同一事实根；职位说明重写不等于薪酬已经调整。
+- **线索：**继续找 Sphera 新旧职责、FDE 与安全岗位的级别和薪带、Payscale 样本方法与企业前后对照；线索不等于新增事实。
+
+## 6. 证据地图
+
+| 渠道 | 证据 | 适用边界 |
 |---|---|---|
-| 官方/一手 | 待检索 | 公司公告、IR/SEC、官方博客、制度手册、招聘页原文 |
-| 权威媒体与案例 | 待检索 | Reuters/FT/WSJ/咨询报告中的事实、时间线、争议 |
-| 社媒/职场平台 | 待检索 | 只收线索，不当结论；记录关键词和待验证方向 |
-| 招聘 JD 与薪酬 | 待检索 | 头衔、职责、薪资区间、职级、地区、个人贡献者/管理者 边界 |
+| 公司/官方 | Intuit 等 AI 工作转型招聘页、Sphera 任命报道 | 说明职责设计或任命，不能证明到岗和成效 |
+| 招聘/JD | AI Career Atlas、数据中心岗位、Intuit | 说明供给和能力信号，不替代实际录用与实付 |
+| 报告/学术 | Payscale、Deloitte、McKinsey | 调查和方法框架，不能外推单一企业因果 |
+| 媒体/案例 | ITPro Sphera 报道、AWS访谈 | 用于事实还原或观点背景，需回到一手记录 |
+| 内部知识库 | 既有技能型组织、岗位维护和薪酬校准材料 | 用于机制校准，不作为今日外部独立互证 |
 
-## 线索层
+## 7. 对我们行动的启发
 
-- 追踪 FDE、AI 工作流负责人、智能体运营、AI 治理（AI governance）、基于技能的薪酬等头衔是否形成稳定 岗位族群。
-- 追踪中国公司是否用技能标签、稀缺系数、项目激励替代新增岗位序列。
-- 追踪“执行层角色变宽”与“核心专家能力深化”是否同时出现，而不是只看单向趋势。
+- **先建职责账本：**客户结果、实施交付、支持异常、咨询知识分别列出拍板人、复核人、升级出口和交接点。
+- **先用技能标签：**FDE、AI流程、基础设施和安全岗位先用技能/项目角色验证，避免用名称制造新层级。
+- **何时新建序列：**同类职责连续两个以上周期出现；有可比较级差、稳定预算、招聘市场与独立评审；正式晋升和薪酬带能承接。
+- **何时用临时工具：**职责短期、项目性或地区性时，用项目津贴、稀缺系数、临时补贴或带宽例外，并设回看日期。
+- **坚决不新增：**只有媒体标题、职位数量波动、工具名称或一次性客户整合，没有稳定责任和回报证据时，不建序列。
 
-## 待补齐的落地问题
+## 8. 待验证清单与下一步搜索路径
 
-正式重跑必须回答：是新建岗位族群、保留技能标签，还是调整薪酬带宽和项目激励；必须同时验证岗位合并与专家岗位深化。
+1. 追 Sphera 客户组织的旧新汇报线、绩效归属、续约/交付/支持异常数据。
+2. 对 AI Career Atlas 的 FDE、基础设施、安全岗位抽取职责、级别、地域、薪资与实际任用，分开发布和填补。
+3. 获取 Payscale 完整方法、样本分母和岗位前后薪酬案例，核新增任务是否进入职级评审。
+4. 对一个真实岗位做“职责—技能—职级—带宽—激励—系统字段”全链路回放，观察是否减少返工和公平争议。
 
-## 来源索引
+## 9. 来源索引
 
-- [IBM Think 2026 recap](https://www.ibm.com/think/news/think-2026-ai-recap)：智能体式 AI（agentic AI）规模化、Bob 工具、治理与生产率
-- [Microsoft Work Trend Index 2026](https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization)：人机协同能动性（human-agent agency）、运营模式重设计（operating model redesign）
-- [Deloitte：人机协同 AI 运营模式](https://www.deloitte.com/us/en/insights/topics/talent/operating-models-for-humans-ai-agents.html)：84% 的公司尚未围绕 AI 重新设计岗位；智能体运营模式
-- [McKinsey：AI 优先技术人才体系](https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/designing-an-end-to-end-technology-workforce-for-the-ai-first-era)：AI 优先技术人才、深度专家、产品/平台模式
-- [Mercer Global Talent Trends 2026](https://www.mercer.com/about/newsroom/mercer-s-global-talent-trends-2026-report/)：工作重设计、技能作为价值货币、人机协作
-- [EY Future of Pay 2026](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/newsroom/2026/02/ey-future-of-pay-report-2026.pdf)：AI 技能溢价、基于技能的薪酬、退出条款（sunset clauses）
-- [Payscale 2026 薪酬最佳实践报告](https://www.payscale.com/press-releases/2026-compensation-best-practices-report)：AI 技能薪酬、薪酬公平
-- [CHRO Association 2026 Survey](https://www.chro.org/documents/d/guest/2026_chro_survey_key_findings_p)：中层阻力、CHRO 议题
-- [OD Intelligence Center 知识库](./knowledge/wiki/zhiyinlou-hr-thematic-index-2026-05-13.md)：AI+HR、薪酬福利、组织发展精读池
-- [微信公众号「AI组织进化论」](wechat:AI组织进化论)：国内垂直内容源；作为背景材料和线索源使用，拿到原文链接或多源互证后才能进入结论层
+- [Sphera 客户组织任命](https://www.itpro.com/it-leadership/sphera-names-travis-skidmore-as-chief-customer-officer)
+- [AI Career Atlas 2026-12](https://aicareeratlas.com/index/2026-12/)
+- [Payscale AI Workforce Impact Report](https://d1ai435zjuj0jf.cloudfront.net/featured-content/ai-workforce-impact-report)
+- [Deloitte 组织设计文章](https://action.deloitte.com/insight/nqe3yh86x6rjuigz2a7tt6pg/designing-the-organization-that-turns-ai-into-advantage)
+- [Intuit People AI 工作转型招聘](https://jobs.intuit.com/en/job/mountain-view/manager-people-and-places-ai-driven-work-transformation/27595/104133868688)
