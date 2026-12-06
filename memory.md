@@ -51,3 +51,9 @@
 - **原因：**`git pull --rebase origin main` 因 DNS `Could not resolve host: github.com` 失败；本地仍为最小工作区。
 - **恢复动作：**通过 GitHub 只读接口核对 `daily/2026-12-06.md` 与公开原文，完成四专题、总览、HTML、候选和审计后经受控 GitHub 更新写回，并触发 Pages workflow。
 - **限制：**上游 12/6 独立日志和指定公众号原文未取得；未修改 digest、daily、daily-report、knowledge 正文。
+
+## 2026-12-06｜Pages 部署重试失败
+
+- **受影响日期：**2026-12-06。
+- **当前状态：**四专题、总览、HTML、首页入口、候选与审计已写回 main；Pages workflow `47648422182`（早期 12/6 提交）成功，但最新内容提交后的 workflow `47648956628` 两次部署阶段均失败。
+- **阻塞原因：**checkout、Pages 设置和制品上传均成功，`Deploy to GitHub Pages` 步骤失败；需下一轮先恢复 Pages 线上同步，再继续新增研究。
