@@ -7,10 +7,10 @@
     "root": "specials/ai-org-talent-mechanism"
   },
   "qualityStatus": "warn",
-  "latestFormalDate": "2026-12-05",
+  "latestFormalDate": "2026-12-06",
   "latestAnyDate": "2026-12-06",
   "today": "2026-12-06",
-  "todayStatus": "scheduled",
+  "todayStatus": "formal",
   "latestStatus": "scheduled",
   "pendingRerunDates": [
     "2026-12-03",
@@ -10331,5 +10331,7 @@
   },
   "warnings": [
     "external link not hard-checked in Phase 1"
-  ]
+  ],
+  "todayQualityStatus": "pass",
+  "updatedAt": "2026-12-06T18:00:00+08:00"
 }
