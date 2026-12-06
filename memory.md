@@ -44,3 +44,10 @@
 - **原因：**`git pull --rebase origin main` 因 DNS `Could not resolve host: github.com` 失败；本地仍是上一轮初始化的最小工作区。
 - **恢复动作：**使用 GitHub 只读接口核对 `daily/2026-12-05.md` 和公开原文，四专题、总览、HTML、候选与审计已通过受控 GitHub 内容更新写回 main，并触发 Pages workflow。
 - **限制：**12/4为上游缺失自然日，指定公众号原文仍未取得；未修改 digest、daily、daily-report、knowledge 正文。
+
+## 2026-12-06｜开工 rebase 网络阻塞
+
+- **受影响日期：**2026-12-06。
+- **原因：**`git pull --rebase origin main` 因 DNS `Could not resolve host: github.com` 失败；本地仍为最小工作区。
+- **恢复动作：**通过 GitHub 只读接口核对 `daily/2026-12-06.md` 与公开原文，完成四专题、总览、HTML、候选和审计后经受控 GitHub 更新写回，并触发 Pages workflow。
+- **限制：**上游 12/6 独立日志和指定公众号原文未取得；未修改 digest、daily、daily-report、knowledge 正文。
