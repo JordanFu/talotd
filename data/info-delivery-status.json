@@ -1,19 +1,17 @@
 {
-  "checkedAt": "2026-12-06T02:54:30.331Z",
+  "checkedAt": "2026-12-06T03:07:30.975Z",
   "module": "info-delivery",
   "date": "2026-12-06",
   "timezone": "Asia/Shanghai",
   "scheduledAt": "09:40",
   "deadline": "11:30",
-  "status": "publish-pending",
+  "status": "published",
   "qualityStatus": "warn",
   "cardCount": 8,
   "gapRecordCount": 1,
   "localReady": true,
-  "publicVerified": false,
-  "issues": [
-    "线上 manifest 未匹配当日内容"
-  ],
+  "publicVerified": true,
+  "issues": [],
   "remoteErrors": [],
   "receiptMeaning": "只确认当日文件、审计状态及线上内容一致，不代表人工已认可内容价值。",
   "runUrl": null
