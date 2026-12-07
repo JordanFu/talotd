@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-08",
   "mode": "karpathy-llm-wiki",
   "schema": "knowledge/CLAUDE.md",
   "categories": {
@@ -9159,6 +9159,30 @@
         "kyndryl.com"
       ],
       "originalUrl": "https://www.kyndryl.com/content/dam/kyndrylprogram/doc/en/2026/people-readiness-report.pdf"
+    },
+    {
+      "id": "p208",
+      "title": "elimination of time in grade requirements for general schedule promotions",
+      "originalTitle": "elimination of time in grade requirements for general schedule promotions",
+      "author": "opm.gov",
+      "publisher": "opm.gov",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-08",
+      "description": "elimination of time in grade requirements for general schedule promotions 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-opm-gov-elimination-of-time-in-grade-requirements-for-general-schedule-promotions.md",
+      "rawFile": "./knowledge/raw/opm-gov-elimination-of-time-in-grade-requirements-for-general-schedule-promotions.pdf",
+      "fileName": "opm-gov-elimination-of-time-in-grade-requirements-for-general-schedule-promotions.pdf",
+      "fileSize": "137127 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "opm.gov"
+      ],
+      "originalUrl": "https://www.opm.gov/chcoc/latest-memos/elimination-of-time-in-grade-requirements-for-general-schedule-promotions.pdf"
     }
   ]
 }
