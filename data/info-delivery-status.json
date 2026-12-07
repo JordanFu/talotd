@@ -1,22 +1,17 @@
 {
-  "checkedAt": "2026-12-07T03:48:30.819Z",
+  "checkedAt": "2026-12-07T03:54:19.724Z",
   "module": "info-delivery",
   "date": "2026-12-07",
   "timezone": "Asia/Shanghai",
   "scheduledAt": "09:40",
   "deadline": "11:30",
-  "status": "publish-pending",
-  "qualityStatus": "fail",
+  "status": "published",
+  "qualityStatus": "warn",
   "cardCount": 4,
   "gapRecordCount": 1,
   "localReady": true,
-  "publicVerified": false,
-  "issues": [
-    "线上 digest 当日内容不一致或不存在",
-    "线上 daily/2026-12-07.md 不一致或不存在",
-    "线上 daily-report/2026-12-07.md 不一致或不存在",
-    "线上 manifest 未匹配当日内容"
-  ],
+  "publicVerified": true,
+  "issues": [],
   "remoteErrors": [],
   "receiptMeaning": "只确认当日文件、审计状态及线上内容一致，不代表人工已认可内容价值。",
   "runUrl": null
