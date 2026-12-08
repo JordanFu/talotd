@@ -1,36 +1,31 @@
 {
-  "generatedAt": "2026-12-08T00:04:42.399Z",
+  "generatedAt": "2026-12-08T01:52:59.239Z",
   "module": "automation",
   "qualityStatus": "warn",
   "chains": {
     "infoFeed": {
       "qualityStatus": "warn",
-      "latestDate": "2026-12-07",
-      "latestCardCount": 4,
-      "newFactCount": 1
+      "latestDate": "2026-12-08",
+      "latestCardCount": 9,
+      "newFactCount": 4
     },
     "infoDelivery": {
-      "checkedAt": "2026-12-08T00:04:41.766Z",
+      "checkedAt": "2026-12-08T01:52:56.878Z",
       "module": "info-delivery",
       "date": "2026-12-08",
       "timezone": "Asia/Shanghai",
       "scheduledAt": "09:40",
       "deadline": "11:30",
-      "status": "scheduled",
+      "status": "published",
       "qualityStatus": "warn",
-      "cardCount": 0,
-      "gapRecordCount": 0,
-      "localReady": false,
-      "publicVerified": false,
-      "issues": [
-        "digest 未出现当日信息卡",
-        "当日 daily 或 daily-report 缺失日期/文件",
-        "当日导读正文缺失",
-        "信息库 manifest 日期或卡片数与当日产物不符"
-      ],
+      "cardCount": 9,
+      "gapRecordCount": 1,
+      "localReady": true,
+      "publicVerified": true,
+      "issues": [],
       "remoteErrors": [],
       "receiptMeaning": "只确认当日文件、审计状态及线上内容一致，不代表人工已认可内容价值。",
-      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/47950177714"
+      "runUrl": null
     },
     "topicProjects": {
       "qualityStatus": "warn",
@@ -76,7 +71,7 @@
     "linkCheck": {
       "qualityStatus": "warn",
       "brokenCount": 0,
-      "checkedAt": "2026-12-08T00:04:41.720Z"
+      "checkedAt": "2026-12-08T01:50:57.993Z"
     },
     "githubActionsFallback": {
       "status": "pass",
@@ -105,7 +100,6 @@
     }
   },
   "warnings": [
-    "信息库交付待核验：scheduled",
     "信息库质量为 warn",
     "专题研究状态为 warn",
     "专题待正式重跑 27 天"
