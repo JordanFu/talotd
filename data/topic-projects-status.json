@@ -10404,21 +10404,26 @@
   ],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-08T00:04:41.720Z",
+    "checkedAt": "2026-12-08T01:50:57.993Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6407,
+    "firstPartyChecked": 6429,
     "externalWarnings": 6,
     "brokenCount": 0,
     "publicScanBridge": [
       {
         "ok": true,
         "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-07.html"
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-08.html"
       },
       {
         "ok": true,
         "status": 200,
         "url": "https://jordanfu.github.io/org-intelligence-info/"
+      },
+      {
+        "ok": true,
+        "status": 200,
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-07.html"
       }
     ]
   },

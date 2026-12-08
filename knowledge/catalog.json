@@ -9183,6 +9183,30 @@
         "opm.gov"
       ],
       "originalUrl": "https://www.opm.gov/chcoc/latest-memos/elimination-of-time-in-grade-requirements-for-general-schedule-promotions.pdf"
+    },
+    {
+      "id": "p209",
+      "title": "DownloadFile.aspx",
+      "originalTitle": "DownloadFile.aspx",
+      "author": "fortress.wa.gov",
+      "publisher": "fortress.wa.gov",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-08",
+      "description": "DownloadFile.aspx 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-fortress-wa-gov-downloadfile-aspx.md",
+      "rawFile": "./knowledge/raw/fortress-wa-gov-downloadfile-aspx.pdf",
+      "fileName": "fortress-wa-gov-downloadfile-aspx.pdf",
+      "fileSize": "466367 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "fortress.wa.gov"
+      ],
+      "originalUrl": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?download=1&file=0fde3d45-7ede-4123-af1d-bedf4d6152c3.pdf"
     }
   ]
 }
