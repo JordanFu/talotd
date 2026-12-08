@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:06:47.352Z",
+  "generatedAt": "2026-12-08T12:01:58.732Z",
   "module": "topic-projects",
   "project": {
     "id": "ai-org-talent-mechanism",
@@ -10,9 +10,10 @@
   "latestFormalDate": "2026-12-07",
   "latestAnyDate": "2026-12-08",
   "today": "2026-12-08",
-  "todayStatus": "scheduled",
-  "latestStatus": "scheduled",
+  "todayStatus": "fallback",
+  "latestStatus": "fallback",
   "pendingRerunDates": [
+    "2026-12-08",
     "2026-12-03",
     "2026-12-01",
     "2026-10-12",
@@ -42,9 +43,8 @@
     "2026-05-13"
   ],
   "statusCounts": {
-    "scheduled": 1,
-    "formal": 182,
-    "fallback": 27
+    "fallback": 28,
+    "formal": 182
   },
   "statusDefinitions": {
     "formal": "正式决策稿：00-overview、四专题 Markdown、正式入口均存在，且无兜底/待重跑关键词，质量门禁未明确失败。",
@@ -56,10 +56,10 @@
   "dates": [
     {
       "date": "2026-12-08",
-      "status": "scheduled",
+      "status": "fallback",
       "isFormal": false,
-      "isFallback": false,
-      "needsRerun": false,
+      "isFallback": true,
+      "needsRerun": true,
       "overview": "specials/ai-org-talent-mechanism/2026-12-08/00-overview.html",
       "overviewMarkdown": "specials/ai-org-talent-mechanism/2026-12-08/00-overview.md",
       "index": "specials/ai-org-talent-mechanism/2026-12-08/index.html",
@@ -102,8 +102,7 @@
         "status": "warn-or-unknown"
       },
       "qualityIssues": [
-        "正文包含兜底/非决策稿/待正式重跑关键词",
-        "未到今日 18:00 正式自动化运行时间；现有内容仅作状态记录"
+        "正文包含兜底/非决策稿/待正式重跑关键词"
       ]
     },
     {
@@ -10404,7 +10403,7 @@
   ],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-08T03:07:46.606Z",
+    "checkedAt": "2026-12-08T12:04:28.010Z",
     "qualityStatus": "warn",
     "firstPartyChecked": 6408,
     "externalWarnings": 18,
