@@ -1,6 +1,6 @@
 # 系统健康状态
 
-> 自动生成：2026-12-08T01:52:59.301Z
+> 自动生成：2026-12-08T03:07:47.404Z
 
 ## 一眼判断
 
@@ -35,7 +35,7 @@
 
 - Catalog 日期：2026-12-08
 - 知识源：4
-- 报告 / 知识页：349
+- 报告 / 知识页：350
 - 待重试 PDF：19
 - 本地或私有路径泄露：0
 - 缺失 summaryFile：0
@@ -56,8 +56,8 @@
 ## 链接检查
 
 - 一方断链数：0
-- 外部链接 warning：6
-- 公开扫描桥接：ok:200、ok:200、ok:200
+- 外部链接 warning：18
+- 公开扫描桥接：ok:200、ok:200
 
 ## 质量语义
 
@@ -70,6 +70,7 @@
 - ✅ 无 P0 fail。
 - ⚠️ 最新日期“新增事实”少于 5 条：当前 4 条；已有缺口记录，首页应诚实显示可信新增不足。
 - ⚠️ 最新日期同一子主题超过 40%：44%；需要关注广谱雷达覆盖。
+- ⚠️ external link not hard-checked in Phase 1
 - ⚠️ external link not hard-checked in Phase 1
 - ⚠️ knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。
 - ⚠️ external link not hard-checked in Phase 1

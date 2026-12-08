@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:50:58.163Z",
+  "generatedAt": "2026-12-08T03:06:47.462Z",
   "module": "info-feed",
   "qualityStatus": "warn",
   "latestDate": "2026-12-08",
@@ -1051,15 +1051,16 @@
   },
   "warnings": [
     "最新日期“新增事实”少于 5 条：当前 4 条；已有缺口记录，首页应诚实显示可信新增不足。",
-    "最新日期同一子主题超过 40%：44%；需要关注广谱雷达覆盖。"
+    "最新日期同一子主题超过 40%：44%；需要关注广谱雷达覆盖。",
+    "external link not hard-checked in Phase 1"
   ],
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-08T01:50:57.993Z",
+    "checkedAt": "2026-12-08T03:07:46.606Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6429,
-    "externalWarnings": 6,
+    "firstPartyChecked": 6408,
+    "externalWarnings": 18,
     "brokenCount": 0,
     "publicScanBridge": [
       {
@@ -1071,11 +1072,6 @@
         "ok": true,
         "status": 200,
         "url": "https://jordanfu.github.io/org-intelligence-info/"
-      },
-      {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-07.html"
       }
     ]
   },
