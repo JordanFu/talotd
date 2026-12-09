@@ -1,6 +1,6 @@
 # 系统健康状态
 
-> 自动生成：2026-12-09T13:11:12.593Z
+> 自动生成：2026-12-09T17:06:30.041Z
 
 ## 一眼判断
 
@@ -42,7 +42,7 @@
 
 ## 自动化状态
 
-- 信息库当日交付：quality-blocked
+- 信息库当日交付：scheduled
 - 信息库线上内容一致：未确认
 - 信息库交付截止：北京时间 11:30；告警不等于内容补跑完成。
 - 本地正式任务：confirmed-formal
@@ -67,7 +67,6 @@
 
 ## 当前问题
 
-- ❌ 信息库当日交付未完成：quality-blocked
 - ❌ 一方链接或公开扫描桥接存在 fail
 - ⚠️ 最新日期非缺口信息卡少于 8 条：当前 4 条；已有缺口记录，不能用缺口记录凑数量。
 - ⚠️ 最新日期可追溯链接少于 6 个：当前 5 个；有效材料均有来源且已有缺口说明，不为凑数补链接。
@@ -76,4 +75,5 @@
 - ⚠️ external link not hard-checked in Phase 1
 - ⚠️ knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。
 - ⚠️ external link not hard-checked in Phase 1
+- ⚠️ 信息库交付待核验：scheduled
 - ⚠️ 专题待正式重跑 28 天
