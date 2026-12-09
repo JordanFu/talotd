@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:46:12.891Z",
+  "generatedAt": "2026-12-09T03:47:52.004Z",
   "module": "automation",
   "qualityStatus": "fail",
   "chains": {
@@ -10,7 +10,7 @@
       "newFactCount": 1
     },
     "infoDelivery": {
-      "checkedAt": "2026-12-09T03:45:46.685Z",
+      "checkedAt": "2026-12-09T03:47:49.013Z",
       "module": "info-delivery",
       "date": "2026-12-09",
       "timezone": "Asia/Shanghai",
@@ -24,9 +24,7 @@
       "publicVerified": false,
       "issues": [
         "线上 digest 当日内容不一致或不存在",
-        "线上 daily/2026-12-09.md 不一致或不存在",
-        "线上 daily-report/2026-12-09.md 不一致或不存在",
-        "线上 manifest 未匹配当日内容"
+        "线上 daily/2026-12-09.md 不一致或不存在"
       ],
       "remoteErrors": [],
       "receiptMeaning": "只确认当日文件、审计状态及线上内容一致，不代表人工已认可内容价值。",
