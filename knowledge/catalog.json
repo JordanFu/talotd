@@ -9207,6 +9207,54 @@
         "fortress.wa.gov"
       ],
       "originalUrl": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?download=1&file=0fde3d45-7ede-4123-af1d-bedf4d6152c3.pdf"
+    },
+    {
+      "id": "p210",
+      "title": "20261209 1796766255 969",
+      "originalTitle": "20261209 1796766255 969",
+      "author": "thepeninsulaqatar.com",
+      "publisher": "thepeninsulaqatar.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-09",
+      "description": "20261209 1796766255 969 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-thepeninsulaqatar-com-20261209-1796766255-969.md",
+      "rawFile": "./knowledge/raw/thepeninsulaqatar-com-20261209-1796766255-969.pdf",
+      "fileName": "thepeninsulaqatar-com-20261209-1796766255-969.pdf",
+      "fileSize": "5557544 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "thepeninsulaqatar.com"
+      ],
+      "originalUrl": "https://thepeninsulaqatar.com/pdf/20261209_1796766255-969.pdf"
+    },
+    {
+      "id": "p211",
+      "title": "main 20261209 1 1796767607",
+      "originalTitle": "main 20261209 1 1796767607",
+      "author": "gulf-times.com",
+      "publisher": "gulf-times.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-09",
+      "description": "main 20261209 1 1796767607 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-gulf-times-com-main-20261209-1-1796767607.md",
+      "rawFile": "./knowledge/raw/gulf-times-com-main-20261209-1-1796767607.pdf",
+      "fileName": "gulf-times-com-main-20261209-1-1796767607.pdf",
+      "fileSize": "18144455 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "gulf-times.com"
+      ],
+      "originalUrl": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/09/main-20261209-1-1796767607.pdf"
     }
   ]
 }

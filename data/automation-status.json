@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:47:52.004Z",
+  "generatedAt": "2026-12-09T13:11:12.554Z",
   "module": "automation",
   "qualityStatus": "fail",
   "chains": {
@@ -10,31 +10,30 @@
       "newFactCount": 1
     },
     "infoDelivery": {
-      "checkedAt": "2026-12-09T03:47:49.013Z",
+      "checkedAt": "2026-12-09T13:11:11.822Z",
       "module": "info-delivery",
       "date": "2026-12-09",
       "timezone": "Asia/Shanghai",
       "scheduledAt": "09:40",
       "deadline": "11:30",
-      "status": "publish-pending",
+      "status": "quality-blocked",
       "qualityStatus": "fail",
       "cardCount": 5,
       "gapRecordCount": 1,
       "localReady": true,
       "publicVerified": false,
       "issues": [
-        "线上 digest 当日内容不一致或不存在",
-        "线上 daily/2026-12-09.md 不一致或不存在"
+        "信息审计存在阻断项，不得作为成功交付"
       ],
       "remoteErrors": [],
       "receiptMeaning": "只确认当日文件、审计状态及线上内容一致，不代表人工已认可内容价值。",
-      "runUrl": null
+      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/48308952208"
     },
     "topicProjects": {
-      "qualityStatus": "warn",
+      "qualityStatus": "fail",
       "today": "2026-12-09",
-      "todayStatus": "scheduled",
-      "latestFormalDate": "2026-12-07",
+      "todayStatus": "formal",
+      "latestFormalDate": "2026-12-09",
       "pendingRerunDates": [
         "2026-12-08",
         "2026-12-03",
@@ -69,13 +68,13 @@
     "knowledgeLint": {
       "qualityStatus": "pass",
       "latestCatalogDate": "2026-12-09",
-      "reportCount": 350,
+      "reportCount": 352,
       "privatePathLeakCount": 0
     },
     "linkCheck": {
-      "qualityStatus": "warn",
-      "brokenCount": 0,
-      "checkedAt": "2026-12-09T03:45:32.108Z"
+      "qualityStatus": "fail",
+      "brokenCount": 1,
+      "checkedAt": "2026-12-09T13:11:11.776Z"
     },
     "githubActionsFallback": {
       "status": "pass",
@@ -99,17 +98,16 @@
       "criticalIssues": []
     },
     "localFormalTask": {
-      "status": "scheduled",
+      "status": "confirmed-formal",
       "evidence": "仅根据 topic-projects manifest 判断；无法从云端伪造本地正式运行完成。"
     }
   },
   "warnings": [
-    "信息库质量为 warn",
-    "专题研究状态为 warn",
     "专题待正式重跑 28 天"
   ],
   "criticalIssues": [
-    "信息库当日交付未完成：publish-pending"
+    "信息库当日交付未完成：quality-blocked",
+    "一方链接或公开扫描桥接存在 fail"
   ],
   "operatingRule": "GitHub Actions 只能兜底、审计和记录状态；正式研究完成只能由 formal 条件确认。"
 }

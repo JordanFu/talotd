@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-09T00:15:08.748Z",
+  "generatedAt": "2026-12-09T13:11:11.148Z",
   "module": "knowledge-base",
-  "qualityStatus": "warn",
+  "qualityStatus": "fail",
   "latestCatalogDate": "2026-12-09",
   "counts": {
-    "reports": 350,
+    "reports": 352,
     "knowledgeSources": 4,
     "sourceTypes": {
       "industry": 85,
       "academic": 29,
       "consulting": 21,
       "internal": 34,
-      "media": 124,
+      "media": 126,
       "concept": 10,
       "public-safe-synthesis": 11,
       "regulatory": 5,
@@ -110,13 +110,21 @@
     "external link not hard-checked in Phase 1"
   ],
   "criticalIssues": [],
-  "brokenLinks": [],
+  "brokenLinks": [
+    {
+      "type": "public-scan",
+      "sourceFile": "data/info-feed-status.json",
+      "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-09.html",
+      "reason": "public scan bridge returned 404",
+      "status": 404
+    }
+  ],
   "links": {
-    "checkedAt": "2026-12-09T03:45:32.108Z",
-    "qualityStatus": "warn",
-    "firstPartyChecked": 6453,
+    "checkedAt": "2026-12-09T13:11:11.776Z",
+    "qualityStatus": "fail",
+    "firstPartyChecked": 6441,
     "externalWarnings": 8,
-    "brokenCount": 0,
+    "brokenCount": 1,
     "publicScanBridge": [
       {
         "ok": true,
@@ -127,6 +135,13 @@
         "ok": true,
         "status": 200,
         "url": "https://jordanfu.github.io/org-intelligence-info/"
+      },
+      {
+        "ok": false,
+        "hardBroken": true,
+        "status": 404,
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-09.html",
+        "reason": "public scan bridge returned 404"
       }
     ]
   }

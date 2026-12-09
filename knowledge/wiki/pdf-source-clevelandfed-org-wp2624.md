@@ -59,6 +59,7 @@ status: 已读正文方法与主要结果，形成机制摘要；附录未全部
 - `specials/ai-org-talent-mechanism/2026-11-23/04-promotion-system.md:33`：克利夫兰联储工作论文
 - `specials/ai-org-talent-mechanism/2026-11-23/04-promotion-system.md:243`：Federal Reserve Bank of Cleveland 工作论文
 - `specials/ai-org-talent-mechanism/2026-11-23/research-audit.md:31`：Cleveland Fed 工作论文
+- `specials/ai-org-talent-mechanism/2026-12-09/03-job-family-career-architecture.md:96`：论文
 
 ## 后续精读任务
 
