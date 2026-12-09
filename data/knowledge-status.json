@@ -112,10 +112,10 @@
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-09T00:15:09.205Z",
+    "checkedAt": "2026-12-09T03:45:32.108Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6434,
-    "externalWarnings": 18,
+    "firstPartyChecked": 6453,
+    "externalWarnings": 8,
     "brokenCount": 0,
     "publicScanBridge": [
       {
