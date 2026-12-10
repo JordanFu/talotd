@@ -589,7 +589,7 @@
 
 ## [2026-12-10] ingest | 日报 PDF 证据源自动入库
 - 从 daily、daily-report、specials、analysis 中扫描 PDF URL，按知识库 Raw/Wiki/Catalog 规则自动建档。
-- 本次识别 185 个唯一 PDF 来源：169 个已下载原始 PDF，16 个保留 URL 与引用上下文待重试。
+- 本次识别 186 个唯一 PDF 来源：170 个已下载原始 PDF，16 个保留 URL 与引用上下文待重试。
 - 已下载：itb dia 6351 email 0（引用 4 次）
 - 已下载：itb lat dir ai 6454 web 0（引用 17 次）
 - 已下载：GoogleATLASv1（引用 7 次）
@@ -642,6 +642,7 @@
 - 已下载：ai index report 2026 chapter 4 economy（引用 2 次）
 - 已下载：晋升研究：合同工时与绩效比较口径（引用 6 次）
 - 已下载：Q326 Results Call Management Speech（引用 2 次）
+- 已下载：outcome of board meeting 22042026（引用 1 次）
 - 待重试：GitLab：2026 SEC 8-K Filing（引用 12 次）
 - 已下载：netflix culture（引用 8 次）
 - 已下载：Wharton / GBK：2026 企业 AI 采用报告（引用 3 次）
@@ -711,12 +712,12 @@
 - 已下载：draft cwa xxxx e（引用 2 次）
 - 已下载：芝加哥联储：人工智能的任务收益与职业体验（引用 4 次）
 - 待重试：the impact of agentic ai on network operations（引用 4 次）
-- 已下载：人工智能相关劳动力需求的近期演变：招聘与在职薪酬分开看（引用 10 次）
+- 已下载：人工智能相关劳动力需求的近期演变：招聘与在职薪酬分开看（引用 11 次）
 - 已下载：德勤：从试点到规模化——打造AI原生企业（引用 4 次）
 - 已下载：us spans and layers for the modern organization 2020（引用 3 次）
 - 已下载：Espresa：福利取得成本与参与的客户数据（引用 4 次）
 - 已下载：Experis AI规模化调查：旧岗扩责与新专业角色并存（引用 10 次）
-- 已下载：EY：Future of Pay Report 2026（引用 197 次）
+- 已下载：EY：Future of Pay Report 2026（引用 192 次）
 - 已下载：pip faq 2026（引用 6 次）
 - 已下载：美联储 AI与美国经济综述：初级就业信号主要来自被引研究（引用 9 次）
 - 已下载：2026081700406（引用 1 次）
