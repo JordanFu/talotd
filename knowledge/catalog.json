@@ -9255,6 +9255,30 @@
         "gulf-times.com"
       ],
       "originalUrl": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/09/main-20261209-1-1796767607.pdf"
+    },
+    {
+      "id": "p212",
+      "title": "美国平等就业机会委员会备用会议取消通知",
+      "originalTitle": "Sunshine Act Meetings",
+      "author": "美国平等就业机会委员会",
+      "publisher": "美国联邦公报",
+      "sourceType": "regulatory",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "2026-12-10",
+      "uploadDate": "2026-12-10",
+      "description": "单页原文已核读。确认备用会议取消及原定议题，规则生效日需另查正式文本。",
+      "summaryFile": "./knowledge/wiki/pdf-source-public-inspection-federalregister-gov-2026-25028.md",
+      "rawFile": "./knowledge/raw/public-inspection-federalregister-gov-2026-25028.pdf",
+      "fileName": "public-inspection-federalregister-gov-2026-25028.pdf",
+      "fileSize": "204928 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "public-inspection.federalregister.gov"
+      ],
+      "originalUrl": "https://public-inspection.federalregister.gov/2026-25028.pdf"
     }
   ]
 }
