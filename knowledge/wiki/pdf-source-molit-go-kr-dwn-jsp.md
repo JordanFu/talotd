@@ -3,10 +3,10 @@ title: DWN.jsp
 source: molit.go.kr
 date: 待核验
 ingested: 2026-09-23
-sourceFile:
+sourceFile: ../raw/molit-go-kr-dwn-jsp.pdf
 sourceUrl: https://www.molit.go.kr/LCMS/DWN.jsp?fold=koreaNews/mobile/file&fileName=260630%28%EC%B0%B8%EA%B3%A0%29+%EC%BD%94%EB%A0%88%EC%9D%BC+5%EA%B0%9C+%EC%9E%90%ED%9A%8C%EC%82%AC%2C+3%EA%B0%9C%EC%82%AC%EB%A1%9C+%ED%86%B5%ED%95%A9%28%EC%B2%A0%EB%8F%84%EC%9A%B4%EC%98%81%EA%B3%BC%29.pdf
 tags: [AI组织设计]
-status: 已索引来源，PDF下载待重试
+status: 已下载原始PDF，已生成结构化初筛卡片
 ---
 
 # DWN.jsp
@@ -20,7 +20,7 @@ DWN.jsp 已作为日报/周报 PDF 证据源入库，当前需要完成结构化
 - **来源机构**：molit.go.kr
 - **来源类型**：media
 - **原文 URL**：https://www.molit.go.kr/LCMS/DWN.jsp?fold=koreaNews/mobile/file&fileName=260630%28%EC%B0%B8%EA%B3%A0%29+%EC%BD%94%EB%A0%88%EC%9D%BC+5%EA%B0%9C+%EC%9E%90%ED%9A%8C%EC%82%AC%2C+3%EA%B0%9C%EC%82%AC%EB%A1%9C+%ED%86%B5%ED%95%A9%28%EC%B2%A0%EB%8F%84%EC%9A%B4%EC%98%81%EA%B3%BC%29.pdf
-- **原始文件**：下载失败或待重试，先保留 URL 与引用上下文
+- **原始文件**：`knowledge/raw/molit-go-kr-dwn-jsp.pdf`
 - **入库日期**：2026-09-23
 - **证据层级**：线索层优先；未完成精读前不进入结论层。
 
