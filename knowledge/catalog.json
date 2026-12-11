@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "mode": "karpathy-llm-wiki",
   "schema": "knowledge/CLAUDE.md",
   "categories": {
@@ -9303,6 +9303,104 @@
         "insights.techmahindra.com"
       ],
       "originalUrl": "https://insights.techmahindra.com/investors/outcome-of-board-meeting-22042026.pdf"
+    },
+    {
+      "id": "p214",
+      "title": "2026.12.10 Statement of Jensen Huang",
+      "originalTitle": "2026.12.10 Statement of Jensen Huang",
+      "author": "punchbowl.news",
+      "publisher": "punchbowl.news",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-11",
+      "description": "2026.12.10 Statement of Jensen Huang 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-punchbowl-news-2026-12-10-statement-of-jensen-huang.md",
+      "rawFile": "./knowledge/raw/punchbowl-news-2026-12-10-statement-of-jensen-huang.pdf",
+      "fileName": "punchbowl-news-2026-12-10-statement-of-jensen-huang.pdf",
+      "fileSize": "49231 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "punchbowl.news"
+      ],
+      "originalUrl": "https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf"
+    },
+    {
+      "id": "p215",
+      "title": "传音控股：股权激励方案的董事会决议",
+      "originalTitle": "第四届董事会第二次会议决议公告",
+      "author": "传音控股",
+      "publisher": "传音控股",
+      "sourceType": "regulatory",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "2026-12-09",
+      "uploadDate": "2026-12-11",
+      "description": "核读股权激励议案。确认董事会审议和后续程序；激励对象、数量及归属条件另见草案。",
+      "summaryFile": "./knowledge/wiki/pdf-source-static-cninfo-com-cn-1225715263.md",
+      "rawFile": "./knowledge/raw/static-cninfo-com-cn-1225715263.pdf",
+      "fileName": "static-cninfo-com-cn-1225715263.pdf",
+      "fileSize": "170657 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "static.cninfo.com.cn"
+      ],
+      "originalUrl": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225715263.PDF"
+    },
+    {
+      "id": "p216",
+      "title": "recursive self improvement and the pace of ai progress",
+      "originalTitle": "recursive self improvement and the pace of ai progress",
+      "author": "Anthropic",
+      "publisher": "Anthropic",
+      "sourceType": "industry",
+      "topics": [
+        "AI组织设计",
+        "人才发展"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-11",
+      "description": "recursive self improvement and the pace of ai progress 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计、人才发展。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-anthropic-recursive-self-improvement-and-the-pace-of-ai-progress.md",
+      "rawFile": "./knowledge/raw/anthropic-recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+      "fileName": "anthropic-recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+      "fileSize": "1083556 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "人才发展",
+        "Anthropic"
+      ],
+      "originalUrl": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf"
+    },
+    {
+      "id": "p217",
+      "title": "欧洲央行：员工如何看待扩大人工智能任务范围",
+      "originalTitle": "AI at work: perceived productivity gains and expectations in the euro area",
+      "author": "欧洲央行",
+      "publisher": "欧洲央行",
+      "sourceType": "academic",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "2026-12-09",
+      "uploadDate": "2026-12-11",
+      "description": "核读方法与主要结果。区分工作使用者的自报体验与随机情景对效率预期的影响；不据此估算实际部署收益。",
+      "summaryFile": "./knowledge/wiki/pdf-source-ecb-europa-eu-ecb-rb261209-c609eaa618-sk.md",
+      "rawFile": "./knowledge/raw/ecb-europa-eu-ecb-rb261209-c609eaa618-sk.pdf",
+      "fileName": "ecb-europa-eu-ecb-rb261209-c609eaa618-sk.pdf",
+      "fileSize": "1154445 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "ecb.europa.eu"
+      ],
+      "originalUrl": "https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.sk.pdf"
     }
   ]
 }
