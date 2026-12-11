@@ -1,7 +1,7 @@
 # AI 组织设计知识库 — 索引
 
 > 按 Karpathy LLM Wiki 模式维护 · LLM 负责更新 · 人类负责审核
-> 最后更新: 2026-12-11
+> 最后更新: 2026-12-12
 
 ---
 
@@ -305,9 +305,11 @@
 | [ACRYSIL 04112026141200 Outcome04112026](wiki/pdf-source-nsearchives-nseindia-com-acrysil-04112026141200-outcome04112026.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [FINPIPE2 28112026183415 Outcome](wiki/pdf-source-nsearchives-nseindia-com-finpipe2-28112026183415-outcome.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 6 次 |
 | [GENUSPOWER 21112026190617 ESAR Grant](wiki/pdf-source-nsearchives-nseindia-com-genuspower-21112026190617-esar-grant.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 6 次 |
+| [MEESHO 25062026162614 MLIntimationChangeinSMP25June2026](wiki/pdf-source-nsearchives-nseindia-com-meesho-25062026162614-mlintimationchangeinsmp25june2026.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [PAYTM 22082026104603 SEDisclosureDispatchofLettertoShareholders](wiki/pdf-source-nsearchives-nseindia-com-paytm-22082026104603-sedisclosuredispatchoflettertoshareholders.md) | nsearchives.nseindia.com | AI组织设计、绩效管理 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [PERSISTENTUSER1 01122026133530 PSLPressReleaseDecember12026signed](wiki/pdf-source-nsearchives-nseindia-com-persistentuser1-01122026133530-pslpressreleasedecember12026signed.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [Tata乘用车：流动与绩效权益延续条件](wiki/pdf-source-nsearchives-nseindia-com-tatamotorssjs-28112026184334-nsebsepotsalballot.md) | Tata Motors Passenger Vehicles Limited | AI组织设计 | 首页、资格、归属与调动相关条款（含第14—16页）；非21页全文精读。 | 已下载；已核指定范围，非全文精读 |
+| [AR 31078 MEESHO 2025 2026 A 8578643 02092026133711](wiki/pdf-source-nsearchives-nseindia-in-ar-31078-meesho-2025-2026-a-8578643-02092026133711.md) | nsearchives.nseindia.in | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [Carysil：汇报变化与高级管理人员披露分类](wiki/pdf-source-nsearchives-nseindia-in-acrysil-27112026220309-intimation271126.md) | Carysil Limited、印度国家证券交易所 | AI组织设计 | Carysil调整汇报与披露分类，两名负责人并非离职 | 已下载；已读指定范围，非效果验证 |
 | [Tata商用车：不同法人资格与独立激励计划](wiki/pdf-source-nsearchives-nseindia-in-tml2-28112026180102-final-bsense-letter-notice-1.md) | Tata Motors Limited | AI组织设计 | 首页、拟决议、资格及相关处置页（含第17、20页）；非103页全文精读。 | 已下载；已核指定范围，非全文精读 |
 | [NIST.AI.800 2.ipd](wiki/pdf-source-nvlpubs-nist-gov-nist-ai-800-2-ipd.md) | nvlpubs.nist.gov | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
@@ -329,6 +331,8 @@
 | [Fannie Mae：LL-2026-04 AI/ML 治理要求](wiki/pdf-source-fannie-mae-fannie-mae-ll-2026-04-ai-ml.md) | Fannie Mae | AI治理、负责人、年度复核、供应商级联 | 强相关：正式治理规则与外部责任边界 | 已下载原文，引用 13 次 |
 | [SMG Heart of Work Key Findings](wiki/pdf-source-staffmark-com-smg-heart-of-work-key-findings.md) | staffmark.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [6277baa6 0f7b 4fbe 9c7c ceb3e0e9b325 flatland](wiki/pdf-source-static-cdn-cars24-com-6277baa6-0f7b-4fbe-9c7c-ceb3e0e9b325-flatland.md) | static-cdn.cars24.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 16 次 |
+| [1225532237](wiki/pdf-source-static-cninfo-com-cn-1225532237.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
+| [1225638414](wiki/pdf-source-static-cninfo-com-cn-1225638414.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [万通发展：期权授予与实际兑现的边界](wiki/pdf-source-static-cninfo-com-cn-1225650751.md) | 万通发展 | 激励资格、授予与兑现 | L2正式安排，不是收益或留任效果 | 缓存2页，核读全文解析及第2页图像；引用 4 次 |
 | [传音控股：股权激励方案的董事会决议](wiki/pdf-source-static-cninfo-com-cn-1225715263.md) | 传音控股 | 股权激励资格与后续审批 | 直接相关 | 已核读相关段落，非全文精读 |
 | [688568 20261128 D8CD](wiki/pdf-source-static-sse-com-cn-688568-20261128-d8cd.md) | static.sse.com.cn | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
@@ -350,6 +354,7 @@
 | [152198](wiki/pdf-source-arabtimesonline-com-152198.md) | arabtimesonline.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [BHEF：AI软件工程能力图与培养边界](wiki/pdf-source-bhef-com-ai-enabled-software-engineer-competency-map.md) | BHEF | AI组织设计、人才发展 | 能力框架，非晋升量表 | 已缓存8页，读指定段并核第7页图像，非全文精读 |
 | [quarterly update presentation 1q 2026](wiki/pdf-source-bny-com-quarterly-update-presentation-1q-2026.md) | bny.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 14 次 |
+| [fc181c93 15b6 4fba 9c24 d669f4dfcd0f](wiki/pdf-source-bseindia-com-fc181c93-15b6-4fba-9c24-d669f4dfcd0f.md) | bseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [gl grp cross thght nss hsw mpd mp humanbydesignthrivingintheaiworkforce 0026](wiki/pdf-source-bsigroup-com-gl-grp-cross-thght-nss-hsw-mpd-mp-humanbydesignthrivingintheaiworkforce-0026.md) | bsigroup.com | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [卡乐比：人力制度从结果承诺转向角色贡献、过程与流动](wiki/pdf-source-calbee-co-jp-humancapitalreport2026-en.md) | Calbee | People/HR、绩效、流动与AI fluency | 高：制度设计与早期自报，效果待验证 | 已核读相关章节，引用 2 次 |
 | [cwa18398 2026](wiki/pdf-source-cencenelec-eu-cwa18398-2026.md) | cencenelec.eu | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 5 次 |
