@@ -9521,6 +9521,56 @@
         "bseindia.com"
       ],
       "originalUrl": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fc181c93-15b6-4fba-9c24-d669f4dfcd0f.pdf"
+    },
+    {
+      "id": "p223",
+      "title": "1493912112680000000035",
+      "originalTitle": "1493912112680000000035",
+      "author": "cases.stretto.com",
+      "publisher": "cases.stretto.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-12",
+      "description": "1493912112680000000035 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-cases-stretto-com-1493912112680000000035.md",
+      "rawFile": "./knowledge/raw/cases-stretto-com-1493912112680000000035.pdf",
+      "fileName": "cases-stretto-com-1493912112680000000035.pdf",
+      "fileSize": "1239257 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "cases.stretto.com"
+      ],
+      "originalUrl": "https://cases.stretto.com/public/x936/14939/PLEADINGS/1493912112680000000035.pdf"
+    },
+    {
+      "id": "p224",
+      "title": "anthropic ai rd acceleration assessment oct 2026",
+      "originalTitle": "anthropic ai rd acceleration assessment oct 2026",
+      "author": "metr.org",
+      "publisher": "metr.org",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计",
+        "人才发展"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-12",
+      "description": "anthropic ai rd acceleration assessment oct 2026 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计、人才发展。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-metr-org-anthropic-ai-rd-acceleration-assessment-oct-2026.md",
+      "rawFile": "./knowledge/raw/metr-org-anthropic-ai-rd-acceleration-assessment-oct-2026.pdf",
+      "fileName": "metr-org-anthropic-ai-rd-acceleration-assessment-oct-2026.pdf",
+      "fileSize": "5267205 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "人才发展",
+        "metr.org"
+      ],
+      "originalUrl": "https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf"
     }
   ]
 }
