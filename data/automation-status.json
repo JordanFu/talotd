@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:50:08.302Z",
+  "generatedAt": "2026-12-12T18:38:25.561Z",
   "module": "automation",
   "qualityStatus": "warn",
   "chains": {
@@ -10,22 +10,27 @@
       "newFactCount": 7
     },
     "infoDelivery": {
-      "checkedAt": "2026-12-12T15:50:07.529Z",
+      "checkedAt": "2026-12-12T18:38:23.896Z",
       "module": "info-delivery",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "timezone": "Asia/Shanghai",
       "scheduledAt": "09:40",
       "deadline": "11:30",
-      "status": "published",
+      "status": "scheduled",
       "qualityStatus": "warn",
-      "cardCount": 9,
-      "gapRecordCount": 1,
-      "localReady": true,
-      "publicVerified": true,
-      "issues": [],
+      "cardCount": 0,
+      "gapRecordCount": 0,
+      "localReady": false,
+      "publicVerified": false,
+      "issues": [
+        "digest 未出现当日信息卡",
+        "当日 daily 或 daily-report 缺失日期/文件",
+        "当日导读正文缺失",
+        "信息库 manifest 日期或卡片数与当日产物不符"
+      ],
       "remoteErrors": [],
       "receiptMeaning": "只确认当日文件、审计状态及线上内容一致，不代表人工已认可内容价值。",
-      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/48993592810"
+      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/49011144970"
     },
     "topicProjects": {
       "qualityStatus": "warn",
@@ -102,6 +107,7 @@
     }
   },
   "warnings": [
+    "信息库交付待核验：scheduled",
     "信息库质量为 warn",
     "专题研究状态为 warn",
     "本地正式任务无法确认已完成，需要人工补跑或等待正式自动化",
