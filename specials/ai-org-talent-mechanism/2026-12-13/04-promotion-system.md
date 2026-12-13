@@ -1,53 +1,74 @@
 # 2026-12-13｜专题四：未来组织的晋升机制
 
-> 语言规则：正文统一中文主叙事；必要英文术语采用“中文（English）”首次括注，禁止在中文句子中直接夹杂 manager、owner、workflow、rubric 等 ABC 表达。
+> 读者应该带走什么：随时反馈和认可贡献，常规晋升统一校准；只有长期职责变化和下一职级证据都成立时，才走期外通道。绩效奖金、项目津贴、期权行权与职级决定不要共用一条审批理由。
+>
+> 取证窗口（北京时间）：12 月 12 日 18:00 至 12 月 13 日 16:04。此前的公开原件保留真实日期，作为背景材料和制度对照。
 
-> 研究状态记录 / 非决策稿：本文件只用于记录“自动化已触发但尚未完成正式研究”的状态，不能作为 CEO 决策稿。正式日报必须由四课题代理、四渠道代理和主代理交叉证伪后重跑；若未完成，不用通用判断冒充结论。
+## 1. 今日一句话专题判断
 
-## 今日一句话结论
+**无高置信新增结论**：未找到窗口内可核验的企业晋升规则变更；三未信安新一期草案改变了拟激励对象和周期，没有显示升职标准、岗位等级或 AI 贡献规则发生变化。
 
-今日暂不形成正式结论：当前仅完成兜底记录，缺少当日新增一手事实、反例、薪酬/JD 信号和多源互证，不满足 CEO 决策质量门槛。
+## 2. 今日新增事实
 
-## 今日核心判断
+- [《技能人才评价条例（征求意见稿）》转载原文](https://policy.mofcom.gov.cn/claw/opinionInfo.shtml?id=7812)列示的反馈截止日期为 **12 月 12 日**。[人社部中国就业网](https://chinajob.mohrss.gov.cn/ywpd/pxjd/gzdt/zy/)注明征求意见于 **11 月 12 日**发起。今日仅核对到该预定节点，没有核得正式文本出台、实施或企业因此改变晋升规则。来源未给具体截止小时，不作严格入窗的新增发布。
+- 新发现的三未信安公告材料**不是窗内新事件**。[巨潮公开列表](https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900047309&stockCode=688489)将草案、考核办法及董事会决议列在 12 月 11 日 16:00；[智通报道](https://hk.investing.com/news/stock-market-news/article-1801444)12 月 11 日 17:33 已有内容，[转载公告页](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82574521&gather=1&id=12756136)显示 12 月 12 日是公告日期标签。日期口径不同，不宜按标签把同一证据算作新发布。
 
-1. **不升级为结论。可信度：低。** 现有来源池只能说明这些方向值得追踪，不能证明今日发生了新的岗位、职级、薪酬或组织改革事实。
-2. **必须补齐上下文后再判断。可信度：高。** 正式研究需要还原主体、时间线、改革动作、员工影响、薪酬/激励承接和争议信息，否则只是信息堆叠。
-3. **宁可标注缺口，也不输出空泛总结。可信度：高。** 兜底自动化的价值是提醒缺口与触发重跑，不是生成看似完整但不可追溯的报告。
+## 3. 今日核心判断
 
-## 今日背景材料
+1. **绩效能决定奖励兑现，不等于能决定升职。可信度：高（适用于披露文本）。** 三未信安以现行个人绩效乘公司业绩系数决定期权可行权数；同比对照未出现新的下一职级要求。先分开判定“当前承诺完成度”“回报兑现”和“未来常设责任”，就不必为了奖励贡献而人为加头衔。
+2. **常规窗口与合规例外可以并存。可信度：高（制度存在），对公平与留存效果未知。** [GitLab 薪酬手册](https://handbook.gitlab.com/handbook/total-rewards/compensation/)列两个晋升评审、年度薪酬审查及期外内部流动；其公开[晋升手册](https://handbook.gitlab.com/handbook/people-group/promotions-transfers/)区分常规、公开岗位与例外，并标注该页修订中。意义是可采用双轨设计，但不给领导推荐者另设低门槛，也不把 GitLab 细项当作当前内部执行实录。
+3. **技能徽章和项目胜任可成为证据，不能直接兑现职级。可信度：中（设计判断）。** 职业技能征求意见稿覆盖能力评价，[站内可审计晋升证据卡](../../../knowledge/concepts/auditable-promotion-evidence.md)提出工作结果与风险归因。认证回答“能不能做”；项目案例回答“在哪个情境做过”；升职还须回答“是否确有常设岗位价值变化、能否在正常条件下复现”。必要时先匹配到带薪项目、导师和实作机会，不让无机会参与的人承担证据缺失后果。
 
-- 来源池中 IBM、Microsoft、Deloitte、McKinsey、Mercer、EY、Payscale 等材料仍可作为后续研究入口，但今日未完成逐条复核，暂不形成结论。
-- 继续关注 岗位与工作流重设计、智能体治理、基于技能的薪酬 和 薪酬带宽 等方向，但必须用当日新证据验证。
-- 当前最重要的缺口不是“缺文字”，而是缺新增事实、证据解释、反例、落地细节和可追溯来源之间的逻辑链。
+## 4. 重点案例事实还原
 
-## 今日新增证据地图
+**中国三未信安：同公司两份期权计划的真实差分。** 公司披露吸引和留住人才为目标。2 月 6 日首份方案通过董事会，[首份考核办法](https://static.cninfo.com.cn/finalpage/2026-02-07/1224971590.PDF)覆盖高管、核心技术人员和核心骨干，按 2026–2030 五个会计年度考核，以 2025 年收入为基数。[4 月登记公告](https://static.cninfo.com.cn/finalpage/2026-04-17/1225109404.PDF#page=1)记载 3 月 2 日初始向 16 名对象授予 230 万份，初始行权价为 44.80 元；该历史初始数不等于现存余额。
 
-| 渠道 | 当前状态 | 必须补齐 |
-|---|---|---|
-| 官方/一手 | 待检索 | 公司公告、IR/SEC、官方博客、制度手册、招聘页原文 |
-| 权威媒体与案例 | 待检索 | Reuters/FT/WSJ/咨询报告中的事实、时间线、争议 |
-| 社媒/职场平台 | 待检索 | 只收线索，不当结论；记录关键词和待验证方向 |
-| 招聘 JD 与薪酬 | 待检索 | 头衔、职责、薪资区间、职级、地区、个人贡献者/管理者 边界 |
+12 月 11 日，董事会审议第二期草案，拟向 **2 名核心骨干授予 50 万份**（约公告股本 **0.29%**），拟行权价每股 **46.44 元**，等待期为 12、24、36 个月，各期计划行权占 50%、30%、20%。[考核办法原件转载](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82574521&gather=1&id=12756142)列 2027–2029 年三期，基准改为 2026 年营业收入；达成触发值才有公司层面可行权比例，个人绩效 A/B、C、D、E 分别对应 100%、80%、50%、0%，和首份相同。计划份数乘公司与个人两项比例得实际可行权数；不能行权的部分注销。薪酬与考核委员会组织、HR 实施、董事会审核；考核结束后五个工作日内通知，HR 沟通未解可向委员会申诉，委员会十个工作日内复核。
 
-## 线索层
+结果与阻碍：截至截点仍是董事会通过的草案，议案列入 [12 月 30 日股东会](https://www.cfi.net.cn/p20261211002481.html)，未见授予、行权、留存与晋升结果。拟行权价是未来购买股票的条件，不是工资、实际收益、市场人才溢价或晋升涨幅。第二期针对人数较少也不能反推定向挽留的具体动机、职级变化或 AI 指标。可借鉴的是公开拆开业绩门槛、决策主体和申诉时限；不可照搬两人样本、行权比例或将奖酬委员会等同员工晋升人才委员会。
 
-- 追踪 FDE、AI 工作流负责人、智能体运营、AI 治理（AI governance）、基于技能的薪酬等头衔是否形成稳定 岗位族群。
-- 追踪中国公司是否用技能标签、稀缺系数、项目激励替代新增岗位序列。
-- 追踪“执行层角色变宽”与“核心专家能力深化”是否同时出现，而不是只看单向趋势。
+## 5. Context 层｜背景材料、弱信号与冲突
 
-## 待补齐的落地问题
+- **暂不形成结论，但提示我们关注**：印度 Meesho 的人力资源负责人任命经委员会建议、董事会批准并于 12 月 10 日生效，已入 12 月 12 日信息库（C1212-06）。这是高管任命案例，不是全员晋升政策变化；应检验普通员工是否也能清楚知道提名、评审和薪酬生效的分界。
+- **暂不形成结论，但提示我们关注**：[Emerson 12 月 11 日年会材料](https://ir.emerson.com/sec-filings/all-sec-filings/content/0000032604-26-000059/emr-20261211.htm)把部分限制性股票激励与关键保留及继任联系，另列绩效股份的多年规则。继任与奖酬意图可以相连，但披露面向股东且不能证明非管理岗的认证、晋升通过率或员工收益。
+- **暂不形成结论，但提示我们关注**：职业资格跨机构互认能否真正缩减重复认证和工时，仍要看企业是否提供正常工时内参与、替代证据和复核。不因拿不到某个商业徽章或不愿共享私人 AI 会话否定能力。
 
-正式重跑必须回答：AI 贡献如何进入晋升证据包、谁负责验证与质量、是否有校准机制、是否存在调岗降薪和劳动合规风险。
+## 6. 证据地图
 
-## 来源索引
+| 渠道 | 证据及边界 |
+|---|---|
+| 官方/一手 | 三未信安两期原件及披露时间为 L2；GitLab 公开正式薪酬手册为制度层 L2，晋升细则页标注修订中；公开征求意见非生效规则。 |
+| 权威媒体/咨询 | 智通用于验证同日早已有报道，不另算一个制度根；[CBIZ 岗位内与岗位晋升区分](https://www.cbiz.com/insights/article/when-should-an-employee-receive-a-promotion)为专业解释，不是成效数据。 |
+| 公司案例 | 三未信安奖励、Meesho 高管任命、GitLab 常规评审是三个不同对象；不可合并计算即时晋升趋势。 |
+| 学术/专业研究 | [普渡大学公开晋升规则](https://purdue.edu/hr/mngcareer/compguidelines/stproinc.php)提供固定生效日、竞争岗位与预算的制度对照，不是结果研究；未获新评估。 |
+| 招聘 JD 与薪酬 | GitLab 公开薪酬手册可核有薪酬带宽对齐和市场审查，未获得相同岗位、地区和级别的可比内部成交薪酬。股票行权价格与公开职位报价均不能代替内部晋升幅度。 |
+| 社媒/职场线索 | 未见可与正式制度或执行记录匹配的独立员工样本，不采用个案评论作晋升公平的证据。 |
+| 内部信息库/知识库 | [总信息库](../../../digest.md)、[12 月 12 日日库](../../../daily/2026-12-12.md)、[GitLab 制度知识卡](../../../knowledge/wiki/gitlab-promotions-transfers-handbook.md)去重；[内部机会和学习路径](../../../knowledge/wiki/internal-opportunity-promotion-2026-11.md)、[可审计晋升证据](../../../knowledge/concepts/auditable-promotion-evidence.md)作设计参照。 |
 
-- [IBM Think 2026 recap](https://www.ibm.com/think/news/think-2026-ai-recap)：智能体式 AI（agentic AI）规模化、Bob 工具、治理与生产率
-- [Microsoft Work Trend Index 2026](https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization)：人机协同能动性（human-agent agency）、运营模式重设计（operating model redesign）
-- [Deloitte：人机协同 AI 运营模式](https://www.deloitte.com/us/en/insights/topics/talent/operating-models-for-humans-ai-agents.html)：84% 的公司尚未围绕 AI 重新设计岗位；智能体运营模式
-- [McKinsey：AI 优先技术人才体系](https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/designing-an-end-to-end-technology-workforce-for-the-ai-first-era)：AI 优先技术人才、深度专家、产品/平台模式
-- [Mercer Global Talent Trends 2026](https://www.mercer.com/about/newsroom/mercer-s-global-talent-trends-2026-report/)：工作重设计、技能作为价值货币、人机协作
-- [EY Future of Pay 2026](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/newsroom/2026/02/ey-future-of-pay-report-2026.pdf)：AI 技能溢价、基于技能的薪酬、退出条款（sunset clauses）
-- [Payscale 2026 薪酬最佳实践报告](https://www.payscale.com/press-releases/2026-compensation-best-practices-report)：AI 技能薪酬、薪酬公平
-- [CHRO Association 2026 Survey](https://www.chro.org/documents/d/guest/2026_chro_survey_key_findings_p)：中层阻力、CHRO 议题
-- [OD Intelligence Center 知识库](./knowledge/wiki/zhiyinlou-hr-thematic-index-2026-05-13.md)：AI+HR、薪酬福利、组织发展精读池
-- [微信公众号「AI组织进化论」](wechat:AI组织进化论)：国内垂直内容源；作为背景材料和线索源使用，拿到原文链接或多源互证后才能进入结论层
+## 7. 对我们行动的启发（落地启发）
+
+**管理层该问：奖励过去的结果，还是任命一个长期职责更大的岗位？** 建议对一个岗位族群试运转一轮，避免“随时申报”被误读为“随时授权升职”。
+
+| 机制 | 触发条件及校准 |
+|---|---|
+| 常规晋升窗口 | 平时允许员工提出并得到反馈，固定窗口由业务与 HR 跨团队校准相同职级尺度；以持续、合规的下一职级工作作为证据，不机械复制绩效等级。 |
+| 即时晋升 | 仅限长期职责和授权明确且不宜等下一窗口的情形。人才委员会记载等候成本、同级比较、冲突回避和决定生效时间；同期回溯比较正常通道。 |
+| 项目制晋升 | 暂时高阶职责先明确授权、期限、工作量与项目回报；结束后以同行复核和复用结果判断是否进入晋升评审，不因一次项目成功直接升职。 |
+| 岗位价值触发 | 先重评岗位决定权、风险与持续责任，再区分岗位定级与个人任用；薪酬团队校准同岗位置与市场，不让保留调薪挤进升职理由。 |
+| 能力认证与 AI 贡献 | 徽章可用于证明一项能力，允许作品、实作与同行评审替代。对 AI 项目用现有批准工作成果证明人的判断、验收纠错、质量与正常工时净减负、协作者分工；工具使用次数和私人记录不作评分。 |
+
+HR 为员工公开候选入口、举证可选方式和申诉时点；材料可由员工核对且限业务目的、最短留存与必要权限，评委做证据审查而非自动排名。校准时按有资格分母看各团队候选与通过比例、期外例外比例、等待时间、同岗薪酬偏差，以及证据生成是否增加加班。若有人因未获得正常工时项目机会而未达标，先补机会，不要求长期无偿承担高阶工作。
+
+## 8. 待验证清单与下一步搜索路径
+
+1. `688489 2026 第四次临时股东会 决议 第二期 股票期权 授予`：12 月 30 日后核决议、实际授予以及后续行权，不拿方案代兑现。
+2. `技能人才评价条例 征求意见 结果 正式文本 职业技能 等级`：追人社部后续发布，另找正式公布的企业认证制度，核证书用途、岗位争取和薪酬对应关系。
+3. `promotion calibration off-cycle acting role AI evidence compensation GitLab` 与 `AI贡献 晋升 评审 同行 校准 异议`：找制度版本与同一人群的实际通过率、等待时长和申诉结果；没有执行数据继续以假设标注。
+
+## 9. 来源索引
+
+- [巨潮 688489 公告索引](https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900047309&stockCode=688489)、[第二期草案](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82574521&gather=1&id=12756136)和[第二期考核办法](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82574521&gather=1&id=12756142)：12 月 11 日公开，L2，仅草案制度。
+- [前期考核办法](https://static.cninfo.com.cn/finalpage/2026-02-07/1224971590.PDF)、[首期授予登记](https://static.cninfo.com.cn/finalpage/2026-04-17/1225109404.PDF#page=1)：2 月 7 日、4 月 17 日披露，L2，历史对照。
+- [征求意见稿](https://policy.mofcom.gov.cn/claw/opinionInfo.shtml?id=7812)：原发布 11 月 12 日、转载 12 月 2 日，L2，仅征求意见文本。
+- [GitLab 薪酬制度](https://handbook.gitlab.com/handbook/total-rewards/compensation/)及[晋升与内部流动](https://handbook.gitlab.com/handbook/people-group/promotions-transfers/)：截至本次读取的公开措施，日期未核，不当日更新证据。
+- [Meesho 任命的交易所披露](https://www.bseindia.com/xml-data/corpfiling/AttachLive/fc181c93-15b6-4fba-9c24-d669f4dfcd0f.pdf)、[Emerson 年会材料](https://ir.emerson.com/sec-filings/all-sec-filings/content/0000032604-26-000059/emr-20261211.htm)：12 月 10 日、12 月 11 日，分别为单一任命与股东披露背景。
