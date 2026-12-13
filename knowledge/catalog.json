@@ -9571,6 +9571,78 @@
         "metr.org"
       ],
       "originalUrl": "https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf"
+    },
+    {
+      "id": "p225",
+      "title": "Cslogin 11122026160034 PR",
+      "originalTitle": "Cslogin 11122026160034 PR",
+      "author": "nsearchives.nseindia.com",
+      "publisher": "nsearchives.nseindia.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-13",
+      "description": "Cslogin 11122026160034 PR 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-nsearchives-nseindia-com-cslogin-11122026160034-pr.md",
+      "rawFile": "./knowledge/raw/nsearchives-nseindia-com-cslogin-11122026160034-pr.pdf",
+      "fileName": "nsearchives-nseindia-com-cslogin-11122026160034-pr.pdf",
+      "fileSize": "409108 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "nsearchives.nseindia.com"
+      ],
+      "originalUrl": "https://nsearchives.nseindia.com/corporate/Cslogin_11122026160034_PR.pdf"
+    },
+    {
+      "id": "p226",
+      "title": "1224971590",
+      "originalTitle": "1224971590",
+      "author": "static.cninfo.com.cn",
+      "publisher": "static.cninfo.com.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-13",
+      "description": "1224971590 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-static-cninfo-com-cn-1224971590.md",
+      "rawFile": "./knowledge/raw/static-cninfo-com-cn-1224971590.pdf",
+      "fileName": "static-cninfo-com-cn-1224971590.pdf",
+      "fileSize": "197542 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "static.cninfo.com.cn"
+      ],
+      "originalUrl": "https://static.cninfo.com.cn/finalpage/2026-02-07/1224971590.PDF"
+    },
+    {
+      "id": "p227",
+      "title": "1225109404",
+      "originalTitle": "1225109404",
+      "author": "static.cninfo.com.cn",
+      "publisher": "static.cninfo.com.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-13",
+      "description": "1225109404 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-static-cninfo-com-cn-1225109404.md",
+      "rawFile": "./knowledge/raw/static-cninfo-com-cn-1225109404.pdf",
+      "fileName": "static-cninfo-com-cn-1225109404.pdf",
+      "fileSize": "126991 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "static.cninfo.com.cn"
+      ],
+      "originalUrl": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225109404.PDF"
     }
   ]
 }

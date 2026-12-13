@@ -55,6 +55,7 @@ fc181c93 15b6 4fba 9c24 d669f4dfcd0f 已作为日报/周报 PDF 证据源入库�
 - `specials/ai-org-talent-mechanism/2026-12-11/00-overview.md:21`：交易所文件
 - `specials/ai-org-talent-mechanism/2026-12-11/04-promotion-system.md:75`：Meesho 交易所任用公告与附表
 - `specials/ai-org-talent-mechanism/2026-12-11/information-candidates.md:12`：Meesho 向交易所呈报的任命
+- `specials/ai-org-talent-mechanism/2026-12-13/04-promotion-system.md:74`：Meesho 任命的交易所披露
 
 ## 后续精读任务
 

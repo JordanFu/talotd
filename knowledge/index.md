@@ -256,6 +256,7 @@
 | [from a welfare state to a working state full report](wiki/pdf-source-assets-publishing-service-gov-uk-from-a-welfare-state-to-a-working-state-full-report.md) | assets.publishing.service.gov.uk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 7 次 |
 | [思特威：派息后的限制性股票授予价调整不等于新增激励](wiki/pdf-source-big5-sse-com-cn-688213-20261123-peab.md) | 思特威、上海证券交易所 | 长期激励与薪酬治理 | 高：区分价格维护、归属与实际兑现 | 5页全文已读，引用 9 次 |
 | [赛微微电：骨干覆盖与权益归属条件](wiki/pdf-source-big5-sse-com-cn-688325-20261127-c5do.md) | 赛微微电、上海证券交易所 | 实际阅读范围与证据边界 | L2限指定范围 | 38页中参与、分配、归属、考核及实施批准相关条款，非逐页精读，引用 9 次 |
+| [Character.AI 拟议出售：隐私监督人报告](wiki/pdf-source-cases-stretto-com-1493912112680000000035.md) | 美国破产法院公开案卷 | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [the participation economy](wiki/pdf-source-cdn-openai-com-the-participation-economy.md) | cdn.openai.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 5 次 |
 | [OpenAI×Upwork 自由职业研究：AI任务包变大不等于个人薪酬溢价](wiki/pdf-source-cdn-openai-com-openai-upwork-full-report.md) | OpenAI / Upwork | AI组织设计、人才发展、薪酬激励 | 任务包、项目总价、工时和个人收入必须分账 | 局部精读，引用 8 次 |
 | [the ai jobs transition framework report](wiki/pdf-source-cdn-openai-com-the-ai-jobs-transition-framework-report.md) | cdn.openai.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
@@ -303,6 +304,7 @@
 | [PD CARYSIL 040724](wiki/pdf-source-nsearchives-nseindia-com-pd-carysil-040724.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [ACRYSIL 03092026113928 Intimation03092026](wiki/pdf-source-nsearchives-nseindia-com-acrysil-03092026113928-intimation03092026.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [ACRYSIL 04112026141200 Outcome04112026](wiki/pdf-source-nsearchives-nseindia-com-acrysil-04112026141200-outcome04112026.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
+| [Cslogin 11122026160034 PR](wiki/pdf-source-nsearchives-nseindia-com-cslogin-11122026160034-pr.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [FINPIPE2 28112026183415 Outcome](wiki/pdf-source-nsearchives-nseindia-com-finpipe2-28112026183415-outcome.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 6 次 |
 | [GENUSPOWER 21112026190617 ESAR Grant](wiki/pdf-source-nsearchives-nseindia-com-genuspower-21112026190617-esar-grant.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 6 次 |
 | [MEESHO 25062026162614 MLIntimationChangeinSMP25June2026](wiki/pdf-source-nsearchives-nseindia-com-meesho-25062026162614-mlintimationchangeinsmp25june2026.md) | nsearchives.nseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
@@ -331,6 +333,8 @@
 | [Fannie Mae：LL-2026-04 AI/ML 治理要求](wiki/pdf-source-fannie-mae-fannie-mae-ll-2026-04-ai-ml.md) | Fannie Mae | AI治理、负责人、年度复核、供应商级联 | 强相关：正式治理规则与外部责任边界 | 已下载原文，引用 13 次 |
 | [SMG Heart of Work Key Findings](wiki/pdf-source-staffmark-com-smg-heart-of-work-key-findings.md) | staffmark.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [6277baa6 0f7b 4fbe 9c7c ceb3e0e9b325 flatland](wiki/pdf-source-static-cdn-cars24-com-6277baa6-0f7b-4fbe-9c7c-ceb3e0e9b325-flatland.md) | static-cdn.cars24.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 16 次 |
+| [1224971590](wiki/pdf-source-static-cninfo-com-cn-1224971590.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
+| [1225109404](wiki/pdf-source-static-cninfo-com-cn-1225109404.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [1225532237](wiki/pdf-source-static-cninfo-com-cn-1225532237.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [1225638414](wiki/pdf-source-static-cninfo-com-cn-1225638414.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [万通发展：期权授予与实际兑现的边界](wiki/pdf-source-static-cninfo-com-cn-1225650751.md) | 万通发展 | 激励资格、授予与兑现 | L2正式安排，不是收益或留任效果 | 缓存2页，核读全文解析及第2页图像；引用 4 次 |
@@ -354,20 +358,20 @@
 | [152198](wiki/pdf-source-arabtimesonline-com-152198.md) | arabtimesonline.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [BHEF：AI软件工程能力图与培养边界](wiki/pdf-source-bhef-com-ai-enabled-software-engineer-competency-map.md) | BHEF | AI组织设计、人才发展 | 能力框架，非晋升量表 | 已缓存8页，读指定段并核第7页图像，非全文精读 |
 | [quarterly update presentation 1q 2026](wiki/pdf-source-bny-com-quarterly-update-presentation-1q-2026.md) | bny.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 14 次 |
-| [fc181c93 15b6 4fba 9c24 d669f4dfcd0f](wiki/pdf-source-bseindia-com-fc181c93-15b6-4fba-9c24-d669f4dfcd0f.md) | bseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 4 次 |
+| [fc181c93 15b6 4fba 9c24 d669f4dfcd0f](wiki/pdf-source-bseindia-com-fc181c93-15b6-4fba-9c24-d669f4dfcd0f.md) | bseindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 5 次 |
 | [gl grp cross thght nss hsw mpd mp humanbydesignthrivingintheaiworkforce 0026](wiki/pdf-source-bsigroup-com-gl-grp-cross-thght-nss-hsw-mpd-mp-humanbydesignthrivingintheaiworkforce-0026.md) | bsigroup.com | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [卡乐比：人力制度从结果承诺转向角色贡献、过程与流动](wiki/pdf-source-calbee-co-jp-humancapitalreport2026-en.md) | Calbee | People/HR、绩效、流动与AI fluency | 高：制度设计与早期自报，效果待验证 | 已核读相关章节，引用 2 次 |
 | [cwa18398 2026](wiki/pdf-source-cencenelec-eu-cwa18398-2026.md) | cencenelec.eu | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 5 次 |
 | [draft cwa xxxx e](wiki/pdf-source-cencenelec-eu-draft-cwa-xxxx-e.md) | cencenelec.eu | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [芝加哥联储：人工智能的任务收益与职业体验](wiki/pdf-source-chicagofed-org-wp2026-22.md) | Federal Reserve Bank of Chicago | 任务收益、职业机会与评价体验 | L2样本描述，非因果 | 已下载，方法与结果部分已读，引用 4 次 |
 | [the impact of agentic ai on network operations](wiki/pdf-source-cisco-com-the-impact-of-agentic-ai-on-network-operations.md) | cisco.com | AI组织设计、变革管理 | 待评估：需精读后确定 | 已索引待重试，引用 4 次 |
-| [人工智能相关劳动力需求的近期演变：招聘与在职薪酬分开看](wiki/pdf-source-clevelandfed-org-wp2624.md) | Federal Reserve Bank of Cleveland | 岗位需求、薪酬比较与样本边界 | 薪酬高相关；不是采用的因果效果 | 已读正文主要方法结果并形成机制摘要；附录未全部精读，引用 11 次 |
+| [人工智能相关劳动力需求的近期演变：招聘与在职薪酬分开看](wiki/pdf-source-clevelandfed-org-wp2624.md) | Federal Reserve Bank of Cleveland | 岗位需求、薪酬比较与样本边界 | 薪酬高相关；不是采用的因果效果 | 已读正文主要方法结果并形成机制摘要；附录未全部精读，引用 12 次 |
 | [德勤：从试点到规模化——打造AI原生企业](wiki/pdf-source-deloitte-deloitte-cn-building-the-ai-native-enterprise-zh-20261026.md) | Deloitte | AI组织设计 | 六维框架；非组织效果验证 | 已缓存21页，读指定段并核第19页图像；非全文精读 |
 | [us spans and layers for the modern organization 2020](wiki/pdf-source-deloitte-us-spans-and-layers-for-the-modern-organization-2020.md) | Deloitte | AI组织设计、变革管理 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [欧洲央行：员工如何看待扩大人工智能任务范围](wiki/pdf-source-ecb-europa-eu-ecb-rb261209-c609eaa618-sk.md) | 欧洲央行 | 任务范围、员工体验与复查成本 | 直接相关 | 已核读相关段落，非全文精读 |
 | [Espresa：福利取得成本与参与的客户数据](wiki/pdf-source-espresa-com-2027-lifestyle-spending-account-lsa-benchmark-and-trends-report.md) | Espresa | AI组织设计 | 福利预算之外，还要看员工能否不垫钱、少交材料 | 已下载；已读指定范围，非效果验证 |
 | [Experis AI规模化调查：旧岗扩责与新专业角色并存](wiki/pdf-source-experis-com-experis-leadership-playbook-scaling-ai-securely-report.md) | Experis / ManpowerGroup | AI组织设计、人才发展、AI fluency | 管理者自报支持旧岗扩责与新角色并存，实际落地待核 | 局部精读，引用 10 次 |
-| [EY：Future of Pay Report 2026](wiki/pdf-source-ey-ey-future-of-pay-report-2026.md) | EY | 技能薪酬、生产率锚点、AI 人才溢价 | 强相关：薪酬与激励机制 | 已下载原文，引用 202 次 |
+| [EY：Future of Pay Report 2026](wiki/pdf-source-ey-ey-future-of-pay-report-2026.md) | EY | 技能薪酬、生产率锚点、AI 人才溢价 | 强相关：薪酬与激励机制 | 已下载原文，引用 197 次 |
 | [pip faq 2026](wiki/pdf-source-facs-org-pip-faq-2026.md) | facs.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 6 次 |
 | [美联储 AI与美国经济综述：初级就业信号主要来自被引研究](wiki/pdf-source-federalreserve-gov-2026074pap.md) | Federal Reserve Board | 人才发展、招聘、AI组织设计 | 16%为被引估计，不能当作本论文新测全美降幅 | 局部精读，引用 9 次 |
 | [2026081700406](wiki/pdf-source-geelyauto-com-hk-2026081700406.md) | geelyauto.com.hk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
