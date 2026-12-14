@@ -1,53 +1,67 @@
 # 2026-12-14｜专题一：组织扁平化与中层减少
 
-> 语言规则：正文统一中文主叙事；必要英文术语采用“中文（English）”首次括注，禁止在中文句子中直接夹杂 manager、owner、workflow、rubric 等 ABC 表达。
+> 读者应该带走什么：阅文同时缩短纵向汇报、指定业务和项目负责人、设委员会协调跨团队资源。可以借鉴这三件事一起设计；不要照搬三层上限，更不能用组织图证明员工已经少了审批或加班。
+>
+> 取证窗口：北京时间 12 月 13 日 18:00 至 12 月 14 日 18:00。历史材料标明原日期。
 
-> 研究状态记录 / 非决策稿：本文件只用于记录“自动化已触发但尚未完成正式研究”的状态，不能作为 CEO 决策稿。正式日报必须由四课题代理、四渠道代理和主代理交叉证伪后重跑；若未完成，不用通用判断冒充结论。
+## 1. 今日一句话专题判断
 
-## 今日一句话结论
+**阅文宣布压缩汇报路径，但真正决定速度的是谁能拍板、委员会是否只接跨团队难题。** 已核到制度主张，未见减少的具体岗位、实际管理跨度、员工负荷或业务成效；对实施结果仍无高置信新增结论。
 
-今日暂不形成正式结论：当前仅完成兜底记录，缺少当日新增一手事实、反例、薪酬/JD 信号和多源互证，不满足 CEO 决策质量门槛。
+## 2. 今日新增事实
 
-## 今日核心判断
+- 12 月 14 日，[新浪科技 10:40](https://finance.sina.com.cn/tech/shenji/2026-12-14/doc-inkeahen4105650.shtml)、[第一财经经东方财富 10:41](https://finance.eastmoney.com/a/202612143954533393.html)、[澎湃新闻 12:19](https://m.thepaper.cn/newsDetail_forward_34694156)报道阅文集团首席执行官侯晓楠的全员信。信中要求从一线员工到公司负责人，汇报关系原则上不超过三层，干部亲自带业务和项目，鼓励一线发起新项目。
+- [凤凰网科技 11:59:54 所附全员信](https://tech.ifeng.com/c/8yqW4cXF0ko)、[澎湃向公司核实的报道](https://m.thepaper.cn/newsDetail_forward_34694156)与[新京报 13:03](https://www.bjnews.com.cn/detail/1797223064129987.html)一致：拟设公司负责人、业务或职能负责人、项目负责人三类。业务负责人对经营结果和团队负责，项目负责人对项目成效负责；新业务委员会统筹重点项目和资源、协调跨团队协作。多个页面指向同一封信，不作多起事件，也不把委员会的横向协调等同于人事线。
 
-1. **不升级为结论。可信度：低。** 现有来源池只能说明这些方向值得追踪，不能证明今日发生了新的岗位、职级、薪酬或组织改革事实。
-2. **必须补齐上下文后再判断。可信度：高。** 正式研究需要还原主体、时间线、改革动作、员工影响、薪酬/激励承接和争议信息，否则只是信息堆叠。
-3. **宁可标注缺口，也不输出空泛总结。可信度：高。** 兜底自动化的价值是提醒缺口与触发重跑，不是生成看似完整但不可追溯的报告。
+## 3. 今日核心判断
 
-## 今日背景材料
+1. **缩短汇报线，不等于减少管理编制。可信度：高，限证据边界。** 阅文的新原则针对常规汇报关系，三类负责人是角色，不是集团仅剩三个职级；历史四事业部是工作划分，也不是曾有四层管理的证据。比较改革前后必须固定部门与路径，实际数层、数直报及查人事去向。
+2. **委员会若只处理资源冲突，可以和较短汇报线共存。可信度：中，机制推断。** 全员信把项目成效交给负责人、跨团队问题交给业务委员会，但无公开授权细则。若预算内普通决定也要等例会，旧审批可能只是换了形式。评估应看真正签字次数、跨团队排队和决定被推翻的原因。
+3. **干部亲自带业务需要明确退出哪些旧任务。可信度：中，设计判断。** 阅文有一线带项目的要求，12 月 14 日信息库收录的澳大利亚人力资源协会调查提醒，任务减少常先发生在岗位内部。不要把干部转型写成同时做交付、审批、人员辅导的三份工作；否则最先被挤掉的可能是带教和异常复核。
 
-- 来源池中 IBM、Microsoft、Deloitte、McKinsey、Mercer、EY、Payscale 等材料仍可作为后续研究入口，但今日未完成逐条复核，暂不形成结论。
-- 继续关注 岗位与工作流重设计、智能体治理、基于技能的薪酬 和 薪酬带宽 等方向，但必须用当日新证据验证。
-- 当前最重要的缺口不是“缺文字”，而是缺新增事实、证据解释、反例、落地细节和可追溯来源之间的逻辑链。
+## 4. 重点案例事实还原
 
-## 今日新增证据地图
-
-| 渠道 | 当前状态 | 必须补齐 |
+| 时间与来源 | 可核到的组织动作 | 不能据此推定 |
 |---|---|---|
-| 官方/一手 | 待检索 | 公司公告、IR/SEC、官方博客、制度手册、招聘页原文 |
-| 权威媒体与案例 | 待检索 | Reuters/FT/WSJ/咨询报告中的事实、时间线、争议 |
-| 社媒/职场平台 | 待检索 | 只收线索，不当结论；记录关键词和待验证方向 |
-| 招聘 JD 与薪酬 | 待检索 | 头衔、职责、薪资区间、职级、地区、个人贡献者/管理者 边界 |
+| 2023 年 6 月 19 日，[时任 CEO 的全员信报道](https://finance.sina.cn/2023-06-19/detail-imyxvaue1383366.d.html?wm=3049_0015) | 建立内容生态平台、影视、智能与平台研发、企业发展四类事业部，目标是把原创内容、技术和版权开发更好衔接。 | 材料没有原始汇报图或平均层数；这是历史切面，并非 12 月 13 日的准确基线。 |
+| 2026 年上半年至 10 月，[公司中期报告](https://static.cninfo.com.cn/finalpage/2026-09-16/1225567459.PDF#page=8)及[官网 10 月 18 日](https://www.yuewen.com/news) | 披露短剧、AI 漫剧拓展；创作大会公布面向单人创作者的服务平台和 IP 委员会模式。 | 业务扩展发生在本次改革之前；既有 IP 委员会不能当作今天新设业务委员会。 |
+| 2026 年 12 月 14 日，[澎湃向公司核实](https://m.thepaper.cn/newsDetail_forward_34694156)及[每日经济新闻经凤凰](https://news.ifeng.com/c/8yqUU9BwHUb) | 汇报路径设原则上限，区分业务和项目责任，业务委员会协调跨团队资源。管理层要求干部带项目，并给一线员工提出新项目的入口。 | 未公开破例条件、各业务的换线时间、最终预算及评价权、原事业部存续、撤并层级或裁撤名单。 |
 
-## 线索层
+**结果、争议和阻碍：**现有结果是方案已对内沟通并获多个媒体核实，不是三层已全面执行。公司公开中期材料显示，截至 6 月 30 日约有 1,700 名全职员工，这是改革前的集团口径，不是年末编制或管理层数量。尚未核到受影响员工的角色、薪酬、正常工时、离职率，也没有改革前后立项速度、返工率或交付质量。与其争论“到底砍了几层”，先区分四件事：汇报关系、最终审批、人员安排、用时变化。尤其要防由业务、项目负责人对同一结果重复问责，或委员会因授权不明而成为另一道签批。
 
-- 追踪 FDE、AI 工作流负责人、智能体运营、AI 治理（AI governance）、基于技能的薪酬等头衔是否形成稳定 岗位族群。
-- 追踪中国公司是否用技能标签、稀缺系数、项目激励替代新增岗位序列。
-- 追踪“执行层角色变宽”与“核心专家能力深化”是否同时出现，而不是只看单向趋势。
+**可借鉴：**一个成效指定一名负责到底的人，跨团队资源冲突另有解决入口，向一线开放提案和反馈。**不可照搬：**三层作为硬指标、所有部门统一跨度、主管在不减少旧任务时兼任项目交付。阅文的人事过渡安排与具体沟通细则仍未知。
 
-## 待补齐的落地问题
+## 5. Context 层｜背景材料、弱信号与冲突
 
-正式重跑必须回答：哪些管理工作被系统化、哪些仍需管理者承担、管理跨度是否变化、员工体验和晋升路径是否受影响、是否只是成本控制而非组织升级。
+- **暂不形成结论，但提示我们关注**：美国保险科技公司 [Health In Tech 12 月 9 日 07:30（美东）发布稿](https://www.prnewswire.com/news-releases/health-in-tech-streamlines-organization-to-accelerate-commercial-execution-and-improve-operating-leverage-302961125.html)将承保运营和产品管理改为直报首席执行官，披露伴随减员但未公布人数；创始人兼执行董事长仍管产品架构与创新。这个窗外对照说明某些汇报线可以变短、同时把产品设计与商业执行分开；2027 年费用下降只是公司预期。
+- **暂不形成结论，但提示我们关注**：今日信息库的[德科员工参与调查](https://www.adeccogroup.com/our-group/media/press-releases/global-workforce-of-the-future-study-2026)记录参与改设计的人更常报告愿意适应，分组是自报，不是参与产生效果的证明。阅文一线提项目，下一步须查岗位、工作量或既有管理关系是否妨碍不善展示的人参与。
 
-## 来源索引
+## 6. 证据地图
 
-- [IBM Think 2026 recap](https://www.ibm.com/think/news/think-2026-ai-recap)：智能体式 AI（agentic AI）规模化、Bob 工具、治理与生产率
-- [Microsoft Work Trend Index 2026](https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization)：人机协同能动性（human-agent agency）、运营模式重设计（operating model redesign）
-- [Deloitte：人机协同 AI 运营模式](https://www.deloitte.com/us/en/insights/topics/talent/operating-models-for-humans-ai-agents.html)：84% 的公司尚未围绕 AI 重新设计岗位；智能体运营模式
-- [McKinsey：AI 优先技术人才体系](https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/designing-an-end-to-end-technology-workforce-for-the-ai-first-era)：AI 优先技术人才、深度专家、产品/平台模式
-- [Mercer Global Talent Trends 2026](https://www.mercer.com/about/newsroom/mercer-s-global-talent-trends-2026-report/)：工作重设计、技能作为价值货币、人机协作
-- [EY Future of Pay 2026](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/newsroom/2026/02/ey-future-of-pay-report-2026.pdf)：AI 技能溢价、基于技能的薪酬、退出条款（sunset clauses）
-- [Payscale 2026 薪酬最佳实践报告](https://www.payscale.com/press-releases/2026-compensation-best-practices-report)：AI 技能薪酬、薪酬公平
-- [CHRO Association 2026 Survey](https://www.chro.org/documents/d/guest/2026_chro_survey_key_findings_p)：中层阻力、CHRO 议题
-- [OD Intelligence Center 知识库](./knowledge/wiki/zhiyinlou-hr-thematic-index-2026-05-13.md)：AI+HR、薪酬福利、组织发展精读池
-- [微信公众号「AI组织进化论」](wechat:AI组织进化论)：国内垂直内容源；作为背景材料和线索源使用，拿到原文链接或多源互证后才能进入结论层
+| 渠道 | 核到什么与不能核什么 |
+|---|---|
+| 官方/一手 | L2：澎湃从阅文取得确认，公开报道复述内部信；非公司官网独立发布。中期报告和公司官网只证实旧业务背景；Health In Tech 发布稿只限其公告。 |
+| 权威媒体/咨询 | 第一财经、澎湃、每日经济新闻、新京报均有时间及稿件，基础仍是一封信；麦肯锡的[决策标准与异议](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/turning-executive-judgment-into-organizational-intelligence-leveraging-ai-in-ceo-leadership)仅作试点方法参考。 |
+| 公司案例 | 阅文公开规则、Health In Tech 点名直报部门，均无对照结果；不与昨日 iQor 客户撤项混作普遍减层证据。 |
+| 学术/专业研究 | [澳大利亚人力资源协会季报](https://www.ahri.com.au/resources/quarterly-work-outlook)是雇主调查，可提醒区分岗位任务与用工意向，不证明压层带来业绩。 |
+| 招聘 JD 与薪酬 | 未核到阅文对应改组前后、同地区同职责的岗位说明、薪酬带宽和兑现数据，不能用负责人名称推断职级或调薪。 |
+| 社媒/职场线索 | 检索只见媒体转述和评价，未核到能跟踪实施的员工证词；指定公众号原文未获得。 |
+| 内部信息库/知识库 | [信息库总汇](../../../digest.md)、[12 月 14 日日库](../../../daily/2026-12-14.md)、[工作日报](../../../daily-report/2026-12-14.md)用于去重及对照先验；[决策标准和异议](../../../knowledge/wiki/decision-standards-dissent-2026-11.md)、[变革和工作负荷](../../../knowledge/wiki/change-and-workload-2026-09-24.md)用于提出试点护栏。 |
+
+## 7. 行动启发
+
+**管理层该问：压的是一层汇报，还是一次不必要的批准？** 建议业务、HR 和风控选一个常被退回的项目立项流程。前两周留基线；试 4 周，让项目负责人在既定资金与风险限额内决定常规安排，业务负责人决定预算内资源承诺，委员会只接确有跨团队冲突的事项；知识产权、高风险内容或数据问题明确保留专业复核。逐条写清由谁最终批准、何时答复、谁负责提醒与复盘。干部承担项目后，明确取消哪些重复会议和签字，保留带教、请假安排、员工申诉的负责人与时间。
+
+对员工说明：“试点减少重复审批，不改变未通知到个人的薪酬或岗位。新权限、需升级的情况和求助路径会写清；你可以在正常工时内提出不同意见，不因少用工具或不在下班后响应被扣分。”以现有已授权流程的团队汇总统计等待时间、被退回率、终审次数、质量异常和正常工时外负担。反馈自愿，限用途、访问和留存，不采私人对话、不加个人日报。优先将省时返还为减会、少加班和带教时间；若尾部等待、加班或漏审上升，暂停扩围并恢复必要复核。
+
+## 8. 待验证清单与下一步搜索路径
+
+1. **阅文先追授权**：检索“阅文 业务委员会 授权 预算 议事规则 干部 调整 2026 12”，先找公司投资者沟通或负责人公开访谈；确认普通项目是否绕开委员会、谁能批资源例外。
+2. **再核层数与员工去向**：检索“阅文 四大事业部 三层 汇报线 负责人 转任 中层”，须有同一业务调整前后的汇报、直报跨度和承接记录；同一媒体复述或仅有股价变化不计结果。
+3. **跟海外执行**：检索“Health In Tech Sanjay Shrestha underwriting reporting restructuring 2027 operating expense”；找当期管理费用、承保质量与可比较员工变化，区分预算预测与实施结果。
+
+## 9. 来源索引
+
+- [新浪科技](https://finance.sina.com.cn/tech/shenji/2026-12-14/doc-inkeahen4105650.shtml)、[第一财经经东方财富](https://finance.eastmoney.com/a/202612143954533393.html)、[凤凰网科技附信](https://tech.ifeng.com/c/8yqW4cXF0ko)、[每日经济新闻经凤凰](https://news.ifeng.com/c/8yqUU9BwHUb)、[澎湃新闻](https://m.thepaper.cn/newsDetail_forward_34694156)、[新京报](https://www.bjnews.com.cn/detail/1797223064129987.html)：12 月 14 日北京时，同一全员信，L2 限公告事实。
+- [2023 年 6 月 19 日四事业部报道](https://finance.sina.cn/2023-06-19/detail-imyxvaue1383366.d.html?wm=3049_0015)、[阅文 2026 中期员工披露](https://static.cninfo.com.cn/finalpage/2026-09-16/1225567459.PDF#page=23)及[阅文官网新闻](https://www.yuewen.com/news)：历史组织、人数和业务背景。
+- [Health In Tech](https://www.prnewswire.com/news-releases/health-in-tech-streamlines-organization-to-accelerate-commercial-execution-and-improve-operating-leverage-302961125.html)：12 月 9 日，美东时，L2 公司发布；不是窗内新增，也未确认财务及员工成效。
