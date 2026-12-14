@@ -52,6 +52,7 @@ AHRI WorkOutlook Report December 2026 已作为日报/周报 PDF 证据源入库
 ## 被引用位置
 
 - `daily/2026-12-14.md:25`：季报PDF
+- `specials/ai-org-talent-mechanism/2026-12-14/03-job-family-career-architecture.md:91`：AHRI 季报原文，图 5 及方法
 
 ## 后续精读任务
 

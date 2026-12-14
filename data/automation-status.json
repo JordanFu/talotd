@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:32:28.624Z",
+  "generatedAt": "2026-12-14T15:59:46.427Z",
   "module": "automation",
   "qualityStatus": "warn",
   "chains": {
@@ -10,7 +10,7 @@
       "newFactCount": 2
     },
     "infoDelivery": {
-      "checkedAt": "2026-12-14T04:32:27.697Z",
+      "checkedAt": "2026-12-14T15:59:45.690Z",
       "module": "info-delivery",
       "date": "2026-12-14",
       "timezone": "Asia/Shanghai",
@@ -25,13 +25,13 @@
       "issues": [],
       "remoteErrors": [],
       "receiptMeaning": "只确认当日文件、审计状态及线上内容一致，不代表人工已认可内容价值。",
-      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/49212751373"
+      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/49328766208"
     },
     "topicProjects": {
       "qualityStatus": "warn",
       "today": "2026-12-14",
-      "todayStatus": "scheduled",
-      "latestFormalDate": "2026-12-13",
+      "todayStatus": "formal",
+      "latestFormalDate": "2026-12-14",
       "pendingRerunDates": [
         "2026-12-12",
         "2026-12-08",
@@ -67,13 +67,13 @@
     "knowledgeLint": {
       "qualityStatus": "pass",
       "latestCatalogDate": "2026-12-14",
-      "reportCount": 369,
+      "reportCount": 372,
       "privatePathLeakCount": 0
     },
     "linkCheck": {
       "qualityStatus": "warn",
       "brokenCount": 0,
-      "checkedAt": "2026-12-14T04:32:27.648Z"
+      "checkedAt": "2026-12-14T15:59:45.648Z"
     },
     "githubActionsFallback": {
       "status": "pass",
@@ -97,7 +97,7 @@
       "criticalIssues": []
     },
     "localFormalTask": {
-      "status": "scheduled",
+      "status": "confirmed-formal",
       "evidence": "仅根据 topic-projects manifest 判断；无法从云端伪造本地正式运行完成。"
     }
   },

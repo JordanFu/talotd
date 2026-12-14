@@ -9669,6 +9669,78 @@
         "ahri.com.au"
       ],
       "originalUrl": "https://www.ahri.com.au/wp-content/uploads/AHRI-WorkOutlook-Report-December-2026.pdf"
+    },
+    {
+      "id": "p229",
+      "title": "12340938 0",
+      "originalTitle": "12340938 0",
+      "author": "newsfile.futunn.com",
+      "publisher": "newsfile.futunn.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-14",
+      "description": "12340938 0 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-newsfile-futunn-com-12340938-0.md",
+      "rawFile": "./knowledge/raw/newsfile-futunn-com-12340938-0.pdf",
+      "fileName": "newsfile-futunn-com-12340938-0.pdf",
+      "fileSize": "5738650 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "newsfile.futunn.com"
+      ],
+      "originalUrl": "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20260922/12340938-0.PDF"
+    },
+    {
+      "id": "p230",
+      "title": "1225567459",
+      "originalTitle": "1225567459",
+      "author": "static.cninfo.com.cn",
+      "publisher": "static.cninfo.com.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-14",
+      "description": "1225567459 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-static-cninfo-com-cn-1225567459.md",
+      "rawFile": "./knowledge/raw/static-cninfo-com-cn-1225567459.pdf",
+      "fileName": "static-cninfo-com-cn-1225567459.pdf",
+      "fileSize": "3725510 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "static.cninfo.com.cn"
+      ],
+      "originalUrl": "https://static.cninfo.com.cn/finalpage/2026-09-16/1225567459.PDF"
+    },
+    {
+      "id": "p231",
+      "title": "2026 25349",
+      "originalTitle": "2026 25349",
+      "author": "govinfo.gov",
+      "publisher": "govinfo.gov",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-14",
+      "description": "2026 25349 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-govinfo-gov-2026-25349.md",
+      "rawFile": "./knowledge/raw/govinfo-gov-2026-25349.pdf",
+      "fileName": "govinfo-gov-2026-25349.pdf",
+      "fileSize": "217594 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "govinfo.gov"
+      ],
+      "originalUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25349.pdf"
     }
   ]
 }

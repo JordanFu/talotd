@@ -589,7 +589,7 @@
 
 ## [2026-12-14] ingest | 日报 PDF 证据源自动入库
 - 从 daily、daily-report、specials、analysis 中扫描 PDF URL，按知识库 Raw/Wiki/Catalog 规则自动建档。
-- 本次识别 198 个唯一 PDF 来源：184 个已下载原始 PDF，14 个保留 URL 与引用上下文待重试。
+- 本次识别 201 个唯一 PDF 来源：187 个已下载原始 PDF，14 个保留 URL 与引用上下文待重试。
 - 已下载：itb dia 6351 email 0（引用 4 次）
 - 已下载：itb lat dir ai 6454 web 0（引用 17 次）
 - 已下载：GoogleATLASv1（引用 7 次）
@@ -658,6 +658,7 @@
 - 待重试：BCG Executive Perspectives AI First Companies Win the Future Issue1 10June2025（引用 3 次）
 - 已下载：letter（引用 4 次）
 - 已下载：engineering progression framework v2 0（引用 1 次）
+- 已下载：12340938 0（引用 2 次）
 - 已下载：PD CARYSIL 040724（引用 1 次）
 - 已下载：ACRYSIL 03092026113928 Intimation03092026（引用 2 次）
 - 已下载：ACRYSIL 04112026141200 Outcome04112026（引用 1 次）
@@ -693,6 +694,7 @@
 - 已下载：1224971590（引用 2 次）
 - 已下载：1225109404（引用 2 次）
 - 已下载：1225532237（引用 1 次）
+- 已下载：1225567459（引用 2 次）
 - 已下载：1225638414（引用 1 次）
 - 已下载：万通发展：期权授予与实际兑现的边界（引用 4 次）
 - 已下载：传音控股：股权激励方案的董事会决议（引用 1 次）
@@ -710,7 +712,7 @@
 - 待重试：2026 global investor survey jul 2026（引用 1 次）
 - 已下载：Anthropic：Employment at Anthropic（引用 1 次）
 - 已下载：Claude Opus 5 System Card（引用 4 次）
-- 已下载：AHRI WorkOutlook Report December 2026（引用 1 次）
+- 已下载：AHRI WorkOutlook Report December 2026（引用 2 次）
 - 已下载：AIHR：HR Priorities 2026 Report（引用 1 次）
 - 已下载：Whitepaper Impact of AI on U.S. Labor Market 2026 R2 1（引用 18 次）
 - 已下载：152198（引用 1 次）
@@ -729,10 +731,11 @@
 - 已下载：欧洲央行：员工如何看待扩大人工智能任务范围（引用 1 次）
 - 已下载：Espresa：福利取得成本与参与的客户数据（引用 4 次）
 - 已下载：Experis AI规模化调查：旧岗扩责与新专业角色并存（引用 10 次）
-- 已下载：EY：Future of Pay Report 2026（引用 205 次）
+- 已下载：EY：Future of Pay Report 2026（引用 200 次）
 - 已下载：pip faq 2026（引用 6 次）
 - 已下载：美联储 AI与美国经济综述：初级就业信号主要来自被引研究（引用 9 次）
 - 已下载：2026081700406（引用 1 次）
+- 已下载：2026 25349（引用 3 次）
 - 已下载：main 20261209 1 1796767607（引用 1 次）
 - 已下载：12 087 bc50bde2 3016 457a 9bee dc988cb1056b（引用 8 次）
 - 已下载：26 090 96f92aa0 37d9 4789 beaa 5c0cb87a4032（引用 5 次）
