@@ -1,6 +1,6 @@
 # 系统健康状态
 
-> 自动生成：2026-12-13T18:06:32.872Z
+> 自动生成：2026-12-14T01:49:12.765Z
 
 ## 一眼判断
 
@@ -14,13 +14,13 @@
 
 ## 情报流状态
 
-- 最新日期：2026-12-13
-- 今日卡片数：5
-- 今日新增事实：1
-- 旧线复核 / Context：2
+- 最新日期：2026-12-14
+- 今日卡片数：7
+- 今日新增事实：2
+- 旧线复核 / Context：3
 - 弱信号：1
 - 缺口记录：1
-- 渠道覆盖：报告学术、官方、媒体、JD薪酬、社媒公众号
+- 渠道覆盖：媒体、报告学术、官方、JD薪酬、社媒公众号
 - sourceUrl 缺失：0
 
 ## 专题研究状态
@@ -33,17 +33,17 @@
 
 ## 知识库状态
 
-- Catalog 日期：2026-12-13
+- Catalog 日期：2026-12-14
 - 知识源：4
-- 报告 / 知识页：368
+- 报告 / 知识页：369
 - 待重试 PDF：18
 - 本地或私有路径泄露：0
 - 缺失 summaryFile：0
 
 ## 自动化状态
 
-- 信息库当日交付：scheduled
-- 信息库线上内容一致：未确认
+- 信息库当日交付：published
+- 信息库线上内容一致：已核对
 - 信息库交付截止：北京时间 11:30；告警不等于内容补跑完成。
 - 本地正式任务：confirmed-formal
 - GitHub Actions 角色：fallback-only
@@ -56,8 +56,8 @@
 ## 链接检查
 
 - 一方断链数：0
-- 外部链接 warning：10
-- 公开扫描桥接：ok:200、ok:200、ok:200
+- 外部链接 warning：19
+- 公开扫描桥接：ok:200、warn:n/a
 
 ## 质量语义
 
@@ -68,15 +68,15 @@
 ## 当前问题
 
 - ✅ 无 P0 fail。
-- ⚠️ 最新日期非缺口信息卡少于 8 条：当前 4 条；已有缺口记录，不能用缺口记录凑数量。
-- ⚠️ 最新日期可追溯链接少于 6 个：当前 5 个；有效材料均有来源且已有缺口说明，不为凑数补链接。
-- ⚠️ 最新日期“新增事实”少于 5 条：当前 1 条；已有缺口记录，首页应诚实显示可信新增不足。
-- ⚠️ 最新日期同一子主题超过 40%：60%；需要关注广谱雷达覆盖。
+- ⚠️ 最新日期非缺口信息卡少于 8 条：当前 6 条；已有缺口记录，不能用缺口记录凑数量。
+- ⚠️ 最新日期“新增事实”少于 5 条：当前 2 条；已有缺口记录，首页应诚实显示可信新增不足。
 - ⚠️ external link not hard-checked in Phase 1
+- ⚠️ network check warning: This operation was aborted
 - ⚠️ external link not hard-checked in Phase 1
+- ⚠️ network check warning: This operation was aborted
 - ⚠️ knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。
 - ⚠️ external link not hard-checked in Phase 1
-- ⚠️ 信息库交付待核验：scheduled
+- ⚠️ network check warning: This operation was aborted
 - ⚠️ 信息库质量为 warn
 - ⚠️ 专题研究状态为 warn
 - ⚠️ 专题待正式重跑 29 天
