@@ -10651,30 +10651,28 @@
   ],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-13T14:43:36.619Z",
+    "checkedAt": "2026-12-14T01:47:22.955Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6595,
-    "externalWarnings": 10,
+    "firstPartyChecked": 6618,
+    "externalWarnings": 19,
     "brokenCount": 0,
     "publicScanBridge": [
       {
         "ok": true,
         "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-12.html"
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-14.html"
       },
       {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/"
-      },
-      {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-13.html"
+        "ok": false,
+        "hardBroken": false,
+        "status": null,
+        "url": "https://jordanfu.github.io/org-intelligence-info/",
+        "reason": "network check warning: This operation was aborted"
       }
     ]
   },
   "warnings": [
-    "external link not hard-checked in Phase 1"
+    "external link not hard-checked in Phase 1",
+    "network check warning: This operation was aborted"
   ]
 }

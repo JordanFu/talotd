@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "mode": "karpathy-llm-wiki",
   "schema": "knowledge/CLAUDE.md",
   "categories": {
@@ -9643,6 +9643,32 @@
         "static.cninfo.com.cn"
       ],
       "originalUrl": "https://static.cninfo.com.cn/finalpage/2026-04-17/1225109404.PDF"
+    },
+    {
+      "id": "p228",
+      "title": "AHRI WorkOutlook Report December 2026",
+      "originalTitle": "AHRI WorkOutlook Report December 2026",
+      "author": "ahri.com.au",
+      "publisher": "ahri.com.au",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计",
+        "人才发展"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-14",
+      "description": "AHRI WorkOutlook Report December 2026 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计、人才发展。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-ahri-com-au-ahri-workoutlook-report-december-2026.md",
+      "rawFile": "./knowledge/raw/ahri-com-au-ahri-workoutlook-report-december-2026.pdf",
+      "fileName": "ahri-com-au-ahri-workoutlook-report-december-2026.pdf",
+      "fileSize": "1798412 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "人才发展",
+        "ahri.com.au"
+      ],
+      "originalUrl": "https://www.ahri.com.au/wp-content/uploads/AHRI-WorkOutlook-Report-December-2026.pdf"
     }
   ]
 }

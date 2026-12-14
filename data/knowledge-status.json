@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-13T14:43:35.995Z",
+  "generatedAt": "2026-12-14T01:46:14.233Z",
   "module": "knowledge-base",
   "qualityStatus": "warn",
-  "latestCatalogDate": "2026-12-13",
+  "latestCatalogDate": "2026-12-14",
   "counts": {
-    "reports": 368,
+    "reports": 369,
     "knowledgeSources": 4,
     "sourceTypes": {
       "industry": 86,
       "academic": 30,
       "consulting": 21,
       "internal": 34,
-      "media": 138,
+      "media": 139,
       "concept": 10,
       "public-safe-synthesis": 11,
       "regulatory": 7,
@@ -107,31 +107,29 @@
   ],
   "warnings": [
     "knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。",
-    "external link not hard-checked in Phase 1"
+    "external link not hard-checked in Phase 1",
+    "network check warning: This operation was aborted"
   ],
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-13T14:43:36.619Z",
+    "checkedAt": "2026-12-14T01:47:22.955Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6595,
-    "externalWarnings": 10,
+    "firstPartyChecked": 6618,
+    "externalWarnings": 19,
     "brokenCount": 0,
     "publicScanBridge": [
       {
         "ok": true,
         "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-12.html"
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-14.html"
       },
       {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/"
-      },
-      {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-13.html"
+        "ok": false,
+        "hardBroken": false,
+        "status": null,
+        "url": "https://jordanfu.github.io/org-intelligence-info/",
+        "reason": "network check warning: This operation was aborted"
       }
     ]
   }
