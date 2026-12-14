@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:46:14.357Z",
+  "generatedAt": "2026-12-14T02:00:18.162Z",
   "module": "info-feed",
   "qualityStatus": "warn",
   "latestDate": "2026-12-14",
@@ -1076,16 +1076,15 @@
   "warnings": [
     "最新日期非缺口信息卡少于 8 条：当前 6 条；已有缺口记录，不能用缺口记录凑数量。",
     "最新日期“新增事实”少于 5 条：当前 2 条；已有缺口记录，首页应诚实显示可信新增不足。",
-    "external link not hard-checked in Phase 1",
-    "network check warning: This operation was aborted"
+    "external link not hard-checked in Phase 1"
   ],
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-14T01:47:22.955Z",
+    "checkedAt": "2026-12-14T02:00:25.619Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6618,
-    "externalWarnings": 19,
+    "firstPartyChecked": 6622,
+    "externalWarnings": 18,
     "brokenCount": 0,
     "publicScanBridge": [
       {
@@ -1094,11 +1093,9 @@
         "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-14.html"
       },
       {
-        "ok": false,
-        "hardBroken": false,
-        "status": null,
-        "url": "https://jordanfu.github.io/org-intelligence-info/",
-        "reason": "network check warning: This operation was aborted"
+        "ok": true,
+        "status": 200,
+        "url": "https://jordanfu.github.io/org-intelligence-info/"
       }
     ]
   },
