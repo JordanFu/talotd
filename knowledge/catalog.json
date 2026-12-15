@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-15",
   "mode": "karpathy-llm-wiki",
   "schema": "knowledge/CLAUDE.md",
   "categories": {
@@ -9741,6 +9741,56 @@
         "govinfo.gov"
       ],
       "originalUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25349.pdf"
+    },
+    {
+      "id": "p232",
+      "title": "64d4ad85485c6",
+      "originalTitle": "64d4ad85485c6",
+      "author": "ir-1253177085.cos.ap-hongkong.myqcloud.com",
+      "publisher": "ir-1253177085.cos.ap-hongkong.myqcloud.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-15",
+      "description": "64d4ad85485c6 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-ir-1253177085-cos-ap-hongkong-myqcloud-com-64d4ad85485c6.md",
+      "rawFile": "./knowledge/raw/ir-1253177085-cos-ap-hongkong-myqcloud-com-64d4ad85485c6.pdf",
+      "fileName": "ir-1253177085-cos-ap-hongkong-myqcloud-com-64d4ad85485c6.pdf",
+      "fileSize": "471312 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "ir-1253177085.cos.ap-hongkong.myqcloud.com"
+      ],
+      "originalUrl": "https://ir-1253177085.cos.ap-hongkong.myqcloud.com/investment/20230810/64d4ad85485c6.pdf"
+    },
+    {
+      "id": "p233",
+      "title": "WGU Workforce Decoded 2026 Washington",
+      "originalTitle": "WGU Workforce Decoded 2026 Washington",
+      "author": "wgu.edu",
+      "publisher": "wgu.edu",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计",
+        "人才发展"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-15",
+      "description": "WGU Workforce Decoded 2026 Washington 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计、人才发展。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-wgu-edu-wgu-workforce-decoded-2026-washington.md",
+      "rawFile": "",
+      "fileName": "wgu-edu-wgu-workforce-decoded-2026-washington.pdf",
+      "fileSize": "download pending",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "人才发展",
+        "wgu.edu"
+      ],
+      "originalUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/web-sites/mvp/partner/thought-leadership/regions-2026/WGU_Workforce_Decoded_2026_Washington.pdf"
     }
   ]
 }

@@ -51,6 +51,7 @@ status: 已下载原始PDF，已生成结构化初筛卡片
 
 ## 被引用位置
 
+- `daily/2026-12-15.md:89`：美国联邦公报
 - `specials/ai-org-talent-mechanism/2026-12-14/04-promotion-system.md:17`：政府公报正式版
 - `specials/ai-org-talent-mechanism/2026-12-14/04-promotion-system.md:78`：美国政府公报正式版
 - `specials/ai-org-talent-mechanism/2026-12-14/information-candidates.md:28`：美国《联邦公报》2026-25349
