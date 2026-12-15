@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:59:41.209Z",
+  "generatedAt": "2026-12-15T10:56:44.208Z",
   "module": "automation",
   "qualityStatus": "warn",
   "chains": {
@@ -10,7 +10,7 @@
       "newFactCount": 5
     },
     "infoDelivery": {
-      "checkedAt": "2026-12-15T07:59:40.528Z",
+      "checkedAt": "2026-12-15T10:56:43.654Z",
       "module": "info-delivery",
       "date": "2026-12-15",
       "timezone": "Asia/Shanghai",
@@ -25,14 +25,15 @@
       "issues": [],
       "remoteErrors": [],
       "receiptMeaning": "只确认当日文件、审计状态及线上内容一致，不代表人工已认可内容价值。",
-      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/49492935338"
+      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/49523837931"
     },
     "topicProjects": {
       "qualityStatus": "warn",
       "today": "2026-12-15",
-      "todayStatus": "scheduled",
+      "todayStatus": "fallback",
       "latestFormalDate": "2026-12-14",
       "pendingRerunDates": [
+        "2026-12-15",
         "2026-12-12",
         "2026-12-08",
         "2026-12-03",
@@ -73,7 +74,7 @@
     "linkCheck": {
       "qualityStatus": "warn",
       "brokenCount": 0,
-      "checkedAt": "2026-12-15T07:59:40.479Z"
+      "checkedAt": "2026-12-15T10:56:43.595Z"
     },
     "githubActionsFallback": {
       "status": "pass",
@@ -97,14 +98,15 @@
       "criticalIssues": []
     },
     "localFormalTask": {
-      "status": "scheduled",
+      "status": "manual-check-required",
       "evidence": "仅根据 topic-projects manifest 判断；无法从云端伪造本地正式运行完成。"
     }
   },
   "warnings": [
     "信息库质量为 warn",
     "专题研究状态为 warn",
-    "专题待正式重跑 29 天"
+    "本地正式任务无法确认已完成，需要人工补跑或等待正式自动化",
+    "专题待正式重跑 30 天"
   ],
   "criticalIssues": [],
   "operatingRule": "GitHub Actions 只能兜底、审计和记录状态；正式研究完成只能由 formal 条件确认。"

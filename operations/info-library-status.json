@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:59:33.423Z",
+  "generatedAt": "2026-12-15T10:56:37.373Z",
   "module": "info-feed",
   "qualityStatus": "warn",
   "latestDate": "2026-12-15",
@@ -1078,7 +1078,7 @@
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-15T07:46:51.548Z",
+    "checkedAt": "2026-12-15T07:59:40.479Z",
     "qualityStatus": "warn",
     "firstPartyChecked": 6661,
     "externalWarnings": 26,
