@@ -265,6 +265,7 @@
 | [5b098550 e852 11f1 abd1 b224a2fa2751](wiki/pdf-source-company-announcements-afr-com-5b098550-e852-11f1-abd1-b224a2fa2751.md) | company-announcements.afr.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 10 次 |
 | [Integrated Research重组：产品取舍、员工收缩与领导交接](wiki/pdf-source-company-announcements-afr-com-6a384727-e78b-11f1-9d83-828b05950d64.md) | Integrated Research | 产品取舍、责任接手与领导交接 | 重组高相关；效果未核 | 两页全文已读并形成摘要，引用 2 次 |
 | [f232578](wiki/pdf-source-conference-nber-org-f232578.md) | conference.nber.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 24 次 |
+| [Contango Silver Gold April 2026 1](wiki/pdf-source-contangoore-com-contango-silver-gold-april-2026-1.md) | contangoore.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [NTEN与Bridgespan：非营利组织AI采用与治理调查](wiki/pdf-source-content-nten-org-2026-state-of-nonprofit-ai.md) | NTEN / Bridgespan | 员工支持、学习发展、治理准备 | 强相关：资源有限组织的AI采用与员工支持 | 已下载原文，引用 1 次 |
 | [WP 10 26 Managers as gatekeepers comp 0](wiki/pdf-source-crawford-anu-edu-au-wp-10-26-managers-as-gatekeepers-comp-0.md) | crawford.anu.edu.au | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 9 次 |
 | [AFGE v OPM](wiki/pdf-source-democracyforward-org-afge-v-opm.md) | democracyforward.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 5 次 |
@@ -280,6 +281,7 @@
 | [泰晶员工持股草案：内部流动与退出权益分开处理](wiki/pdf-source-file-finance-sina-com-cn-12717958.md) | 泰晶科技 | 员工出资、内部变动与退出风险 | 激励与流动高相关；草案未实施 | 已读相关条款，非全文逐页精读，引用 7 次 |
 | [12713049](wiki/pdf-source-file-finance-sina-com-cn-12713049.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 5 次 |
 | [恒铭达第二期持股计划：权益收回、处置与返还金额分开看](wiki/pdf-source-file-finance-sina-com-cn-12719949.md) | 恒铭达 | 员工出资、退出与岗位变动 | 激励高相关；非执行结果 | 已读相关条款，非40页逐页精读，引用 3 次 |
+| [9178ACBFF9 245A14B345155EF398BB1B2117068D6B](wiki/pdf-source-file-finance-sina-com-cn-9178acbff9-245a14b345155ef398bb1b2117068d6b.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [ST中珠：员工持股草案中的公司原因退出](wiki/pdf-source-file-finance-sina-com-cn-12728450.md) | 中珠医疗控股股份有限公司 | AI组织设计 | 先读同源HTML出资、解锁及处置，下载成功后补核PDF第1—3、29—30页风险与退出；非34页全文精读。 | 已下载；已核指定范围，非全文精读 |
 | [Founder Reports：AI核验劳动与调查分母](wiki/pdf-source-founderreports-com-botsitting-report-2026-fr.md) | Founder Reports | 核验容量与题项分母 | L2自报观察，非净收益或裁员效果 | 缓存20页，核指定段及第10页图像，非全文精读；引用 6 次 |
 | [AIGW：AI 企业劳动力架构九案例](wiki/pdf-source-gaeedu-public-files-s3-us-east-2-amazonaws-com-workforce-architecture-for-enterprise-9-cases.md) | AIGW Policy Observatory | AI组织设计、人才发展、决策权、人员流动 | 强相关：九域劳动力架构与员工净收益诊断 | 已核读关键章节，引用 1 次 |
@@ -374,7 +376,7 @@
 | [欧洲央行：员工如何看待扩大人工智能任务范围](wiki/pdf-source-ecb-europa-eu-ecb-rb261209-c609eaa618-sk.md) | 欧洲央行 | 任务范围、员工体验与复查成本 | 直接相关 | 已核读相关段落，非全文精读 |
 | [Espresa：福利取得成本与参与的客户数据](wiki/pdf-source-espresa-com-2027-lifestyle-spending-account-lsa-benchmark-and-trends-report.md) | Espresa | AI组织设计 | 福利预算之外，还要看员工能否不垫钱、少交材料 | 已下载；已读指定范围，非效果验证 |
 | [Experis AI规模化调查：旧岗扩责与新专业角色并存](wiki/pdf-source-experis-com-experis-leadership-playbook-scaling-ai-securely-report.md) | Experis / ManpowerGroup | AI组织设计、人才发展、AI fluency | 管理者自报支持旧岗扩责与新角色并存，实际落地待核 | 局部精读，引用 10 次 |
-| [EY：Future of Pay Report 2026](wiki/pdf-source-ey-ey-future-of-pay-report-2026.md) | EY | 技能薪酬、生产率锚点、AI 人才溢价 | 强相关：薪酬与激励机制 | 已下载原文，引用 210 次 |
+| [EY：Future of Pay Report 2026](wiki/pdf-source-ey-ey-future-of-pay-report-2026.md) | EY | 技能薪酬、生产率锚点、AI 人才溢价 | 强相关：薪酬与激励机制 | 已下载原文，引用 205 次 |
 | [pip faq 2026](wiki/pdf-source-facs-org-pip-faq-2026.md) | facs.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 6 次 |
 | [美联储 AI与美国经济综述：初级就业信号主要来自被引研究](wiki/pdf-source-federalreserve-gov-2026074pap.md) | Federal Reserve Board | 人才发展、招聘、AI组织设计 | 16%为被引估计，不能当作本论文新测全美降幅 | 局部精读，引用 9 次 |
 | [2026081700406](wiki/pdf-source-geelyauto-com-hk-2026081700406.md) | geelyauto.com.hk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
