@@ -1,36 +1,31 @@
 {
-  "generatedAt": "2026-12-16T21:52:52.788Z",
+  "generatedAt": "2026-12-17T01:40:55.048Z",
   "module": "automation",
-  "qualityStatus": "fail",
+  "qualityStatus": "warn",
   "chains": {
     "infoFeed": {
-      "qualityStatus": "fail",
-      "latestDate": "2026-12-16",
-      "latestCardCount": 6,
-      "newFactCount": 1
+      "qualityStatus": "warn",
+      "latestDate": "2026-12-17",
+      "latestCardCount": 9,
+      "newFactCount": 7
     },
     "infoDelivery": {
-      "checkedAt": "2026-12-16T21:52:52.133Z",
+      "checkedAt": "2026-12-17T01:40:52.723Z",
       "module": "info-delivery",
       "date": "2026-12-17",
       "timezone": "Asia/Shanghai",
       "scheduledAt": "09:40",
       "deadline": "11:30",
-      "status": "scheduled",
+      "status": "published",
       "qualityStatus": "warn",
-      "cardCount": 0,
-      "gapRecordCount": 0,
-      "localReady": false,
-      "publicVerified": false,
-      "issues": [
-        "digest 未出现当日信息卡",
-        "当日 daily 或 daily-report 缺失日期/文件",
-        "当日导读正文缺失",
-        "信息库 manifest 日期或卡片数与当日产物不符"
-      ],
+      "cardCount": 9,
+      "gapRecordCount": 1,
+      "localReady": true,
+      "publicVerified": true,
+      "issues": [],
       "remoteErrors": [],
       "receiptMeaning": "只确认当日文件、审计状态及线上内容一致，不代表人工已认可内容价值。",
-      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/49913975242"
+      "runUrl": null
     },
     "topicProjects": {
       "qualityStatus": "fail",
@@ -77,9 +72,9 @@
       "privatePathLeakCount": 0
     },
     "linkCheck": {
-      "qualityStatus": "fail",
-      "brokenCount": 1,
-      "checkedAt": "2026-12-16T21:52:51.885Z"
+      "qualityStatus": "warn",
+      "brokenCount": 0,
+      "checkedAt": "2026-12-17T01:38:35.276Z"
     },
     "githubActionsFallback": {
       "status": "pass",
@@ -108,11 +103,9 @@
     }
   },
   "warnings": [
-    "信息库交付待核验：scheduled",
+    "信息库质量为 warn",
     "专题待正式重跑 30 天"
   ],
-  "criticalIssues": [
-    "一方链接或公开扫描桥接存在 fail"
-  ],
+  "criticalIssues": [],
   "operatingRule": "GitHub Actions 只能兜底、审计和记录状态；正式研究完成只能由 formal 条件确认。"
 }
