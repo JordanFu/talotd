@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "mode": "karpathy-llm-wiki",
   "schema": "knowledge/CLAUDE.md",
   "categories": {
@@ -9839,6 +9839,54 @@
         "file.finance.sina.com.cn"
       ],
       "originalUrl": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-16/9178ACBFF9-245A14B345155EF398BB1B2117068D6B.PDF"
+    },
+    {
+      "id": "p236",
+      "title": "P020260323570181571620",
+      "originalTitle": "P020260323570181571620",
+      "author": "rsj.beijing.gov.cn",
+      "publisher": "rsj.beijing.gov.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-18",
+      "description": "P020260323570181571620 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-rsj-beijing-gov-cn-p020260323570181571620.md",
+      "rawFile": "",
+      "fileName": "rsj-beijing-gov-cn-p020260323570181571620.pdf",
+      "fileSize": "download pending",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "rsj.beijing.gov.cn"
+      ],
+      "originalUrl": "https://rsj.beijing.gov.cn/ywsite/zyjd/zyjd_zcwj/202603/P020260323570181571620.pdf"
+    },
+    {
+      "id": "p237",
+      "title": "2026121700005",
+      "originalTitle": "2026121700005",
+      "author": "www1.hkexnews.hk",
+      "publisher": "www1.hkexnews.hk",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-18",
+      "description": "2026121700005 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-www1-hkexnews-hk-2026121700005.md",
+      "rawFile": "./knowledge/raw/www1-hkexnews-hk-2026121700005.pdf",
+      "fileName": "www1-hkexnews-hk-2026121700005.pdf",
+      "fileSize": "494894 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "www1.hkexnews.hk"
+      ],
+      "originalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700005.pdf"
     }
   ]
 }

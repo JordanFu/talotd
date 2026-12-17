@@ -1,7 +1,7 @@
 # AI 组织设计知识库 — 索引
 
 > 按 Karpathy LLM Wiki 模式维护 · LLM 负责更新 · 人类负责审核
-> 最后更新: 2026-12-17
+> 最后更新: 2026-12-18
 
 ---
 
@@ -330,6 +330,7 @@
 | [WEF Artificial Intelligence and the Future of Entry Level Work 2026](wiki/pdf-source-world-economic-forum-wef-artificial-intelligence-and-the-future-of-entry-level-work-2026.md) | World Economic Forum | AI组织设计、战略规划 | 待评估：需精读后确定 | 已下载原文，引用 6 次 |
 | [WEF：Organizational Transformation in the Age of AI](wiki/pdf-source-world-economic-forum-wef-organizational-transformation-in-the-age-of-ai.md) | World Economic Forum | 工作流重构、决策权、AI 参与执行 | 强相关：战略到组织机制 | 已下载原文，引用 3 次 |
 | [Anthropic：2026 Agentic Coding Trends Report](wiki/pdf-source-anthropic-anthropic-2026-agentic-coding-trends-report.md) | Anthropic | Agentic coding、工程师角色重塑、人机协作 | 强相关：产品工程一体化 | 已下载原文，引用 1 次 |
+| [P020260323570181571620](wiki/pdf-source-rsj-beijing-gov-cn-p020260323570181571620.md) | rsj.beijing.gov.cn | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
 | [Meta 06 30 2026 Exhibit 99 1 FINAL](wiki/pdf-source-s21-q4cdn-com-meta-06-30-2026-exhibit-99-1-final.md) | s21.q4cdn.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [META Q2 2026 Earnings Call Transcript](wiki/pdf-source-s21-q4cdn-com-meta-q2-2026-earnings-call-transcript.md) | s21.q4cdn.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [AI at Work Executive Summary](wiki/pdf-source-seramount-com-ai-at-work-executive-summary.md) | seramount.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
@@ -437,6 +438,7 @@
 | [investor day presentation 2026](wiki/pdf-source-zurich-com-investor-day-presentation-2026.md) | zurich.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 16 次 |
 | [2026072000261](wiki/pdf-source-www1-hkexnews-hk-2026072000261.md) | www1.hkexnews.hk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [2026111600419 c](wiki/pdf-source-www1-hkexnews-hk-2026111600419-c.md) | www1.hkexnews.hk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 10 次 |
+| [2026121700005](wiki/pdf-source-www1-hkexnews-hk-2026121700005.md) | www1.hkexnews.hk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 <!-- PDF_AUTO_INDEX_END -->
 
 ## 操作日志
