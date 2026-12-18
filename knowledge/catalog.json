@@ -9887,6 +9887,30 @@
         "www1.hkexnews.hk"
       ],
       "originalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700005.pdf"
+    },
+    {
+      "id": "p238",
+      "title": "AI Implementation and Consulting Specialist Job Description",
+      "originalTitle": "AI Implementation and Consulting Specialist Job Description",
+      "author": "eggnest.ai",
+      "publisher": "eggnest.ai",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-18",
+      "description": "AI Implementation and Consulting Specialist Job Description 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-eggnest-ai-ai-implementation-and-consulting-specialist-job-description.md",
+      "rawFile": "./knowledge/raw/eggnest-ai-ai-implementation-and-consulting-specialist-job-description.pdf",
+      "fileName": "eggnest-ai-ai-implementation-and-consulting-specialist-job-description.pdf",
+      "fileSize": "113539 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "eggnest.ai"
+      ],
+      "originalUrl": "https://www.eggnest.ai/hubfs/AI%20Implementation%20and%20Consulting%20Specialist%20Job%20Description.pdf?hsLang=en"
     }
   ]
 }
