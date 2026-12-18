@@ -44,6 +44,8 @@ status: 已形成注明阅读范围的来源摘要
 - `specials/ai-org-talent-mechanism/2026-12-02/02-talent-density.md:77`：Persistent 公司公告
 - `specials/ai-org-talent-mechanism/2026-12-02/03-job-family-career-architecture.md:72`：窗口时点复核：[上海人工智能实验室 12/02 社招页](https://www.shlab.org.cn/joinus/detail/7686160240714287387?mode=social)（无具体时点）；[Persistent 公司公告](#page=1)、[印度交易所签章文件](https://nsearchives.nseindia.com/
 - `specials/ai-org-talent-mechanism/2026-12-02/research-audit.md:16`：Persistent 公司 PDF
+- `specials/ai-org-talent-mechanism/weekly/2026-W49-detailed.md:193`：Persistent公司计划
+- `specials/ai-org-talent-mechanism/weekly/2026-W49.md:193`：Persistent公司计划
 
 ## 与已有知识的关联
 

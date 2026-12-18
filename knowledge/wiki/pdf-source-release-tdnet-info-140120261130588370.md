@@ -55,3 +55,5 @@ status: 已下载，已核读指定范围，不将下载当精读
 - `specials/ai-org-talent-mechanism/2026-11-30/04-promotion-system.md:69`：藤仓｜限制转让股票所涉库存股处置缴款完成
 - `specials/ai-org-talent-mechanism/2026-11-30/information-candidates.md:8`：藤仓发行人原件
 - `specials/ai-org-talent-mechanism/2026-11-30/research-audit.md:12`：藤仓发行人原件
+- `specials/ai-org-talent-mechanism/weekly/2026-W49-detailed.md:195`：Fujikura缴款公告
+- `specials/ai-org-talent-mechanism/weekly/2026-W49.md:195`：Fujikura缴款公告

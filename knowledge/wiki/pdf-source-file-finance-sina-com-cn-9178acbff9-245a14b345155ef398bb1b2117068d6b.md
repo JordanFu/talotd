@@ -54,6 +54,7 @@ status: 已下载原始PDF，已生成结构化初筛卡片
 - `specials/ai-org-talent-mechanism/2026-12-16/01-flat-organization.md:15`：| 12/16 丰元股份[公司公告 2026-080 及新图](#page=2)，[中证网经凤凰的当日刊载](https://feng.ifeng.com/c/8ytRQI00XDU)标 00:00；不作监管首发的精确时点 | 董事会 12/15 通过调整，并授权经营层负责具体实施和细化。新图将证券事务部、内审部连在董事会一侧；总经理下方连接 12 个职能单
 - `specials/ai-org-talent-mechanism/2026-12-16/01-flat-organization.md:63`：丰元：[公司公告原件及附图](#page=2)、[董事会决议](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12764276&stockid=002805)、[公告文本转载](https://money.finance.sina.com.cn/cor
 - `specials/ai-org-talent-mechanism/2026-12-16/information-candidates.md:19`：公司组织调整公告及附图（PDF）
+- `specials/ai-org-talent-mechanism/weekly/2026-W51-evidence.md:81`：反向案例：丰元新图有12个职能单元、两个事业部挂总经理，缺旧图，14单元不等于14名直报。Contango CEO兼总裁，但原总裁留董事和顾问；i3营收与产品分别承接。不是兼任必优于分岗。丰元  ；Contango https://www.sec.gov/Archives/edgar/data/1502377/000119312526497576/ctgo-
 
 ## 后续精读任务
 

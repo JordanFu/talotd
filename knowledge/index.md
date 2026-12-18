@@ -1,7 +1,7 @@
 # AI 组织设计知识库 — 索引
 
 > 按 Karpathy LLM Wiki 模式维护 · LLM 负责更新 · 人类负责审核
-> 最后更新: 2026-12-18
+> 最后更新: 2026-12-19
 
 ---
 
@@ -256,6 +256,7 @@
 | [from a welfare state to a working state full report](wiki/pdf-source-assets-publishing-service-gov-uk-from-a-welfare-state-to-a-working-state-full-report.md) | assets.publishing.service.gov.uk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 7 次 |
 | [思特威：派息后的限制性股票授予价调整不等于新增激励](wiki/pdf-source-big5-sse-com-cn-688213-20261123-peab.md) | 思特威、上海证券交易所 | 长期激励与薪酬治理 | 高：区分价格维护、归属与实际兑现 | 5页全文已读，引用 9 次 |
 | [赛微微电：骨干覆盖与权益归属条件](wiki/pdf-source-big5-sse-com-cn-688325-20261127-c5do.md) | 赛微微电、上海证券交易所 | 实际阅读范围与证据边界 | L2限指定范围 | 38页中参与、分配、归属、考核及实施批准相关条款，非逐页精读，引用 9 次 |
+| [688039 20261128 53EK](wiki/pdf-source-big5-sse-com-cn-688039-20261128-53ek.md) | big5.sse.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [Character.AI 拟议出售：隐私监督人报告](wiki/pdf-source-cases-stretto-com-1493912112680000000035.md) | 美国破产法院公开案卷 | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [the participation economy](wiki/pdf-source-cdn-openai-com-the-participation-economy.md) | cdn.openai.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 5 次 |
 | [OpenAI×Upwork 自由职业研究：AI任务包变大不等于个人薪酬溢价](wiki/pdf-source-cdn-openai-com-openai-upwork-full-report.md) | OpenAI / Upwork | AI组织设计、人才发展、薪酬激励 | 任务包、项目总价、工时和个人收入必须分账 | 局部精读，引用 8 次 |
@@ -269,9 +270,9 @@
 | [NTEN与Bridgespan：非营利组织AI采用与治理调查](wiki/pdf-source-content-nten-org-2026-state-of-nonprofit-ai.md) | NTEN / Bridgespan | 员工支持、学习发展、治理准备 | 强相关：资源有限组织的AI采用与员工支持 | 已下载原文，引用 1 次 |
 | [WP 10 26 Managers as gatekeepers comp 0](wiki/pdf-source-crawford-anu-edu-au-wp-10-26-managers-as-gatekeepers-comp-0.md) | crawford.anu.edu.au | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 9 次 |
 | [AFGE v OPM](wiki/pdf-source-democracyforward-org-afge-v-opm.md) | democracyforward.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 5 次 |
-| [东莞 AI 训练师竞赛：考核范围不是企业 AI fluency 或晋升标准](wiki/pdf-source-dgstb-dg-gov-cn-4594633.md) | 东莞市人社局、科技局等 | AI fluency与职业技能评价 | 高：区分竞赛证书与岗位/晋升证据 | 10页全文已读，引用 15 次 |
+| [东莞 AI 训练师竞赛：考核范围不是企业 AI fluency 或晋升标准](wiki/pdf-source-dgstb-dg-gov-cn-4594633.md) | 东莞市人社局、科技局等 | AI fluency与职业技能评价 | 高：区分竞赛证书与岗位/晋升证据 | 10页全文已读，引用 17 次 |
 | [任务扩展实验：工具辅助与独立理解分开看](wiki/pdf-source-docs-iza-org-dp18999.md) | Hanna Brosch等、IZA讨论论文 | 把任务辅助表现与岗位独立责任分开，能比单看成品更具体地发现带教需要。 | L2；旧研究，非普遍成效 | 导论、实验设计、主要结果及限制；106页含附录未逐页精读，引用 10 次 |
-| [IZA：分工的产出、协调与学习取舍](wiki/pdf-source-docs-iza-org-dp19032.md) | IZA | 分工、协调与同事学习 | 摘要、引言、数据方法、同事缺勤识别及情境实验已读，主编核封面与摘要；99页附录未逐页核查。 | 已下载并形成限定范围摘要，引用 6 次 |
+| [IZA：分工的产出、协调与学习取舍](wiki/pdf-source-docs-iza-org-dp19032.md) | IZA | 分工、协调与同事学习 | 摘要、引言、数据方法、同事缺勤识别及情境实验已读，主编核封面与摘要；99页附录未逐页核查。 | 已下载并形成限定范围摘要，引用 8 次 |
 | [Mercer and Eightfold Pay for Skills](wiki/pdf-source-eightfold-ai-mercer-and-eightfold-pay-for-skills.md) | eightfold.ai | AI组织设计、绩效管理、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [new skill price](wiki/pdf-source-elmerli-github-io-new-skill-price.md) | elmerli.github.io | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [12713325](wiki/pdf-source-file-finance-sina-com-cn-12713325.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
@@ -281,7 +282,8 @@
 | [泰晶员工持股草案：内部流动与退出权益分开处理](wiki/pdf-source-file-finance-sina-com-cn-12717958.md) | 泰晶科技 | 员工出资、内部变动与退出风险 | 激励与流动高相关；草案未实施 | 已读相关条款，非全文逐页精读，引用 7 次 |
 | [12713049](wiki/pdf-source-file-finance-sina-com-cn-12713049.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 5 次 |
 | [恒铭达第二期持股计划：权益收回、处置与返还金额分开看](wiki/pdf-source-file-finance-sina-com-cn-12719949.md) | 恒铭达 | 员工出资、退出与岗位变动 | 激励高相关；非执行结果 | 已读相关条款，非40页逐页精读，引用 3 次 |
-| [9178ACBFF9 245A14B345155EF398BB1B2117068D6B](wiki/pdf-source-file-finance-sina-com-cn-9178acbff9-245a14b345155ef398bb1b2117068d6b.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
+| [9178ACBFF9 245A14B345155EF398BB1B2117068D6B](wiki/pdf-source-file-finance-sina-com-cn-9178acbff9-245a14b345155ef398bb1b2117068d6b.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 4 次 |
+| [9178ACBFF9 99AA1C751BFA01A4BFC572E4F8EFCE50](wiki/pdf-source-file-finance-sina-com-cn-9178acbff9-99aa1c751bfa01a4bfc572e4f8efce50.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [ST中珠：员工持股草案中的公司原因退出](wiki/pdf-source-file-finance-sina-com-cn-12728450.md) | 中珠医疗控股股份有限公司 | AI组织设计 | 先读同源HTML出资、解锁及处置，下载成功后补核PDF第1—3、29—30页风险与退出；非34页全文精读。 | 已下载；已核指定范围，非全文精读 |
 | [Founder Reports：AI核验劳动与调查分母](wiki/pdf-source-founderreports-com-botsitting-report-2026-fr.md) | Founder Reports | 核验容量与题项分母 | L2自报观察，非净收益或裁员效果 | 缓存20页，核指定段及第10页图像，非全文精读；引用 6 次 |
 | [AIGW：AI 企业劳动力架构九案例](wiki/pdf-source-gaeedu-public-files-s3-us-east-2-amazonaws-com-workforce-architecture-for-enterprise-9-cases.md) | AIGW Policy Observatory | AI组织设计、人才发展、决策权、人员流动 | 强相关：九域劳动力架构与员工净收益诊断 | 已核读关键章节，引用 1 次 |
@@ -322,6 +324,7 @@
 | [6456498](wiki/pdf-source-papers-ssrn-com-6456498.md) | papers.ssrn.com | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 6 次 |
 | [7088100](wiki/pdf-source-papers-ssrn-com-7088100.md) | papers.ssrn.com | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 2 次 |
 | [7520958](wiki/pdf-source-papers-ssrn-com-7520958.md) | papers.ssrn.com | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 2 次 |
+| [H2 AN202506211695063605 1](wiki/pdf-source-pdf-dfcfw-com-h2-an202506211695063605-1.md) | pdf.dfcfw.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [H3 AP202606221823746144 1](wiki/pdf-source-pdf-dfcfw-com-h3-ap202606221823746144-1.md) | pdf.dfcfw.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [H3 AP202607011826626755 1](wiki/pdf-source-pdf-dfcfw-com-h3-ap202607011826626755-1.md) | pdf.dfcfw.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [pearson 2026 nine month trading update 22 october 2026](wiki/pdf-source-plc-pearson-com-pearson-2026-nine-month-trading-update-22-october-2026.md) | plc.pearson.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 6 次 |
@@ -333,6 +336,7 @@
 | [P020260323570181571620](wiki/pdf-source-rsj-beijing-gov-cn-p020260323570181571620.md) | rsj.beijing.gov.cn | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
 | [Meta 06 30 2026 Exhibit 99 1 FINAL](wiki/pdf-source-s21-q4cdn-com-meta-06-30-2026-exhibit-99-1-final.md) | s21.q4cdn.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [META Q2 2026 Earnings Call Transcript](wiki/pdf-source-s21-q4cdn-com-meta-q2-2026-earnings-call-transcript.md) | s21.q4cdn.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
+| [General Mills F27 Q2 Earnings Transcript](wiki/pdf-source-s29-q4cdn-com-general-mills-f27-q2-earnings-transcript.md) | s29.q4cdn.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [AI at Work Executive Summary](wiki/pdf-source-seramount-com-ai-at-work-executive-summary.md) | seramount.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [Fannie Mae：LL-2026-04 AI/ML 治理要求](wiki/pdf-source-fannie-mae-fannie-mae-ll-2026-04-ai-ml.md) | Fannie Mae | AI治理、负责人、年度复核、供应商级联 | 强相关：正式治理规则与外部责任边界 | 已下载原文，引用 13 次 |
 | [SMG Heart of Work Key Findings](wiki/pdf-source-staffmark-com-smg-heart-of-work-key-findings.md) | staffmark.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
@@ -343,6 +347,7 @@
 | [1225567459](wiki/pdf-source-static-cninfo-com-cn-1225567459.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [1225638414](wiki/pdf-source-static-cninfo-com-cn-1225638414.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [万通发展：期权授予与实际兑现的边界](wiki/pdf-source-static-cninfo-com-cn-1225650751.md) | 万通发展 | 激励资格、授予与兑现 | L2正式安排，不是收益或留任效果 | 缓存2页，核读全文解析及第2页图像；引用 4 次 |
+| [1225702332](wiki/pdf-source-static-cninfo-com-cn-1225702332.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [传音控股：股权激励方案的董事会决议](wiki/pdf-source-static-cninfo-com-cn-1225715263.md) | 传音控股 | 股权激励资格与后续审批 | 直接相关 | 已核读相关段落，非全文精读 |
 | [688568 20261128 D8CD](wiki/pdf-source-static-sse-com-cn-688568-20261128-d8cd.md) | static.sse.com.cn | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
 | [47382ae415a209fd161bc19a1f9b3704](wiki/pdf-source-static-www-tencent-com-47382ae415a209fd161bc19a1f9b3704.md) | static.www.tencent.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
@@ -378,7 +383,7 @@
 | [AI Implementation and Consulting Specialist Job Description](wiki/pdf-source-eggnest-ai-ai-implementation-and-consulting-specialist-job-description.md) | eggnest.ai | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [Espresa：福利取得成本与参与的客户数据](wiki/pdf-source-espresa-com-2027-lifestyle-spending-account-lsa-benchmark-and-trends-report.md) | Espresa | AI组织设计 | 福利预算之外，还要看员工能否不垫钱、少交材料 | 已下载；已读指定范围，非效果验证 |
 | [Experis AI规模化调查：旧岗扩责与新专业角色并存](wiki/pdf-source-experis-com-experis-leadership-playbook-scaling-ai-securely-report.md) | Experis / ManpowerGroup | AI组织设计、人才发展、AI fluency | 管理者自报支持旧岗扩责与新角色并存，实际落地待核 | 局部精读，引用 10 次 |
-| [EY：Future of Pay Report 2026](wiki/pdf-source-ey-ey-future-of-pay-report-2026.md) | EY | 技能薪酬、生产率锚点、AI 人才溢价 | 强相关：薪酬与激励机制 | 已下载原文，引用 210 次 |
+| [EY：Future of Pay Report 2026](wiki/pdf-source-ey-ey-future-of-pay-report-2026.md) | EY | 技能薪酬、生产率锚点、AI 人才溢价 | 强相关：薪酬与激励机制 | 已下载原文，引用 207 次 |
 | [pip faq 2026](wiki/pdf-source-facs-org-pip-faq-2026.md) | facs.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 6 次 |
 | [美联储 AI与美国经济综述：初级就业信号主要来自被引研究](wiki/pdf-source-federalreserve-gov-2026074pap.md) | Federal Reserve Board | 人才发展、招聘、AI组织设计 | 16%为被引估计，不能当作本论文新测全美降幅 | 局部精读，引用 9 次 |
 | [2026081700406](wiki/pdf-source-geelyauto-com-hk-2026081700406.md) | geelyauto.com.hk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
@@ -420,7 +425,7 @@
 | [Payscale：2026 Compensation Best Practices Report](wiki/pdf-source-payscale-payscale-2026-compensation-best-practices-report.md) | Payscale | AI 技能定价、薪酬公平、薪酬基准、job management | 强相关：薪酬架构与激励资源 | 已下载原文，引用 20 次 |
 | [For Every Future Report Pearson 1](wiki/pdf-source-pearson-com-for-every-future-report-pearson-1.md) | pearson.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [Transcript of the investoranalyst call held on Oct 23 2026](wiki/pdf-source-persistent-com-transcript-of-the-investoranalyst-call-held-on-oct-23-2026.md) | persistent.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
-| [Persistent：驻场工程把评价与治理纳入交付](wiki/pdf-source-persistent-com-press-release-persistent-launches-forward-deployed-engineering-program-integrated.md) | Persistent Systems | 驻场分工、评价及治理 | 三页全文已读；既有缓存本轮补读，不计新下载。另一份长财报会议记录未因在库而计作已读。 | 已形成注明阅读范围的来源摘要，引用 6 次 |
+| [Persistent：驻场工程把评价与治理纳入交付](wiki/pdf-source-persistent-com-press-release-persistent-launches-forward-deployed-engineering-program-integrated.md) | Persistent Systems | 驻场分工、评价及治理 | 三页全文已读；既有缓存本轮补读，不计新下载。另一份长财报会议记录未因在库而计作已读。 | 已形成注明阅读范围的来源摘要，引用 8 次 |
 | [Prudential日本：销售激励与客户保护整改计划](wiki/pdf-source-prudential-co-jp-20261130-1.md) | Prudential日本集团 | 制度用途、权责与实施阶段 | 两页公告正文已读，三份详细整改附件未读。 | 已下载并形成限定范围摘要，引用 1 次 |
 | [2026 global ai jobs barometer full report](wiki/pdf-source-pwc-com-2026-global-ai-jobs-barometer-full-report.md) | pwc.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [2026 global ai jobs barometer global findings](wiki/pdf-source-pwc-com-2026-global-ai-jobs-barometer-global-findings.md) | pwc.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |

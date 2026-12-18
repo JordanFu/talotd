@@ -58,3 +58,5 @@ status: 已下载，已核读指定范围，不将下载当精读
 - `specials/ai-org-talent-mechanism/2026-12-02/01-flat-organization.md:37`：原件
 - `specials/ai-org-talent-mechanism/2026-12-02/01-flat-organization.md:73`：纳博特斯克组织改编原件
 - `specials/ai-org-talent-mechanism/2026-12-09/01-flat-organization.md:75`：发行人原文
+- `specials/ai-org-talent-mechanism/weekly/2026-W49-detailed.md:187`：纳博特斯克11/30公告
+- `specials/ai-org-talent-mechanism/weekly/2026-W49.md:187`：纳博特斯克11/30公告

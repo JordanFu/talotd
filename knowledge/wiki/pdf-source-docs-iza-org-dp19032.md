@@ -47,6 +47,8 @@ status: 已形成注明阅读范围的来源摘要
 - `specials/ai-org-talent-mechanism/2026-12-02/02-talent-density.md:33`：分工与同事学习工作论文
 - `specials/ai-org-talent-mechanism/2026-12-02/02-talent-density.md:77`：分工与同事学习工作论文
 - `specials/ai-org-talent-mechanism/2026-12-02/03-job-family-career-architecture.md:73`：IZA 分工与同事学习讨论论文原件，DP 19032
+- `specials/ai-org-talent-mechanism/weekly/2026-W49-detailed.md:203`：分工与同事学习研究
+- `specials/ai-org-talent-mechanism/weekly/2026-W49.md:203`：分工与同事学习研究
 
 ## 与已有知识的关联
 

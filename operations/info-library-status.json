@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:54:57.109Z",
+  "generatedAt": "2026-12-18T16:22:10.718Z",
   "module": "info-feed",
   "qualityStatus": "pass",
   "latestDate": "2026-12-18",
@@ -426,7 +426,7 @@
     "digestLatestDate": "2026-12-18",
     "latestScanDate": "2026-12-18",
     "freshnessStatus": "pass",
-    "ageDays": 0,
+    "ageDays": 1,
     "maxAgeDays": 1,
     "latestScanUrl": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-18.html",
     "publicMirrorUrl": "https://jordanfu.github.io/org-intelligence-info/",
@@ -1080,10 +1080,10 @@
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-18T01:42:53.549Z",
+    "checkedAt": "2026-12-18T06:55:08.731Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6776,
-    "externalWarnings": 17,
+    "firstPartyChecked": 6753,
+    "externalWarnings": 16,
     "brokenCount": 0,
     "publicScanBridge": [
       {
@@ -1092,11 +1092,9 @@
         "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-18.html"
       },
       {
-        "ok": false,
-        "hardBroken": false,
-        "status": null,
-        "url": "https://jordanfu.github.io/org-intelligence-info/",
-        "reason": "network check warning: This operation was aborted"
+        "ok": true,
+        "status": 200,
+        "url": "https://jordanfu.github.io/org-intelligence-info/"
       }
     ]
   },

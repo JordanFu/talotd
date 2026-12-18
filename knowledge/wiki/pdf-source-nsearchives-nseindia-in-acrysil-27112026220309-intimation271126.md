@@ -58,3 +58,5 @@ OD与人事主数据负责人整理岗位图谱时，可将任职、汇报和披
 - `specials/ai-org-talent-mechanism/2026-11-28/information-candidates.md:8`：Carysil 印度交易所 2 页原件
 - `specials/ai-org-talent-mechanism/2026-11-28/research-audit.md:12`：Carysil NSE 原件
 - `specials/ai-org-talent-mechanism/2026-11-29/01-flat-organization.md:22`：Carysil 监管通告
+- `specials/ai-org-talent-mechanism/weekly/2026-W49-detailed.md:188`：Carysil监管通告
+- `specials/ai-org-talent-mechanism/weekly/2026-W49.md:188`：Carysil监管通告
