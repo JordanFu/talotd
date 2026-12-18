@@ -1,53 +1,84 @@
-# 2026-12-18｜专题三：岗位、族群、序列持续建设
+# 2026-12-18｜专题三：岗位、族群、序列的持续建设
 
-> 语言规则：正文统一中文主叙事；必要英文术语采用“中文（English）”首次括注，禁止在中文句子中直接夹杂 manager、owner、workflow、rubric 等 ABC 表达。
+> 读者应该带走什么：同一条招聘可以容纳两个级别，却只显示一个报价；同样是做智能体，也可以由年资较浅的人完成工程交付，关键操作仍交人确认。先把工作、授权、定级和价格分开。取证窗口：北京时间 12 月 17 日 18:00 至 12 月 18 日 18:00。
 
-> 研究状态记录 / 非决策稿：本文件只用于记录“自动化已触发但尚未完成正式研究”的状态，不能作为 CEO 决策稿。正式日报必须由四课题代理、四渠道代理和主代理交叉证伪后重跑；若未完成，不用通用判断冒充结论。
+## 1. 今日一句话专题判断
 
-## 今日一句话结论
+**可以扩大一个岗位的交付范围，但不能把专家授权、人员级别和市场价格一起扩出去；要不要新开序列，先看重复出现的长期责任和已有专业通道能不能承接。** 对已生效的新序列、普遍岗位合并或实际技能溢价，今日**无高置信新增结论**。
 
-今日暂不形成正式结论：当前仅完成兜底记录，缺少当日新增一手事实、反例、薪酬/JD 信号和多源互证，不满足 CEO 决策质量门槛。
+## 2. 今日新增事实
 
-## 今日核心判断
+本轮新核两份雇主招聘原文，作为当日可复核的招聘观察；两份原文均只标日期，不能精确切到北京时间 18:00，**不计严格当窗首次发布**。调查发布时间恰好处在交界，仅补证，不在相邻两天重复计新增。
 
-1. **不升级为结论。可信度：低。** 现有来源池只能说明这些方向值得追踪，不能证明今日发生了新的岗位、职级、薪酬或组织改革事实。
-2. **必须补齐上下文后再判断。可信度：高。** 正式研究需要还原主体、时间线、改革动作、员工影响、薪酬/激励承接和争议信息，否则只是信息堆叠。
-3. **宁可标注缺口，也不输出空泛总结。可信度：高。** 兜底自动化的价值是提醒缺口与触发重跑，不是生成看似完整但不可追溯的报告。
+| 本轮核到 | 原文、时间和证据限度 |
+|---|---|
+| 通用汽车（GM）招聘编号 JR-202625671 可按资深工程师或更高级别的资深专业人员（Staff）录用。软件／人工智能工程经验要求分别为 4 年以上、6 年以上；同一广告列基本年薪预估 129,400–246,300 美元，并另列激励计划。 | [雇主官网](https://search-careers.gm.com/en/jobs/jr-202625671/senior-staff-ai-agent-software-engineer/)列 12 月 17 日；[同雇主招聘系统](https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/careers_gm/job/Warren-Michigan-United-States-of-America/Senior-Staff-AI-Agent-Software-Engineer_JR-202625671)的日期字段同为 12 月 17 日、无时分。L1，确认公示文本，不说明各级分别什么价、不证明实付或同一职位曾升降级。 |
+| ABB 在广东新会、福建厦门发布应用工程师岗位 JR00055965：向生产工程经理汇报，覆盖需求、设计、集成、评估、上线及维护，关键操作须有人工确认。列 1–3 年相关经验，也考虑实操能力相当的优秀应届生。 | [雇主招聘系统原文](https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/external_career_page/job/Xinhui-Guangdong-China/AI-Application-Engineer_JR00055965)返回 12 月 17 日日历日期；[中文职位索引](https://wlbhire.com/jobs/55380-ai-application-engineer)当日初收、18 日复核，未找到可信时分。L1，能复核招聘设计，未公开当地报价、是否到岗、最终审批人和员工工时。 |
+| Strada 公布秋季 3,510 名美方雇主调查；在称因人工智能改变初级岗位构成但未改变总量的 974 名雇主中，51% 提及职责变化。在称减少初级岗位的一组（368 名）中，42% 提及任务移交经验更丰富的员工，31% 提及现有员工工作量增加。 | [报告图表及各处分母](https://www.strada.org/stories/entry-level-hiring-in-the-ai-era-from-ai-agents-to-a-shifting-career-ladder)、[同根发行稿](https://www.globenewswire.com/news-release/2026/12/17/3423299/0/en/new-survey-results-ai-driven-growth-and-demand-for-ai-skills-fuel-entry-level-hiring-even-as-employers-rethink-job-responsibilities.html) 12 月 17 日美东 05:00，即北京 18:00 整。L2 限雇主自述；多组分母不同，百分比不是初级岗位份额、现场工作日志或因果。昨日已作为待核线索提及，今日补原文时点和细项。 |
 
-## 今日背景材料
+## 3. 今日核心判断
 
-- 来源池中 IBM、Microsoft、Deloitte、McKinsey、Mercer、EY、Payscale 等材料仍可作为后续研究入口，但今日未完成逐条复核，暂不形成结论。
-- 继续关注 岗位与工作流重设计、智能体治理、基于技能的薪酬 和 薪酬带宽 等方向，但必须用当日新证据验证。
-- 当前最重要的缺口不是“缺文字”，而是缺新增事实、证据解释、反例、落地细节和可追溯来源之间的逻辑链。
+1. **对项目负责的范围，可以比岗位的批准权更宽。可信度：中，限岗位描述与设计推断。** ABB 同时要求协助方案、交付服务、对关键操作保留人工确认，并列业务、信息技术、数据和安全团队的支持。为什么重要：可以由一个人跟完项目，但上线批准、高风险操作和质量放行不必都交给这个人。
+2. **级别差异不能只靠年限或薪酬上限来解释。可信度：高，限证据边界。** 通用汽车在同一招聘编号中给出两档年限和一个整体价格区间，没有给两档分别的长期责任、决策权限或价格。为什么重要：不能把大区间当新薪带，也不能用经验门槛替代职位评价。试点应写明更高一级多负哪一种持续责任，以及其权限、支持和传承是否不同。
+3. **复合交付和专门评测可以并存。可信度：中，限公告与对照。** 两个岗位都涉及工程落地和测试，但 ABB 特别写到关键操作人工确认，通用汽车强调持续评测及内部系统配合；过去该公司如何按专业划分没有公开，今天不能说专家岗已经增减。为什么重要：可统一一部分交付模板，却应保留质量、数据及安全专业人员独立复核。
+4. **初级岗位数不变，不代表学习机会或员工负担没变。可信度：中，限调查提出的待验反例。** Strada 的一组雇主自报总量不变但岗位组合和责任变化，另一组报告经验人员多接任务或在岗员工加负。为什么重要：调整岗位结构时同时检查哪些低风险任务还能用于带教，以及谁在正常工时内接得住新例外。不能从一次受访者自报断定员工普遍更忙。
 
-## 今日新增证据地图
+## 4. 重点案例事实还原｜ABB 中国工厂岗位：工程师交付应用，关键操作仍有人核准
 
-| 渠道 | 当前状态 | 必须补齐 |
-|---|---|---|
-| 官方/一手 | 待检索 | 公司公告、IR/SEC、官方博客、制度手册、招聘页原文 |
-| 权威媒体与案例 | 待检索 | Reuters/FT/WSJ/咨询报告中的事实、时间线、争议 |
-| 社媒/职场平台 | 待检索 | 只收线索，不当结论；记录关键词和待验证方向 |
-| 招聘 JD 与薪酬 | 待检索 | 头衔、职责、薪资区间、职级、地区、个人贡献者/管理者 边界 |
+**背景材料与时间线。** 公司公开的目标是为三个制造单位所在的区域业务提供可维护的应用。雇主招聘系统显示 12 月 17 日的日期字段，第三方 17 日收录、18 日复核；无法据此恢复精确首发时分。没有上一版职位说明、编制申请或上线记录，无法判断是替补、扩招还是原岗位加技能。[雇主原文](https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/external_career_page/job/Xinhui-Guangdong-China/AI-Application-Engineer_JR00055965)
 
-## 线索层
+| 环节 | 能确认的招聘设计与证据缺口 |
+|---|---|
+| 从需求到选方案 | 招聘工程师找目标用户和验收条件，对比规则引擎、普通自动化、机器学习和大模型，并就可行性、成本和落地方式提出建议。原文没有把所有任务都设为人工智能，也未写工程师就是预算批准人。 |
+| 从工程到生产 | 范围含数据接入、知识检索、开发、验证、上线和维护；生产工程经理为直线汇报对象，另需业务、信息技术、数据和安全人员提供支持，关键操作纳入人工确认。招聘说明没有列谁最终签字、谁有停止权限或夜间异常由谁接手。 |
+| 门槛、结果与阻碍 | 有 1–3 年相关经验或实操相当的优秀应届者可申请，并要求可展示应用项目。未披露录用、实付或交付结果，亦未见公开争议。可能的问题是关键操作确认变成常设人工队列，或者维护时间落到工程师正常工时之外；这是试点要验证的风险，不是 ABB 已发生的问题。 |
 
-- 追踪 FDE、AI 工作流负责人、智能体运营、AI 治理（AI governance）、基于技能的薪酬等头衔是否形成稳定 岗位族群。
-- 追踪中国公司是否用技能标签、稀缺系数、项目激励替代新增岗位序列。
-- 追踪“执行层角色变宽”与“核心专家能力深化”是否同时出现，而不是只看单向趋势。
+**可借鉴：** 在低风险的工厂知识查询或故障工单分类上，从日常业务单据抽几件旧例跑一遍，约定何时应回退普通程序、何时需人工确认，以及建议和批准分别归谁。**不可照搬：** 不能凭一页广告把工厂不同专业并为新族群，更不能拿通用汽车两级合并价对照 ABB 未公开的报价。
 
-## 待补齐的落地问题
+## 5. Context 层｜暂不形成结论，但提示我们关注……
 
-正式重跑必须回答：是新建岗位族群、保留技能标签，还是调整薪酬带宽和项目激励；必须同时验证岗位合并与专家岗位深化。
+- **同名、同编号岗位会在不同渠道滚动发布。** [昆仑芯招聘站](https://kunlunxin.zhiye.com/xiangqing?jobId=151243906)把 DuMate 前沿部署工程师 J105691 日期标为 12 月 17 日；[12 月 14 日专题](../2026-12-14/03-job-family-career-architecture.html)已经核到百度招聘同一编号，写有客户系统集成、私有部署及验收设计。重复职责按同根处理，不把换域发布当另一家企业新建岗位，不采用聚合渠道给出的报价或人数。客户系统权限集成也不是工程师替客户承担最终审批。
+- **挂牌日不能靠聚合或校招页面的“今天”。** [南开就业页](https://career.nankai.edu.cn/correcruit/content/id/121050.html)给中证技术公告标了 12 月 18 日，[证监会原文](https://www.csrc.gov.cn/csrc/c100082/c7676465/content.shtml)已是 12 月 10 日；[郑州航院页面](https://zhjyb.zua.edu.cn/module/position_details/id-464105/nid-5120)的人工智能训练师条目标 12 月 18 日，[河南大学另一镜像](https://job.henu.edu.cn/module/position_details/id-464105/nid-2562)同一职位编号 464105 已标 4 月 24 日。旧根不作新岗位或新价格。行业也不能靠同名“训练师”推薪，不同广告可能是数据标注、专业内容审核或训练工程。
+- **跨国与跨岗价差先留空。** GM 两个等级一条广告，ABB 未列价，内库 Eggnest 是另一个雇主的实施顾问单岗区间。不可比较为“专家比交付高多少”，也没有当日业务申请记录能说明新序列诉求通常是留人加薪。
 
-## 来源索引
+## 6. 证据地图
 
-- [IBM Think 2026 recap](https://www.ibm.com/think/news/think-2026-ai-recap)：智能体式 AI（agentic AI）规模化、Bob 工具、治理与生产率
-- [Microsoft Work Trend Index 2026](https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization)：人机协同能动性（human-agent agency）、运营模式重设计（operating model redesign）
-- [Deloitte：人机协同 AI 运营模式](https://www.deloitte.com/us/en/insights/topics/talent/operating-models-for-humans-ai-agents.html)：84% 的公司尚未围绕 AI 重新设计岗位；智能体运营模式
-- [McKinsey：AI 优先技术人才体系](https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/designing-an-end-to-end-technology-workforce-for-the-ai-first-era)：AI 优先技术人才、深度专家、产品/平台模式
-- [Mercer Global Talent Trends 2026](https://www.mercer.com/about/newsroom/mercer-s-global-talent-trends-2026-report/)：工作重设计、技能作为价值货币、人机协作
-- [EY Future of Pay 2026](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/newsroom/2026/02/ey-future-of-pay-report-2026.pdf)：AI 技能溢价、基于技能的薪酬、退出条款（sunset clauses）
-- [Payscale 2026 薪酬最佳实践报告](https://www.payscale.com/press-releases/2026-compensation-best-practices-report)：AI 技能薪酬、薪酬公平
-- [CHRO Association 2026 Survey](https://www.chro.org/documents/d/guest/2026_chro_survey_key_findings_p)：中层阻力、CHRO 议题
-- [OD Intelligence Center 知识库](./knowledge/wiki/zhiyinlou-hr-thematic-index-2026-05-13.md)：AI+HR、薪酬福利、组织发展精读池
-- [微信公众号「AI组织进化论」](wechat:AI组织进化论)：国内垂直内容源；作为背景材料和线索源使用，拿到原文链接或多源互证后才能进入结论层
+| 渠道 | 已读及边界 |
+|---|---|
+| 官方／一手 | GM 与 ABB 雇主原始招聘内容，L1 限观察；在册与生效资料缺失。纽约市议会文本为内库 C1218-01，讲承包和培训义务，不证明本案工厂授权。 |
+| 权威媒体／咨询 | 追查招聘转载的源头；今日晨库 Bain 调查已收，不能再当新证据或当作员工获益验证。 |
+| 公司案例与制度 | 两家工业企业招聘各司其职，未知组织岗位说明书、等级规则、在岗职责及批准例外。 |
+| 学术／专业研究 | Strada 秋季雇主调查与发行稿同根；窗口边界补证，L2，只支持分组自述。 |
+| 招聘／薪酬 | GM 有明确刊价整段、两个等级共享一个广告；ABB 历史报价、两公司实际聘用及薪酬兑现均未有。 |
+| 社媒／职场线索 | 国内聚合只供查原始岗位/历史日期，不证明实施；本轮未取得「AI组织进化论」账号原文。 |
+| 内部信息库／知识库 | [今日日库](../../../daily/2026-12-18.md)的 F1218-02 区分招聘发布与净就业，S1218-01 Eggnest 与 C1218-02 Eightfold 已收；[历史日报](../../../daily-report/2026-12-18.md)、[岗位价格与责任设计](../../../knowledge/wiki/role-price-and-control-2026-09-15.md)、[昨日报告](../2026-12-17/03-job-family-career-architecture.html)用于校准，不当外部独立验证。 |
+
+## 7. 行动启发｜管理层该问：缺的是人、技能、批准权，还是市场价？
+
+先让业务与任职者拿一单具体工作回答：旧程序哪一步取消了、谁接住难题、谁可拒绝上线、下一等级有哪项前一级没有的责任。人力及薪酬负责人分别核责任和薪酬；若只有一项待补，不启动整个序列工程。
+
+| 核到的实际问题 | 先选用的措施和否决条件 |
+|---|---|
+| 岗位结果不变，只会使用一种新工具或方法 | 加技能标签、提供工作时间内的练习与同题校验。不要把工具权限、调用量、证书或学习热情换成职级。 |
+| 一次产品上线/客户试点多出时间可界定的工作 | 项目激励；临时代理采用有截止日的补贴；有资格、排班或高负荷值守要求的专项津贴写清适用期。结束即复核并归还未变化的岗位责任。 |
+| 职责没变，但同地同级同责任长期低于实际竞争报价 | 先核多家已发的可比报价及内部薪酬公平，考虑市场稀缺系数或限期补差。只有多个可比岗位连续偏离，才重审薪酬带宽；只为一名员工留任不新增序列。 |
+| 某一项长期结果、质量责任和批准权同时变化 | 能容纳则更新现有岗位；确有独立输出、持续需求且旧岗位无法承载才新设岗位。不是每个新岗位都需要新岗位族。 |
+| 多个岗位长期共享专业方法、输入输出与人才发展路径 | 才评估新岗位族；仅当旧序列无法比较多层职责、跨团队复现且有稳定的评审人和专业成长路径时，再单独新建序列。没有固定责任或只为新头衔、项目、涨薪与补审批时，坚决不新增。 |
+
+试点用已授权、正常工作里自然发生的工单记录核对等待、返工与常规人工作业时间；不采员工私人对话，不新增日常汇报跟踪。若只是把例外和夜间维护转给更少的人，记录为负荷转移，暂停推广。
+
+## 8. 待验证清单与下一步搜索路径
+
+1. **岗位与级别。** 用 JR-202625671 和 JR00055965 找正式入职描述、前版以及各自的岗位等级锚点，逐项问验收权、停用权和跨产品责任；优先核两个级别是否真的承担不同工作而非只差经验。
+2. **授权与净负担。** 在上述制造场景复建一张人工确认示例：普通申请谁办、例外谁收、谁审批、每周占多少员工和专家时间。下阶段找雇主公开的应用上线及员工参与证据。
+3. **薪酬兑现。** 同地同责同等级下再看基本薪资、绩效奖金、股权、工时和实际要约。不把以美元发布的跨地区和跨等级广告合并定价，更不以期望包代已实付。
+4. **人才入口。** 对照 ABB 的应届入口、GM 资深岗位和 Strada 自报资料，追参与带教者、独立完成任务的在岗样本、导师工时和更高级职责的承接；寻找岗位扩大却减少晋级机会的反例。
+
+## 9. 来源索引
+
+- [GM 招聘官网](https://search-careers.gm.com/en/jobs/jr-202625671/senior-staff-ai-agent-software-engineer/)、[公开招聘系统日期字段](https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/careers_gm/job/Warren-Michigan-United-States-of-America/Senior-Staff-AI-Agent-Software-Engineer_JR-202625671)：美国 12 月 17 日标签，未披露时分；L1，双等级招聘与整段刊价。
+- [ABB 中国岗位雇主可核原文](https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/external_career_page/job/Xinhui-Guangdong-China/AI-Application-Engineer_JR00055965)、[中文索引核验日期](https://wlbhire.com/jobs/55380-ai-application-engineer)：12 月 17 日日期字段，12 月 18 日复核；L1，职责、汇报及人工确认。
+- [Strada 原报告](https://www.strada.org/stories/entry-level-hiring-in-the-ai-era-from-ai-agents-to-a-shifting-career-ladder)、[带时区同根发行](https://www.globenewswire.com/news-release/2026/12/17/3423299/0/en/new-survey-results-ai-driven-growth-and-demand-for-ai-skills-fuel-entry-level-hiring-even-as-employers-rethink-job-responsibilities.html)：12 月 17 日北京时间 18:00 边界，L2，雇主自报及分母今日补证，不另作新事件。
+- [昆仑芯岗位原文](https://kunlunxin.zhiye.com/xiangqing?jobId=151243906)／[岗位历史索引](https://www.woshifde.com/jobs)，L1；同名首发未确证。国内重复公告的原文日期见第 5 节。
+- [12 月 18 日信息库原始卡](../../../daily/2026-12-18.md)、[同日报告](../../../daily-report/2026-12-18.md)、[岗位价格与责任设计知识卡](../../../knowledge/wiki/role-price-and-control-2026-09-15.md)及[12 月 17 日专题](../2026-12-17/03-job-family-career-architecture.html)。回查近 14 天总汇、原始日报、结构化日报与专题，既有 Eightfold、Eggnest 不重算。
+- 检索记录：AnySearch「2026年12月18日 17日 招聘公告 智能体 人工智能 工程师 工作职责 岗位表 薪酬 企业 官网」（1858b7d4c147483cb21c65169df4b8e5）、「December 18 2026 December 17 2026 careers new AI implementation workflow engineering job pay responsibilities job description」（489afe81ed12402e9b049a98d4ad15a6）、「AI job redesign job skills task pay job architecture workforce report」（af23c1bd6f934b0ab34a5fa41945b907）；补查 GM 岗位编号（9f03bb6f528b4e2e96ab16d6a376cd76）、昆仑芯 J105691（8d227cd054014fbd9bc65607854dbc19）、Strada 调查及 OpenAI 部署岗（576db781494a49678dcab9dea50d5cfc）。网页另核 ABB 雇主招聘数据、Strada 发稿时间与报告图表，未取得有可核时分且可证明新设序列的国内职位。
