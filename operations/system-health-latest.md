@@ -1,6 +1,6 @@
 # 系统健康状态
 
-> 自动生成：2026-12-18T18:18:33.751Z
+> 自动生成：2026-12-19T01:46:04.823Z
 
 ## 一眼判断
 
@@ -14,7 +14,7 @@
 
 ## 情报流状态
 
-- 最新日期：2026-12-18
+- 最新日期：2026-12-19
 - 今日卡片数：9
 - 今日新增事实：7
 - 旧线复核 / Context：0
@@ -35,15 +35,15 @@
 
 - Catalog 日期：2026-12-19
 - 知识源：4
-- 报告 / 知识页：384
-- 待重试 PDF：20
+- 报告 / 知识页：386
+- 待重试 PDF：21
 - 本地或私有路径泄露：0
 - 缺失 summaryFile：0
 
 ## 自动化状态
 
-- 信息库当日交付：scheduled
-- 信息库线上内容一致：未确认
+- 信息库当日交付：published
+- 信息库线上内容一致：已核对
 - 信息库交付截止：北京时间 11:30；告警不等于内容补跑完成。
 - 本地正式任务：scheduled
 - GitHub Actions 角色：fallback-only
@@ -56,7 +56,7 @@
 ## 链接检查
 
 - 一方断链数：0
-- 外部链接 warning：16
+- 外部链接 warning：22
 - 公开扫描桥接：ok:200、ok:200
 
 ## 质量语义
@@ -72,7 +72,6 @@
 - ⚠️ external link not hard-checked in Phase 1
 - ⚠️ knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。
 - ⚠️ external link not hard-checked in Phase 1
-- ⚠️ 信息库交付待核验：scheduled
 - ⚠️ 信息库质量为 warn
 - ⚠️ 专题研究状态为 warn
 - ⚠️ 专题待正式重跑 30 天
