@@ -10031,6 +10031,54 @@
         "static.cninfo.com.cn"
       ],
       "originalUrl": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225702332.PDF"
+    },
+    {
+      "id": "p244",
+      "title": "AI Safety Cant Wait",
+      "originalTitle": "AI Safety Cant Wait",
+      "author": "cdn-dynmedia-1.microsoft.com",
+      "publisher": "cdn-dynmedia-1.microsoft.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-19",
+      "description": "AI Safety Cant Wait 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-cdn-dynmedia-1-microsoft-com-ai-safety-cant-wait.md",
+      "rawFile": "./knowledge/raw/cdn-dynmedia-1-microsoft-com-ai-safety-cant-wait.pdf",
+      "fileName": "cdn-dynmedia-1-microsoft-com-ai-safety-cant-wait.pdf",
+      "fileSize": "2206617 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "cdn-dynmedia-1.microsoft.com"
+      ],
+      "originalUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf"
+    },
+    {
+      "id": "p245",
+      "title": "12172026 sen bookers reply to 121626 response to 112526preserverationrequestfinal",
+      "originalTitle": "12172026 sen bookers reply to 121626 response to 112526preserverationrequestfinal",
+      "author": "booker.senate.gov",
+      "publisher": "booker.senate.gov",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-19",
+      "description": "12172026 sen bookers reply to 121626 response to 112526preserverationrequestfinal 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-booker-senate-gov-12172026-sen-bookers-reply-to-121626-response-to-112526preserverationrequestfi.md",
+      "rawFile": "",
+      "fileName": "booker-senate-gov-12172026-sen-bookers-reply-to-121626-response-to-112526preserverationrequestfi.pdf",
+      "fileSize": "download pending",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "booker.senate.gov"
+      ],
+      "originalUrl": "https://www.booker.senate.gov/imo/media/doc/12172026_sen_bookers_reply_to_121626_response_to_112526preserverationrequestfinal.pdf"
     }
   ]
 }

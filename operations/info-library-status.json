@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T18:16:56.539Z",
+  "generatedAt": "2026-12-19T01:43:30.191Z",
   "module": "info-feed",
   "qualityStatus": "pass",
-  "latestDate": "2026-12-18",
+  "latestDate": "2026-12-19",
   "latestCardCount": 9,
   "newFactCount": 7,
   "contextCount": 0,
@@ -20,7 +20,7 @@
     "L2": 7,
     "L1": 2
   },
-  "subtopicConcentration": 0.222,
+  "subtopicConcentration": 0.333,
   "privateSignalRatio": 0,
   "fieldCompleteness": {
     "requiredFieldMissingCount": 0,
@@ -28,7 +28,7 @@
   },
   "sourceUrlMissingCount": 0,
   "latest": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "cardCount": 9,
     "nonGapCardCount": 8,
     "newFactCount": 7,
@@ -38,7 +38,7 @@
     "gapCount": 1,
     "gapRecordCount": 1,
     "sourcePlatformCount": 9,
-    "sourceUrlCount": 9,
+    "sourceUrlCount": 12,
     "channelTypeCount": 5,
     "channelTypes": [
       "报告学术",
@@ -53,15 +53,15 @@
       "缺口记录": 1
     },
     "channelTypeDistribution": {
-      "报告学术": 1,
-      "官方": 5,
+      "报告学术": 2,
+      "官方": 4,
       "媒体": 1,
       "JD薪酬": 1,
       "社媒公众号": 1
     },
     "channelCoverage": {
-      "报告学术": 1,
-      "官方": 5,
+      "报告学术": 2,
+      "官方": 4,
       "媒体": 1,
       "JD薪酬": 1,
       "社媒公众号": 1
@@ -75,15 +75,14 @@
       "L1": 2
     },
     "subtopicDistribution": {
-      "其他": 2,
-      "劳动力与公共治理": 1,
-      "AI治理与安全": 2,
-      "人才密度与流动": 1,
-      "组织层级与管理": 1,
       "AI交付与部署": 1,
+      "其他": 3,
+      "人才密度与流动": 1,
+      "AI治理与安全": 2,
+      "组织层级与管理": 1,
       "岗位与职业架构": 1
     },
-    "subtopicConcentration": 0.222,
+    "subtopicConcentration": 0.333,
     "privateSignalRatio": 0,
     "sourceUrlMissingItemIds": [],
     "sourceUrlMissingCount": 0,
@@ -99,6 +98,52 @@
     "hasValidGapRecord": true
   },
   "recentDays": [
+    {
+      "date": "2026-12-19",
+      "cardCount": 9,
+      "nonGapCardCount": 8,
+      "newFactCount": 7,
+      "contextCount": 0,
+      "weakSignalCount": 1,
+      "gapRecordCount": 1,
+      "sourcePlatformCount": 9,
+      "sourceUrlCount": 12,
+      "sourceUrlMissingCount": 0,
+      "channelTypeCount": 5,
+      "channelTypes": [
+        "报告学术",
+        "官方",
+        "媒体",
+        "JD薪酬",
+        "社媒公众号"
+      ],
+      "channelCoverage": {
+        "报告学术": 2,
+        "官方": 4,
+        "媒体": 1,
+        "JD薪酬": 1,
+        "社媒公众号": 1
+      },
+      "confidenceDistribution": {
+        "L2": 7,
+        "L1": 2
+      },
+      "subtopicDistribution": {
+        "AI交付与部署": 1,
+        "其他": 3,
+        "人才密度与流动": 1,
+        "AI治理与安全": 2,
+        "组织层级与管理": 1,
+        "岗位与职业架构": 1
+      },
+      "subtopicConcentration": 0.333,
+      "privateSignalRatio": 0,
+      "fieldCompleteness": {
+        "requiredFieldMissingCount": 0,
+        "missingFields": []
+      },
+      "qualityIssues": []
+    },
     {
       "date": "2026-12-18",
       "cardCount": 9,
@@ -368,75 +413,32 @@
       "qualityIssues": [
         "新增事实少于 5 条，已有缺口记录"
       ]
-    },
-    {
-      "date": "2026-12-12",
-      "cardCount": 9,
-      "nonGapCardCount": 8,
-      "newFactCount": 7,
-      "contextCount": 0,
-      "weakSignalCount": 1,
-      "gapRecordCount": 1,
-      "sourcePlatformCount": 9,
-      "sourceUrlCount": 12,
-      "sourceUrlMissingCount": 0,
-      "channelTypeCount": 5,
-      "channelTypes": [
-        "报告学术",
-        "官方",
-        "媒体",
-        "JD薪酬",
-        "社媒公众号"
-      ],
-      "channelCoverage": {
-        "报告学术": 1,
-        "官方": 5,
-        "媒体": 1,
-        "JD薪酬": 1,
-        "社媒公众号": 1
-      },
-      "confidenceDistribution": {
-        "L2": 7,
-        "L1": 2
-      },
-      "subtopicDistribution": {
-        "其他": 5,
-        "AI治理与安全": 1,
-        "人才密度与流动": 1,
-        "岗位与职业架构": 2
-      },
-      "subtopicConcentration": 0.556,
-      "privateSignalRatio": 0,
-      "fieldCompleteness": {
-        "requiredFieldMissingCount": 0,
-        "missingFields": []
-      },
-      "qualityIssues": []
     }
   ],
   "totals": {
-    "days": 246,
-    "cards": 2384,
-    "platforms": 1532,
-    "dailyFiles": 238,
-    "dailyReportFiles": 242,
+    "days": 247,
+    "cards": 2393,
+    "platforms": 1540,
+    "dailyFiles": 239,
+    "dailyReportFiles": 243,
     "weeklyFiles": 1
   },
   "homepageBridge": {
-    "digestLatestDate": "2026-12-18",
-    "latestScanDate": "2026-12-18",
+    "digestLatestDate": "2026-12-19",
+    "latestScanDate": "2026-12-19",
     "freshnessStatus": "pass",
-    "ageDays": 1,
+    "ageDays": 0,
     "maxAgeDays": 1,
-    "latestScanUrl": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-18.html",
+    "latestScanUrl": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-19.html",
     "publicMirrorUrl": "https://jordanfu.github.io/org-intelligence-info/",
     "checkedBy": "scripts/check-public-links.js",
     "status": "pending-link-check"
   },
   "trustStats": {
-    "发布方原文": 30,
+    "发布方原文": 37,
+    "公告转载": 1,
+    "编辑核对": 11,
     "具名公开载体": 1,
-    "编辑核对": 10,
     "公开原文": 10,
     "具名公开报道": 4,
     "公开样本，未独立核实结果": 2,
@@ -1073,23 +1075,25 @@
     "conclusionConfidence": 0,
     "verificationQuestion": 0,
     "insight": 0,
-    "tags": 114,
+    "tags": 123,
     "time": 26
   },
   "warnings": [],
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-18T16:22:28.829Z",
+    "checkedAt": "2026-12-19T01:43:27.775Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6794,
-    "externalWarnings": 16,
+    "firstPartyChecked": 6822,
+    "externalWarnings": 23,
     "brokenCount": 0,
     "publicScanBridge": [
       {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-18.html"
+        "ok": false,
+        "hardBroken": false,
+        "status": null,
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-19.html",
+        "reason": "network check warning: This operation was aborted"
       },
       {
         "ok": true,
