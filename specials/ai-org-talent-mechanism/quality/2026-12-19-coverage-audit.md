@@ -25,7 +25,7 @@
 | 2026-12-16 | decision-ready | 完整 | 通过 |
 | 2026-12-17 | decision-ready | 完整 | 通过 |
 | 2026-12-18 | decision-ready | 完整 | 通过 |
-| 2026-12-19 | scheduled | 完整 | 通过 |
+| 2026-12-19 | decision-ready | 完整 | 通过 |
 
 ## 自动化要求
 

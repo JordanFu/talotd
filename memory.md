@@ -100,3 +100,8 @@
 
 - 受影响日期为 2026-12-18。指定目录开工时 `HEAD=a772da2a74b1351990581e0b9d431163ea9a18c6`，`git pull --rebase origin main` 因既有未暂存改动拒绝运行；未写、暂存、藏匿或推送原目录改动。
 - 在临时发布副本重新拉取，起点及 `origin/main` 均为 `db206181bc7ed16e1f42a691c6d6dcca3a929479`。昨日 12/17 正式稿保留，当天状态占位由本次正式稿替换；信息库、知识库和周报正文保持不变。
+
+## 2026-12-19｜原仓库元数据缺失，重克隆恢复
+
+- 影响 2026-12-19。开工时 `git pull --rebase origin main` 报目录不是 Git 仓库；原 `.git` 有对象和引用，但缺 `HEAD` 和 `config`。不能确认当时 HEAD，最后已知旧提交是昨日的 `a772da2a74b1351990581e0b9d431163ea9a18c6`。
+- 从 GitHub 完整重克隆并执行拉取；干净起点 `HEAD=origin/main=30b979c3a244ed9b38e803f81dab1c165567d41e`。根目录整体移存，未删除、暂存或推送旧内容。原文件、对象与潜在本地改动全部留在 `/private/tmp/odic-prior-1219.4ZEp30/ODIC-current`；验证过的克隆已放回 `/private/tmp/ODIC-current`。下次按恢复后的主线先拉取，不从备份自动挪用本地内容。
