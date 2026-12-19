@@ -10079,6 +10079,54 @@
         "booker.senate.gov"
       ],
       "originalUrl": "https://www.booker.senate.gov/imo/media/doc/12172026_sen_bookers_reply_to_121626_response_to_112526preserverationrequestfinal.pdf"
+    },
+    {
+      "id": "p246",
+      "title": "1225733867",
+      "originalTitle": "1225733867",
+      "author": "static.cninfo.com.cn",
+      "publisher": "static.cninfo.com.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-19",
+      "description": "1225733867 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-static-cninfo-com-cn-1225733867.md",
+      "rawFile": "./knowledge/raw/static-cninfo-com-cn-1225733867.pdf",
+      "fileName": "static-cninfo-com-cn-1225733867.pdf",
+      "fileSize": "107436 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "static.cninfo.com.cn"
+      ],
+      "originalUrl": "https://static.cninfo.com.cn/finalpage/2026-12-19/1225733867.PDF"
+    },
+    {
+      "id": "p247",
+      "title": "1225733906",
+      "originalTitle": "1225733906",
+      "author": "static.cninfo.com.cn",
+      "publisher": "static.cninfo.com.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-19",
+      "description": "1225733906 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-static-cninfo-com-cn-1225733906.md",
+      "rawFile": "./knowledge/raw/static-cninfo-com-cn-1225733906.pdf",
+      "fileName": "static-cninfo-com-cn-1225733906.pdf",
+      "fileSize": "143540 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "static.cninfo.com.cn"
+      ],
+      "originalUrl": "https://static.cninfo.com.cn/finalpage/2026-12-19/1225733906.PDF"
     }
   ]
 }
