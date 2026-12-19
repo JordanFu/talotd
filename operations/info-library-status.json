@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:43:30.191Z",
+  "generatedAt": "2026-12-19T06:40:26.842Z",
   "module": "info-feed",
   "qualityStatus": "pass",
   "latestDate": "2026-12-19",
@@ -1082,18 +1082,16 @@
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-19T01:43:27.775Z",
+    "checkedAt": "2026-12-19T01:43:42.964Z",
     "qualityStatus": "warn",
     "firstPartyChecked": 6822,
-    "externalWarnings": 23,
+    "externalWarnings": 22,
     "brokenCount": 0,
     "publicScanBridge": [
       {
-        "ok": false,
-        "hardBroken": false,
-        "status": null,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-19.html",
-        "reason": "network check warning: This operation was aborted"
+        "ok": true,
+        "status": 200,
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-19.html"
       },
       {
         "ok": true,
