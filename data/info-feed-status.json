@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T01:50:15.824Z",
+  "generatedAt": "2026-12-20T06:48:30.944Z",
   "module": "info-feed",
-  "qualityStatus": "pass",
+  "qualityStatus": "warn",
   "latestDate": "2026-12-20",
   "latestCardCount": 9,
   "newFactCount": 6,
@@ -1080,13 +1080,15 @@
     "tags": 132,
     "time": 26
   },
-  "warnings": [],
+  "warnings": [
+    "external link not hard-checked in Phase 1"
+  ],
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-20T01:49:59.151Z",
+    "checkedAt": "2026-12-20T06:48:38.661Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6862,
+    "firstPartyChecked": 6836,
     "externalWarnings": 18,
     "brokenCount": 0,
     "publicScanBridge": [
