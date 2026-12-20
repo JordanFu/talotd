@@ -9781,9 +9781,9 @@
       "uploadDate": "2026-12-15",
       "description": "WGU Workforce Decoded 2026 Washington 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计、人才发展。相关性：待评估：需精读后确定。",
       "summaryFile": "./knowledge/wiki/pdf-source-wgu-edu-wgu-workforce-decoded-2026-washington.md",
-      "rawFile": "",
+      "rawFile": "./knowledge/raw/wgu-edu-wgu-workforce-decoded-2026-washington.pdf",
       "fileName": "wgu-edu-wgu-workforce-decoded-2026-washington.pdf",
-      "fileSize": "download pending",
+      "fileSize": "211638 bytes",
       "tags": [
         "PDF自动入库",
         "AI组织设计",
@@ -10175,6 +10175,30 @@
         "docs.iza.org"
       ],
       "originalUrl": "https://docs.iza.org/dp19102.pdf"
+    },
+    {
+      "id": "p250",
+      "title": "time in grade final rule frequently asked questions for agencies",
+      "originalTitle": "time in grade final rule frequently asked questions for agencies",
+      "author": "opm.gov",
+      "publisher": "opm.gov",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-20",
+      "description": "time in grade final rule frequently asked questions for agencies 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-opm-gov-time-in-grade-final-rule-frequently-asked-questions-for-agencies.md",
+      "rawFile": "./knowledge/raw/opm-gov-time-in-grade-final-rule-frequently-asked-questions-for-agencies.pdf",
+      "fileName": "opm-gov-time-in-grade-final-rule-frequently-asked-questions-for-agencies.pdf",
+      "fileSize": "124273 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "opm.gov"
+      ],
+      "originalUrl": "https://www.opm.gov/chcoc/latest-memos/time-in-grade-final-rule-frequently-asked-questions-for-agencies.pdf"
     }
   ]
 }

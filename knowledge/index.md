@@ -273,7 +273,7 @@
 | [东莞 AI 训练师竞赛：考核范围不是企业 AI fluency 或晋升标准](wiki/pdf-source-dgstb-dg-gov-cn-4594633.md) | 东莞市人社局、科技局等 | AI fluency与职业技能评价 | 高：区分竞赛证书与岗位/晋升证据 | 10页全文已读，引用 17 次 |
 | [任务扩展实验：工具辅助与独立理解分开看](wiki/pdf-source-docs-iza-org-dp18999.md) | Hanna Brosch等、IZA讨论论文 | 把任务辅助表现与岗位独立责任分开，能比单看成品更具体地发现带教需要。 | L2；旧研究，非普遍成效 | 导论、实验设计、主要结果及限制；106页含附录未逐页精读，引用 10 次 |
 | [IZA：分工的产出、协调与学习取舍](wiki/pdf-source-docs-iza-org-dp19032.md) | IZA | 分工、协调与同事学习 | 摘要、引言、数据方法、同事缺勤识别及情境实验已读，主编核封面与摘要；99页附录未逐页核查。 | 已下载并形成限定范围摘要，引用 8 次 |
-| [dp19102](wiki/pdf-source-docs-iza-org-dp19102.md) | docs.iza.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
+| [dp19102](wiki/pdf-source-docs-iza-org-dp19102.md) | docs.iza.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [Mercer and Eightfold Pay for Skills](wiki/pdf-source-eightfold-ai-mercer-and-eightfold-pay-for-skills.md) | eightfold.ai | AI组织设计、绩效管理、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [new skill price](wiki/pdf-source-elmerli-github-io-new-skill-price.md) | elmerli.github.io | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [12713325](wiki/pdf-source-file-finance-sina-com-cn-12713325.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
@@ -386,7 +386,7 @@
 | [AI Implementation and Consulting Specialist Job Description](wiki/pdf-source-eggnest-ai-ai-implementation-and-consulting-specialist-job-description.md) | eggnest.ai | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [Espresa：福利取得成本与参与的客户数据](wiki/pdf-source-espresa-com-2027-lifestyle-spending-account-lsa-benchmark-and-trends-report.md) | Espresa | AI组织设计 | 福利预算之外，还要看员工能否不垫钱、少交材料 | 已下载；已读指定范围，非效果验证 |
 | [Experis AI规模化调查：旧岗扩责与新专业角色并存](wiki/pdf-source-experis-com-experis-leadership-playbook-scaling-ai-securely-report.md) | Experis / ManpowerGroup | AI组织设计、人才发展、AI fluency | 管理者自报支持旧岗扩责与新角色并存，实际落地待核 | 局部精读，引用 10 次 |
-| [EY：Future of Pay Report 2026](wiki/pdf-source-ey-ey-future-of-pay-report-2026.md) | EY | 技能薪酬、生产率锚点、AI 人才溢价 | 强相关：薪酬与激励机制 | 已下载原文，引用 207 次 |
+| [EY：Future of Pay Report 2026](wiki/pdf-source-ey-ey-future-of-pay-report-2026.md) | EY | 技能薪酬、生产率锚点、AI 人才溢价 | 强相关：薪酬与激励机制 | 已下载原文，引用 202 次 |
 | [pip faq 2026](wiki/pdf-source-facs-org-pip-faq-2026.md) | facs.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 6 次 |
 | [美联储 AI与美国经济综述：初级就业信号主要来自被引研究](wiki/pdf-source-federalreserve-gov-2026074pap.md) | Federal Reserve Board | 人才发展、招聘、AI组织设计 | 16%为被引估计，不能当作本论文新测全美降幅 | 局部精读，引用 9 次 |
 | [2026081700406](wiki/pdf-source-geelyauto-com-hk-2026081700406.md) | geelyauto.com.hk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
@@ -424,6 +424,7 @@
 | [OPM：高级职位名额与现有容量复核](wiki/pdf-source-opm-gov-fy-2028-2029-biennial-review-of-executive-allocations.md) | U.S. Office of Personnel Management | 职位预算、岗位设定和个人晋升不是同一件事；新增管理岗位应有任务与容量依据。 | L2；披露事实，非普遍成效 | 三页备忘录全文；附件表格未逐项填验，引用 6 次 |
 | [implementing the revised reduction in force regulations updated workforce reshaping handbook](wiki/pdf-source-opm-gov-implementing-the-revised-reduction-in-force-regulations-updated-workforce-reshaping-hand.md) | opm.gov | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 5 次 |
 | [美国 OPM 高级专业人员绩效最终规则：季度复盘、复核权与集中校准](wiki/pdf-source-opm-gov-issuance-of-final-rule-on-managing-senior-professional-performance.md) | U.S. OPM | 绩效管理、晋升 | 统一校准必须与反馈、复核和例外机制一起设计 | 4页全文已读，引用 12 次 |
+| [time in grade final rule frequently asked questions for agencies](wiki/pdf-source-opm-gov-time-in-grade-final-rule-frequently-asked-questions-for-agencies.md) | opm.gov | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [orgvue ai research ebook 2026 final](wiki/pdf-source-orgvue-com-orgvue-ai-research-ebook-2026-final.md) | orgvue.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [Payscale：2026 Compensation Best Practices Report](wiki/pdf-source-payscale-payscale-2026-compensation-best-practices-report.md) | Payscale | AI 技能定价、薪酬公平、薪酬基准、job management | 强相关：薪酬架构与激励资源 | 已下载原文，引用 20 次 |
 | [For Every Future Report Pearson 1](wiki/pdf-source-pearson-com-for-every-future-report-pearson-1.md) | pearson.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
@@ -442,7 +443,7 @@
 | [SKT智能体治理：真人责任、停止与退出](wiki/pdf-source-sktelecom-com-skt-ai-governance-report.md) | SK Telecom | 智能体治理与评价用途 | L2公司披露，非后效 | 40页缓存，25—30页已核，引用 16 次 |
 | [it job family career ladder matrix software engineer](wiki/pdf-source-umassmed-edu-it-job-family-career-ladder-matrix-software-engineer.md) | umassmed.edu | AI组织设计、绩效管理 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
 | [Vistry区域重组：经营单元合并不等于管理层级减少](wiki/pdf-source-vistry-co-uk-vistry-group-plc-half-year-results-2026.md) | Vistry Group PLC | 组织设计、人才发展 | 25→12是经营单元合并，不等于管理层级减少或AI因果 | 58页缓存；专题已核相关段落，非全文精读；引用 1 次 |
-| [WGU Workforce Decoded 2026 Washington](wiki/pdf-source-wgu-edu-wgu-workforce-decoded-2026-washington.md) | wgu.edu | AI组织设计、人才发展 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
+| [WGU Workforce Decoded 2026 Washington](wiki/pdf-source-wgu-edu-wgu-workforce-decoded-2026-washington.md) | wgu.edu | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [四国电力：360试行与人才制度改革进展](wiki/pdf-source-yonden-co-jp-pr008.md) | 四国电力 | 制度用途、权责与实施阶段 | 九页材料可提取正文已读，重点核第1、4、8页；未逐图核查所有数值，不称全部精读。 | 已下载并形成限定范围摘要，引用 2 次 |
 | [investor day presentation 2026](wiki/pdf-source-zurich-com-investor-day-presentation-2026.md) | zurich.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 16 次 |
 | [2026072000261](wiki/pdf-source-www1-hkexnews-hk-2026072000261.md) | www1.hkexnews.hk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |

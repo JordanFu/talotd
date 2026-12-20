@@ -3,10 +3,10 @@ title: WGU Workforce Decoded 2026 Washington
 source: wgu.edu
 date: 待核验
 ingested: 2026-12-15
-sourceFile:
+sourceFile: ../raw/wgu-edu-wgu-workforce-decoded-2026-washington.pdf
 sourceUrl: https://www.wgu.edu/content/dam/wgu-65-assets/web-sites/mvp/partner/thought-leadership/regions-2026/WGU_Workforce_Decoded_2026_Washington.pdf
 tags: [AI组织设计, 人才发展]
-status: 已索引来源，PDF下载待重试
+status: 已下载原始PDF，已生成结构化初筛卡片
 ---
 
 # WGU Workforce Decoded 2026 Washington
@@ -20,7 +20,7 @@ WGU Workforce Decoded 2026 Washington 已作为日报/周报 PDF 证据源入库
 - **来源机构**：wgu.edu
 - **来源类型**：media
 - **原文 URL**：https://www.wgu.edu/content/dam/wgu-65-assets/web-sites/mvp/partner/thought-leadership/regions-2026/WGU_Workforce_Decoded_2026_Washington.pdf
-- **原始文件**：下载失败或待重试，先保留 URL 与引用上下文
+- **原始文件**：`knowledge/raw/wgu-edu-wgu-workforce-decoded-2026-washington.pdf`
 - **入库日期**：2026-12-15
 - **证据层级**：线索层优先；未完成精读前不进入结论层。
 
