@@ -105,3 +105,7 @@
 
 - 影响 2026-12-19。开工时 `git pull --rebase origin main` 报目录不是 Git 仓库；原 `.git` 有对象和引用，但缺 `HEAD` 和 `config`。不能确认当时 HEAD，最后已知旧提交是昨日的 `a772da2a74b1351990581e0b9d431163ea9a18c6`。
 - 从 GitHub 完整重克隆并执行拉取；干净起点 `HEAD=origin/main=30b979c3a244ed9b38e803f81dab1c165567d41e`。根目录整体移存，未删除、暂存或推送旧内容。原文件、对象与潜在本地改动全部留在 `/private/tmp/odic-prior-1219.4ZEp30/ODIC-current`；验证过的克隆已放回 `/private/tmp/ODIC-current`。下次按恢复后的主线先拉取，不从备份自动挪用本地内容。
+
+## 2026-12-20｜开工拉取超时，已恢复
+
+- 影响 2026-12-20。指定目录为完整的主线仓库，起点 `e5910ae167a4e239cab2b7a595c7ef3370cdd214`；首次 `git pull --rebase origin main` 连接 GitHub 443 超时，重试成功快进至 `1f6ba2bac5e5d331563304951fdfeed6931f0885`。无需在下期继续处理该阻塞。保持昨日原仓库备份不动。
