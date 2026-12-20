@@ -10127,6 +10127,54 @@
         "static.cninfo.com.cn"
       ],
       "originalUrl": "https://static.cninfo.com.cn/finalpage/2026-12-19/1225733906.PDF"
+    },
+    {
+      "id": "p248",
+      "title": "ATpNFX7WPkETFBUf5Ehg9f71ZUpech7rUka HcTL9SVlgJmolR9S5bnfusxo5Jc vOssEebcwdXl1fWnbnN3TI4D8F0noh72TjjnTnwoEG08TKQ",
+      "originalTitle": "ATpNFX7WPkETFBUf5Ehg9f71ZUpech7rUka HcTL9SVlgJmolR9S5bnfusxo5Jc vOssEebcwdXl1fWnbnN3TI4D8F0noh72TjjnTnwoEG08TKQ",
+      "author": "cases.stretto.com",
+      "publisher": "cases.stretto.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-20",
+      "description": "ATpNFX7WPkETFBUf5Ehg9f71ZUpech7rUka HcTL9SVlgJmolR9S5bnfusxo5Jc vOssEebcwdXl1fWnbnN3TI4D8F0noh72TjjnTnwoEG08TKQ 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-cases-stretto-com-atpnfx7wpketfbuf5ehg9f71zupech7ruka-hctl9svlgjmolr9s5bnfusxo5jc-vosseebcwdxl1f.md",
+      "rawFile": "./knowledge/raw/cases-stretto-com-atpnfx7wpketfbuf5ehg9f71zupech7ruka-hctl9svlgjmolr9s5bnfusxo5jc-vosseebcwdxl1f.pdf",
+      "fileName": "cases-stretto-com-atpnfx7wpketfbuf5ehg9f71zupech7ruka-hctl9svlgjmolr9s5bnfusxo5jc-vosseebcwdxl1f.pdf",
+      "fileSize": "2482059 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "cases.stretto.com"
+      ],
+      "originalUrl": "https://cases.stretto.com/f/ATpNFX7WPkETFBUf5Ehg9f71ZUpech7rUka_HcTL9SVlgJmolR9S5bnfusxo5Jc_vOssEebcwdXl1fWnbnN3TI4D8F0noh72TjjnTnwoEG08TKQ.pdf"
+    },
+    {
+      "id": "p249",
+      "title": "dp19102",
+      "originalTitle": "dp19102",
+      "author": "docs.iza.org",
+      "publisher": "docs.iza.org",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-20",
+      "description": "dp19102 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-docs-iza-org-dp19102.md",
+      "rawFile": "./knowledge/raw/docs-iza-org-dp19102.pdf",
+      "fileName": "docs-iza-org-dp19102.pdf",
+      "fileSize": "7503232 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "docs.iza.org"
+      ],
+      "originalUrl": "https://docs.iza.org/dp19102.pdf"
     }
   ]
 }
