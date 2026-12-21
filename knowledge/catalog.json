@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-21",
   "mode": "karpathy-llm-wiki",
   "schema": "knowledge/CLAUDE.md",
   "categories": {
@@ -138,6 +138,58 @@
     }
   ],
   "reports": [
+    {
+      "id": "local-knowledge-review-2026-12-21",
+      "title": "本地知识库定期 Review（2026-12-21）",
+      "author": "Codex",
+      "publisher": "OD Intelligence Center",
+      "sourceType": "internal",
+      "topics": [
+        "知识管理",
+        "AI组织设计",
+        "组织机制",
+        "人才发展",
+        "晋升",
+        "People/HR",
+        "AI fluency"
+      ],
+      "date": "2026-12-21",
+      "uploadDate": "2026-12-21",
+      "description": "公开PDF、结构化质量、目录、证据、专题连续性与分享链路巡检；同步状态见报告。",
+      "summaryFile": "./knowledge/wiki/local-knowledge-review-2026-12-21.md",
+      "fileName": "generated review report",
+      "fileSize": "wiki page",
+      "tags": [
+        "知识管理",
+        "定期Review"
+      ]
+    },
+    {
+      "id": "local-knowledge-review-2026-12-14",
+      "title": "本地知识库定期 Review（2026-12-14）",
+      "author": "Codex",
+      "publisher": "OD Intelligence Center",
+      "sourceType": "internal",
+      "topics": [
+        "知识管理",
+        "AI组织设计",
+        "组织机制",
+        "人才发展",
+        "晋升",
+        "People/HR",
+        "AI fluency"
+      ],
+      "date": "2026-12-14",
+      "uploadDate": "2026-12-21",
+      "description": "公开PDF、结构化质量、目录、证据、专题连续性与分享链路巡检；同步状态见报告。",
+      "summaryFile": "./knowledge/wiki/local-knowledge-review-2026-12-14.md",
+      "fileName": "generated review report",
+      "fileSize": "wiki page",
+      "tags": [
+        "知识管理",
+        "定期Review"
+      ]
+    },
     {
       "id": "manual-ies-sstip-2027",
       "title": "IES补充激励：参与者与利润口径，PDF待重试",
@@ -9162,17 +9214,17 @@
     },
     {
       "id": "p208",
-      "title": "elimination of time in grade requirements for general schedule promotions",
+      "title": "OPM：取消晋升任级年限门槛与保留的资格条件",
       "originalTitle": "elimination of time in grade requirements for general schedule promotions",
       "author": "opm.gov",
       "publisher": "opm.gov",
-      "sourceType": "media",
+      "sourceType": "official-primary",
       "topics": [
         "AI组织设计"
       ],
       "date": "",
       "uploadDate": "2026-12-08",
-      "description": "elimination of time in grade requirements for general schedule promotions 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "取消统一任级年限门槛增加被考虑的资格，但不保证晋升；岗位、能力与资金条件仍需满足，生效日期以正式规则的2027年1月19日为准。",
       "summaryFile": "./knowledge/wiki/pdf-source-opm-gov-elimination-of-time-in-grade-requirements-for-general-schedule-promotions.md",
       "rawFile": "./knowledge/raw/opm-gov-elimination-of-time-in-grade-requirements-for-general-schedule-promotions.pdf",
       "fileName": "opm-gov-elimination-of-time-in-grade-requirements-for-general-schedule-promotions.pdf",
@@ -9574,17 +9626,17 @@
     },
     {
       "id": "p225",
-      "title": "Cslogin 11122026160034 PR",
+      "title": "Wipro：Designit整合营销与体验业务的组织边界",
       "originalTitle": "Cslogin 11122026160034 PR",
       "author": "nsearchives.nseindia.com",
       "publisher": "nsearchives.nseindia.com",
-      "sourceType": "media",
+      "sourceType": "company-primary",
       "topics": [
         "AI组织设计"
       ],
       "date": "",
       "uploadDate": "2026-12-13",
-      "description": "Cslogin 11122026160034 PR 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "Wipro把营销与数字体验能力纳入Designit统一业务范围，提供业务边界整合的一手公告；尚不能证明岗位合并、管理减层或员工净减负。",
       "summaryFile": "./knowledge/wiki/pdf-source-nsearchives-nseindia-com-cslogin-11122026160034-pr.md",
       "rawFile": "./knowledge/raw/nsearchives-nseindia-com-cslogin-11122026160034-pr.pdf",
       "fileName": "nsearchives-nseindia-com-cslogin-11122026160034-pr.pdf",
@@ -9598,17 +9650,17 @@
     },
     {
       "id": "p226",
-      "title": "1224971590",
+      "title": "三未信安：股票期权考核、申诉与资料保留规则",
       "originalTitle": "1224971590",
       "author": "static.cninfo.com.cn",
       "publisher": "static.cninfo.com.cn",
-      "sourceType": "media",
+      "sourceType": "company-primary",
       "topics": [
         "AI组织设计"
       ],
       "date": "",
       "uploadDate": "2026-12-13",
-      "description": "1224971590 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "期权可行权数量同时受公司和个人系数约束；HR执行、委员会复核及员工申诉形成明确责任链，制度存在不等于公平效果已经验证。",
       "summaryFile": "./knowledge/wiki/pdf-source-static-cninfo-com-cn-1224971590.md",
       "rawFile": "./knowledge/raw/static-cninfo-com-cn-1224971590.pdf",
       "fileName": "static-cninfo-com-cn-1224971590.pdf",
@@ -9622,17 +9674,17 @@
     },
     {
       "id": "p227",
-      "title": "1225109404",
+      "title": "三未信安：16人股票期权授予登记与收益兑现边界",
       "originalTitle": "1225109404",
       "author": "static.cninfo.com.cn",
       "publisher": "static.cninfo.com.cn",
-      "sourceType": "media",
+      "sourceType": "company-primary",
       "topics": [
         "AI组织设计"
       ],
       "date": "",
       "uploadDate": "2026-12-13",
-      "description": "1225109404 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "230万份期权向16人完成授予登记，后续仍受等待期和行权条件限制；登记不是行权，也不是员工已经取得同额收益。",
       "summaryFile": "./knowledge/wiki/pdf-source-static-cninfo-com-cn-1225109404.md",
       "rawFile": "./knowledge/raw/static-cninfo-com-cn-1225109404.pdf",
       "fileName": "static-cninfo-com-cn-1225109404.pdf",
@@ -10175,6 +10227,30 @@
         "docs.iza.org"
       ],
       "originalUrl": "https://docs.iza.org/dp19102.pdf"
+    },
+    {
+      "id": "p250",
+      "title": "OPM晋升资格FAQ：等待期、胜任证据与一致程序",
+      "originalTitle": "time in grade final rule frequently asked questions for agencies",
+      "author": "opm.gov",
+      "publisher": "opm.gov",
+      "sourceType": "official-primary",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-21",
+      "description": "取消统一等待期，不代表自动晋升；需要把资格、胜任证据和一致程序分开。",
+      "summaryFile": "./knowledge/wiki/pdf-source-opm-gov-time-in-grade-final-rule-frequently-asked-questions-for-agencies.md",
+      "rawFile": "",
+      "fileName": "opm-gov-time-in-grade-final-rule-frequently-asked-questions-for-agencies.pdf",
+      "fileSize": "download pending",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "opm.gov"
+      ],
+      "originalUrl": "https://www.opm.gov/chcoc/latest-memos/time-in-grade-final-rule-frequently-asked-questions-for-agencies.pdf"
     }
   ]
 }

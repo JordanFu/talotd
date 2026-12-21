@@ -80,17 +80,19 @@ function main() {
   const start = process.env.AUDIT_START_DATE || defaultStart;
   const expected = dateRange(start, today);
   const existing = new Set(dates);
-  const missingDates = expected.filter((date) => !existing.has(date));
-  const audits = expected.filter((date) => existing.has(date)).map(auditDate);
+  const audits = expected.map(auditDate);
+  const missingDates = audits.filter((item) => !existing.has(item.date) && item.status !== 'scheduled').map((item) => item.date);
+  const scheduled = audits.filter((item) => item.status === 'scheduled');
   const nonDecision = audits.filter((item) => item.status === 'non-decision');
-  const incomplete = audits.filter((item) => item.missing.length || item.signalIssues.length);
-  const rows = audits.map((item) => `| ${item.date} | ${item.status} | ${item.missing.length ? item.missing.join('<br>') : '完整'} | ${item.signalIssues.length ? item.signalIssues.join('<br>') : '通过'} |`).join('\n');
+  const incomplete = audits.filter((item) => item.status !== 'scheduled' && (item.missing.length || item.signalIssues.length));
+  const rows = audits.map((item) => `| ${item.date} | ${item.status} | ${item.status === 'scheduled' ? '等待18:00正式运行' : item.missing.length ? item.missing.join('<br>') : '完整'} | ${item.status === 'scheduled' ? '未到检查窗口' : item.signalIssues.length ? item.signalIssues.join('<br>') : '通过'} |`).join('\n');
   const report = `# ${today}｜AI 组织人才日报覆盖审计
 
 ## 审计结论
 
 - 日期范围：${start} 至 ${today}
-- 已发现日报日期：${audits.length} 天
+- 已发现日报日期：${expected.filter((date) => existing.has(date)).length} 天
+- 当日待运行：${scheduled.length ? scheduled.map((item) => item.date).join('、') : '无'}
 - 缺失日期：${missingDates.length ? missingDates.join('、') : '无'}
 - 非决策稿/待重跑：${nonDecision.length ? nonDecision.map((item) => item.date).join('、') : '无'}
 - 文件或结构缺口：${incomplete.length ? incomplete.map((item) => item.date).join('、') : '无'}

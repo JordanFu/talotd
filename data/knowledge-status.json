@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-20T06:48:38.271Z",
+  "generatedAt": "2026-12-21T01:38:21.408Z",
   "module": "knowledge-base",
   "qualityStatus": "warn",
-  "latestCatalogDate": "2026-12-20",
+  "latestCatalogDate": "2026-12-21",
   "counts": {
-    "reports": 390,
+    "reports": 393,
     "knowledgeSources": 4,
     "sourceTypes": {
+      "internal": 36,
       "industry": 86,
       "academic": 30,
       "consulting": 21,
-      "internal": 34,
-      "media": 160,
+      "media": 156,
       "concept": 10,
       "public-safe-synthesis": 11,
       "regulatory": 7,
-      "company-primary": 27,
-      "official-primary": 4
+      "company-primary": 30,
+      "official-primary": 6
     }
   },
   "privatePathLeaks": [],
@@ -52,7 +52,7 @@
       ]
     }
   ],
-  "pdfRetryCount": 21,
+  "pdfRetryCount": 22,
   "pdfRetrySample": [
     {
       "id": "manual-guidewire-wsib-26606",
@@ -107,26 +107,38 @@
   ],
   "warnings": [
     "knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。",
-    "external link not hard-checked in Phase 1"
+    "external link not hard-checked in Phase 1",
+    "network check warning: fetch failed"
   ],
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-20T06:48:38.661Z",
+    "checkedAt": "2026-12-21T01:38:21.675Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6836,
-    "externalWarnings": 18,
+    "firstPartyChecked": 6869,
+    "externalWarnings": 21,
     "brokenCount": 0,
     "publicScanBridge": [
       {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-20.html"
+        "ok": false,
+        "hardBroken": false,
+        "status": null,
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-20.html",
+        "reason": "network check warning: fetch failed"
       },
       {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/"
+        "ok": false,
+        "hardBroken": false,
+        "status": null,
+        "url": "https://jordanfu.github.io/org-intelligence-info/",
+        "reason": "network check warning: fetch failed"
+      },
+      {
+        "ok": false,
+        "hardBroken": false,
+        "status": null,
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-21.html",
+        "reason": "network check warning: fetch failed"
       }
     ]
   }

@@ -1,6 +1,6 @@
 # 系统健康状态
 
-> 自动生成：2026-12-20T09:36:41.503Z
+> 自动生成：2026-12-21T01:38:21.749Z
 
 ## 一眼判断
 
@@ -25,18 +25,18 @@
 
 ## 专题研究状态
 
-- 今日日期：2026-12-20
+- 今日日期：2026-12-21
 - 今日专题状态：scheduled
-- 最新正式日报日期：2026-12-19
+- 最新正式日报日期：2026-12-20
 - 待正式重跑日期数：30
 - 待正式重跑日期：2026-12-15、2026-12-12、2026-12-08、2026-12-03、2026-12-01、2026-10-12、2026-09-16、2026-09-11、2026-08-30、2026-08-29、2026-08-16、2026-08-09 等 30 项
 
 ## 知识库状态
 
-- Catalog 日期：2026-12-20
+- Catalog 日期：2026-12-21
 - 知识源：4
-- 报告 / 知识页：390
-- 待重试 PDF：21
+- 报告 / 知识页：393
+- 待重试 PDF：22
 - 本地或私有路径泄露：0
 - 缺失 summaryFile：0
 
@@ -56,8 +56,8 @@
 ## 链接检查
 
 - 一方断链数：0
-- 外部链接 warning：18
-- 公开扫描桥接：ok:200、ok:200
+- 外部链接 warning：21
+- 公开扫描桥接：warn:n/a、warn:n/a、warn:n/a
 
 ## 质量语义
 
@@ -69,9 +69,12 @@
 
 - ✅ 无 P0 fail。
 - ⚠️ external link not hard-checked in Phase 1
+- ⚠️ network check warning: fetch failed
 - ⚠️ external link not hard-checked in Phase 1
+- ⚠️ network check warning: fetch failed
 - ⚠️ knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。
 - ⚠️ external link not hard-checked in Phase 1
+- ⚠️ network check warning: fetch failed
 - ⚠️ 信息库质量为 warn
 - ⚠️ 专题研究状态为 warn
 - ⚠️ 专题待正式重跑 30 天

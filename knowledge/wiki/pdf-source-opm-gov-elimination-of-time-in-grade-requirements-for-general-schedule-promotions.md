@@ -1,67 +1,47 @@
 ---
-title: elimination of time in grade requirements for general schedule promotions
-source: opm.gov
-date: 待核验
+title: OPM：取消晋升任级年限门槛与保留的资格条件
+source: 美国人事管理局（OPM）
+date: 2026-12-01
 ingested: 2026-12-08
 sourceFile: ../raw/opm-gov-elimination-of-time-in-grade-requirements-for-general-schedule-promotions.pdf
 sourceUrl: https://www.opm.gov/chcoc/latest-memos/elimination-of-time-in-grade-requirements-for-general-schedule-promotions.pdf
-tags: [AI组织设计]
-status: 已下载原始PDF，已生成结构化初筛卡片
+tags: [晋升, 人才发展, 组织机制]
+status: 已核读原文并补齐中文结构化结论
 ---
 
-# elimination of time in grade requirements for general schedule promotions
+# OPM：取消晋升任级年限门槛与保留的资格条件
 
 ## 一句话判断
 
-elimination of time in grade requirements for general schedule promotions 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。
+取消统一任级年限门槛增加被考虑的资格，但不保证晋升；岗位、能力与资金条件仍需满足，生效日期以正式规则的2027年1月19日为准。
 
-## 入库状态
+## 来源与实际阅读范围
 
-- **来源机构**：opm.gov
-- **来源类型**：media
-- **原文 URL**：https://www.opm.gov/chcoc/latest-memos/elimination-of-time-in-grade-requirements-for-general-schedule-promotions.pdf
-- **原始文件**：`knowledge/raw/opm-gov-elimination-of-time-in-grade-requirements-for-general-schedule-promotions.pdf`
-- **入库日期**：2026-12-08
-- **证据层级**：线索层优先；未完成精读前不进入结论层。
+- **来源类型**：regulatory。
+- **原文**：[公开PDF](https://www.opm.gov/chcoc/latest-memos/elimination-of-time-in-grade-requirements-for-general-schedule-promotions.pdf)；[本地原件](../raw/opm-gov-elimination-of-time-in-grade-requirements-for-general-schedule-promotions.pdf)。
+- **阅读范围**：本地1页备忘录全文及图像已核；另核在线备忘录和联邦公报摘要、DATES及执行摘要，未全文精读18页最终规则。
+- **证据层级**：L3 官方规则与行政说明；支持制度文本，不支持改革已实施或公平、效率已经改善。
+- **本次复核**：2026-12-14；原件保持不变。
 
 ## 核心内容
 
-- 当前已完成来源、引用位置和原文状态建档，避免证据散落在日报正文。
-- 尚未完成报告级摘要、关键数据口径和可复用框架抽取。
-- 需要判断它支撑的是组织设计、岗位族群、职级序列、薪酬激励，还是仅作为行业背景。
+- 备忘录署名2026年12月1日；最终规则刊载于2026年10月19日。本地缓存第1页写2027年1月17日，当前在线备忘录及正式规则写2027年1月19日。保留缓存，不覆盖原件；当前生效日期采用正式规则。
+- 移除的是特定GS竞争性职位晋升的统一52周任级门槛。岗位资格、相关工作要求、较高职级真实工作和资金约束仍在；截至本次Review尚未到生效日。
+- 机构须检查晋升方案、职业阶梯和培训协议。该变化不构成自动晋升或“完成AI课程即可升级”的依据。
 
-## 你需要关注
+## 员工价值与适用边界
 
-- 先确认发布日期、样本口径、行业范围和是否为一手材料。
-- 区分可形成结论的事实、只能作为 Context 的专家观点，以及仍需追踪的单点线索。
-- 如果报告只提供宏观背景，不应强行写入岗位/薪酬改革结论。
+- 美国联邦GS规则不能直接套用为中国企业制度；取消时间门槛也不意味着取消岗位经验或一致适用的资格标准。
+- 员工收益应看获得考虑机会、实际晋升及等待时间；还需检查资格解释、复核与申诉，不能把更快筛选当作公平改善。
 
-## 与近期研究主题的相关性
+## 与已有知识的关联
 
-| 研究主题 | 相关性 | 可怎么用 |
-|---|---|---|
-| AI 组织改革 | 待验证 | 需精读后判断是否有流程、权责、岗位或治理内容。 |
-| 岗位/职级/族群 | 待验证 | 需确认是否包含岗位结构、职业通道或管理层级变化。 |
-| 薪酬/激励 | 待验证 | 需确认是否包含薪酬带宽、技能溢价、项目激励或稀缺人才定价。 |
-
-## 对日报/周报的使用方式
-
-- 先放入知识库线索层，后续按主题补充到日报/周报证据地图。
-- 精读后再决定是否拆成概念页、企业案例页或机制模板。
+[正式规则及生效日期](https://www.govinfo.gov/content/pkg/FR-2026-10-19/html/2026-21319.htm)；[当前官方备忘录](https://www.opm.gov/chcoc/latest-memos/elimination-of-time-in-grade-requirements-for-general-schedule-promotions.pdf)。
 
 ## 被引用位置
 
 - `specials/ai-org-talent-mechanism/2026-12-07/04-promotion-system.md:87`：OPM 实施备忘
 
-## 后续精读任务
+## 下一步证据
 
-- 核验报告发布日期、作者/机构、样本范围和数据口径。
-- 抽取可支撑“执行层分工合并 vs 核心专家深化”的直接证据。
-- 抽取可支撑“岗位改革背后是激励资源再配置”的薪酬、技能溢价或预算配置证据。
-- 判断是否需要拆成独立概念页、企业案例页或机制模板。
-
-## 与已有知识的关联
-
-- [[AI-First 运营模型]]
-- [[技能为本的组织]]
-- [[能力-判断评估矩阵]]
+核生效后的机构执行方案、资格与岗位匹配、实际晋升及复核结果；建立文档版本与生效时间双字段。

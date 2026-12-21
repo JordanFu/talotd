@@ -2983,5 +2983,12 @@
         }
       ]
     }
-  ]
+  ],
+  "maintenance": {
+    "status": "historical-snapshot",
+    "lastContentDate": "2026-07-20",
+    "reviewedAt": "2026-12-14",
+    "currentIndex": "../digest.md",
+    "notice": "历史二级索引已停止作为当前日报入口；保留48条旧记录供追溯，请从当前索引查看最新内容。"
+  }
 }
