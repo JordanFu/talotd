@@ -2839,7 +2839,7 @@
         </div>
       </section>
       <p>信息库 W51 周报（12月14—20日）：<a href="./daily/weekly-2026-W51.md">快速导读</a> · <a href="./daily-report/weekly-2026-W51.md">详细资料</a></p>
-      <p>信息库 W43 周报（10月19—25日晨间；与专题周报独立）：<a href="./knowledge-viewer.html?id=info-weekly-2026-W43-quick">快速导读</a> · <a href="./knowledge-viewer.html?id=info-weekly-2026-W43-detailed">详细资料</a></p>
+      <p>信息库 W43 周报（10月19—25日晨间；与专题周报独立）：<a href="./daily/weekly-2026-W43.md">快速导读</a> · <a href="./daily-report/weekly-2026-W43.md">详细资料</a></p>
       <div class="search-wrap">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
         <input type="text" class="search-box" id="searchBox" placeholder="搜索标题、摘要、OD启示、来源、标签..." />
@@ -3333,6 +3333,13 @@
       const params = new URLSearchParams(window.location.search);
       const sharedKBId = params.get('kb');
       if (sharedKBId) {
+        if (!kbReports.some(report => report.id === sharedKBId)) {
+          try {
+            const response = await fetch('./operations/knowledge-reviews/legacy-routes.json');
+            const routes = response.ok ? await response.json() : {};
+            if (routes[sharedKBId]) { window.location.replace(routes[sharedKBId]); return; }
+          } catch (e) { console.log('Legacy report route unavailable'); }
+        }
         switchTab('kb');
         setTimeout(() => openKBReader(sharedKBId), 0);
       }

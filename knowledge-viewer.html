@@ -440,6 +440,11 @@
         const catalog = await catalogResp.json();
         const report = (catalog.reports || []).find(item => item.id === id);
         if (!report) {
+          try {
+            const response = await fetch('./operations/knowledge-reviews/legacy-routes.json');
+            const routes = response.ok ? await response.json() : {};
+            if (routes[id]) { window.location.replace(routes[id]); return; }
+          } catch (e) { console.log('Legacy report route unavailable'); }
           content.innerHTML = '<div class="error"><strong>没有找到这篇知识卡。</strong><br>它可能已被重命名或尚未同步到目录。</div>';
           return;
         }
