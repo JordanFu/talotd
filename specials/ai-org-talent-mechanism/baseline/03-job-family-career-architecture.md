@@ -44,7 +44,6 @@
 | [来源时间补证：项目批准、开班与岗位刷新分开](./knowledge/wiki/source-event-timeline-corrections-2026-11.md) | 已读ISSA历史及新公告、招聘公开接口，最晚4月已称项目获批，岗位7月首发。有日期补证指向5日，不重写历史或把抓取日当首次事件；不证明培养或到岗后效。 |
 | [内部机会、学习与晋升：不要把态度当机会](./knowledge/wiki/internal-opportunity-promotion-2026-11.md) | 已读原始HTML、调查方法与晋升规则，按旧线。受访者比例非岗位份额，责任认知差异不等于无人负责；内部机会、正常工时、决定权与回报分别检验，不移植为无偿试岗。 |
 | [Jobstreet新加坡AI招聘广告：职责样例与方法](./knowledge/wiki/jobstreet-ai-gauge-sg-2026.md) | 已保存25页公开PDF，核指定职责样例与方法；广告文本不等于实际聘用或薪酬，非全文精读。 |
-| [9月四专题阶段性月报｜AI来了，工作到底该怎么改？（速读）](./specials/ai-org-talent-mechanism/monthly/2026-09-quick.md) | 3分钟读懂经理、团队能力、岗位和升职四个问题。研究截止9月30日18:00，10月9日补编并改写表达，事实范围不变。 |
 | [FICO重组披露：层级、岗位与实施边界](./knowledge/wiki/pdf-source-fico-restructuring-2026-10-06.md) | 已核读三页披露文字；公开PDF下载403待重试。区分减层与岗位计划、实施及员工净负担。 |
 | [岗位责任、人工承接与收益分配](./knowledge/wiki/role-handoff-rewards-2026-10-01.md) | 自动化后检查岗位责任、例外承接容量与员工收益，区分调查、安排与招聘意图。 |
 | [从项目选择到资源兑现](./knowledge/wiki/project-selection-resource-movement-2026-09-29.md) | 比较场景筛选、资源转向与岗位责任，优先检验员工实际工作负担。 |
@@ -52,6 +51,7 @@
 | [任务变化、能力证据与执行权限](./knowledge/wiki/task-evidence-controls-2026-09-27.md) | 从小厂任务调整、技能调查与官方岗位样本辨析责任、证据和授权，不将意图写成效果。 |
 | [人才定价与学习机会：比较口径先于AI标签](./knowledge/wiki/price-and-learning-evidence-2026-09-21.md) | 比较公开岗位薪带、研发招聘意向与新人学习机会，给出薪酬、招聘和培养的试验安排；区分字段观察、媒体引述与观点。 |
 | [责任、能力与授权边界：试点前的三项检查](./knowledge/wiki/capability-and-authority-2026-09-20.md) | 比较专家合作、业务平台接口与数据用途边界，不把岗位和公告当成实施后效。 |
+| [岗位责任与证据：知识治理、薪酬比较和外部监督](./knowledge/wiki/role-charters-and-evidence-2026-09-19.md) | 比较岗位责任、薪酬结构控制与外部评估权利，区分公开安排、统计观察与待试验建议。 |
 
 ## 当前不可越界的结论
 
