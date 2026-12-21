@@ -274,7 +274,7 @@ W36 在这条链之前增加一个研究治理闸门：**合格证据生产 → 
 
 - [8/28](../2026-08-28/00-overview.md)、[8/29](../2026-08-29/00-overview.md)、[8/30](../2026-08-30/00-overview.md)、[8/31](../2026-08-31/00-overview.md)：`warn/non-decision` 状态稿，不进入业务证据。
 - [专题 manifest](../manifest.json)、[覆盖审计](../quality/coverage-latest.md)：证明目录、状态和缺口；不证明外部组织事实。
-- [本地知识库 Review](../../../knowledge/wiki/local-knowledge-review-2026-08-31.md)：内部知识健康校准；不是独立外部证据源。
+- [本地知识库 Review](../../../operations/knowledge-reviews/local-knowledge-review-2026-08-31.md)：内部知识健康校准；不是独立外部证据源。
 - [digest.md](../../../digest.md)、`daily/`、`daily-report/`、`knowledge/`：加工与校准链；本周事实流未越过 8/27。
 - [W35 CEO 周报](./2026-W35.md)：当前业务基线，正式证据截止 8/27 18:00。
 - [职级改革基线档案](../../../AI时代的职级变革-全球大公司组织架构调整追踪.md)：停在 5/22，仅作历史主张审计。

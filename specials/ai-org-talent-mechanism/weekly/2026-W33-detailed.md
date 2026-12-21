@@ -300,7 +300,7 @@
 - [`2026-08-07` 至 `2026-08-13` 四专题稿](../2026-08-07/00-overview.md)：其中 8/9 排除；8/14 仅状态页。
 - [`digest.md`](../../../digest.md)、`daily/`、`daily-report/`：日常信息流，同一外部根不重复计数；`daily-report/digest.json` 时效滞后。
 - [`2026-W32 CEO 周报`](./2026-W32.md)：判断基线；8/7 W32 已用 Context 从 W33 新增计数中剔除。
-- [`本地知识库 Review`](../../../knowledge/wiki/local-knowledge-review-2026-08-10.md) 与 `knowledge/catalog.json`：质量校准，不是外部事实；模板卡和批量日期不加权。
+- [`本地知识库 Review`](../../../operations/knowledge-reviews/local-knowledge-review-2026-08-10.md) 与 `knowledge/catalog.json`：质量校准，不是外部事实；模板卡和批量日期不加权。
 - [`AI时代的职级变革-全球大公司组织架构调整追踪`](../../../AI时代的职级变革-全球大公司组织架构调整追踪.md)：历史假设池；旧强判断继续降级。
 
 > 证据结论：截至 8 月 14 日本项目可核材料，W33 无 L4，也未发现一家公司形成“组织—人才—岗位—晋升—业务结果”的完整闭环。可批准的是小范围、可回滚的责任与证据试点；不足以批准统一减层率、批量 AI 新序列、AI 自动人才排序或默认随时晋升。

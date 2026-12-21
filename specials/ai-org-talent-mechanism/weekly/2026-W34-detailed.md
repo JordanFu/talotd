@@ -297,7 +297,7 @@
 
 - 本周正式底稿：`specials/ai-org-talent-mechanism/2026-08-15/`、`2026-08-17/` 至 `2026-08-20/` 的五件套与 `research-audit.md`。
 - Context：`2026-08-16/`、`2026-08-21/`；对应质量门禁明确为 `warn/non-decision`。
-- 校准源：`digest.md`、`daily/2026-08-15.md` 至 `2026-08-21.md`、`daily-report/`、`knowledge/index.md`、`knowledge/wiki/local-knowledge-review-2026-08-18.md`、`operations/knowledge-lint-latest.md`、历史周报与 `AI时代的职级变革-全球大公司组织架构调整追踪.md`。
+- 校准源：`digest.md`、`daily/2026-08-15.md` 至 `2026-08-21.md`、`daily-report/`、`knowledge/index.md`、`operations/knowledge-reviews/local-knowledge-review-2026-08-18.md`、`operations/knowledge-lint-latest.md`、历史周报与 `AI时代的职级变革-全球大公司组织架构调整追踪.md`。
 
 ---
 

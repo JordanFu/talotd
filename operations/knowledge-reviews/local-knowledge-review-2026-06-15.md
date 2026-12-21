@@ -27,7 +27,7 @@ status: 已完成本地巡检；含仓库修复、PDF入库结果与后续优先
 
 ### P1
 
-1. **信息库索引滞后于最新日报。** [`operations/info-library-status.md`](../../operations/info-library-status.md) 仍显示最新日期为 `2026-06-14`，但本地已存在 [`daily/2026-06-15.md`](../../daily/2026-06-15.md)。这说明“日报存在”与“正式进入信息库滚动流”仍然脱节。
+1. **信息库索引滞后于最新日报。** [`operations/info-library-status.md`](../info-library-status.md) 仍显示最新日期为 `2026-06-14`，但本地已存在 [`daily/2026-06-15.md`](../../daily/2026-06-15.md)。这说明“日报存在”与“正式进入信息库滚动流”仍然脱节。
 2. **当日专题页是兜底稿，不是正式研究稿。** [`specials/ai-org-talent-mechanism/2026-06-15/00-overview.md`](../../specials/ai-org-talent-mechanism/2026-06-15/00-overview.md) 及同日分专题文件均标明“非决策稿 / 待检索”，但目录结构上已经占位，容易让读者误判为已完成研究。
 3. **质量审计显示连续结构缺口。** [`specials/ai-org-talent-mechanism/quality/coverage-latest.md`](../../specials/ai-org-talent-mechanism/quality/coverage-latest.md) 仍将 `2026-06-03`、`06-04`、`06-05`、`06-08`、`06-09`、`06-12`、`06-13`、`06-14` 标记为“文件或结构缺口”；`2026-06-10`、`06-11`、`06-15` 为非决策稿。
 
@@ -35,7 +35,7 @@ status: 已完成本地巡检；含仓库修复、PDF入库结果与后续优先
 
 4. **大量 PDF 卡片仍停留在“待核验”层。** 多份 `knowledge/wiki/pdf-source-*.md` 只有初筛结构，没有明确发布日期、样本口径或可复用结论；`operations/info-library-status.md` 同时记录 `sourceUrl` 缺失 47 条。
 5. **证据层级仍有混用风险。** 例如 GitLab 8-K、BCG Radar、BCG+MIT Sloan 等卡片虽然已入库，但仍是“待重试/待核验”，而专题稿中很容易把它们和正式一手制度材料并列使用。
-6. **知识日志噪声偏高。** [`knowledge/log.md`](../log.md) 对同一 PDF 的重复下载/待重试记录很多，长期会降低日志作为巡检入口的可读性。
+6. **知识日志噪声偏高。** [`knowledge/log.md`](../../knowledge/log.md) 对同一 PDF 的重复下载/待重试记录很多，长期会降低日志作为巡检入口的可读性。
 
 ### P3
 

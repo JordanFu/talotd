@@ -42,7 +42,7 @@
 
 ## [2026-11-30] review | 本地知识库定期 Review
 
-- 新增`knowledge/wiki/local-knowledge-review-2026-11-30.md`并登记到index/catalog；健康度87/100（warn）。
+- 新增`operations/knowledge-reviews/local-knowledge-review-2026-11-30.md`并登记到index/catalog；健康度87/100（warn）。
 - 从官方仓库恢复完整工作树；必需PDF扫描识别180个公开引用，162个原件当前可用、18个自动失败，变化文件未检出私有路径或排除来源。
 - 将卡乐比、RWS SYMBIOSIS、思特威授予价调整和东莞AI训练师竞赛4张卡升级为中文结构化来源卡，补齐阅读范围、来源类型、日期、证据与员工价值边界。
 - 当前194张PDF卡仍有130张模板卡；197条PDF目录记录中113条粗分为media、144条缺有效日期。另有19个lint重试样本、4组重复映射、25个历史待重跑日和停在7月20日的旧`daily-report/digest.json`。
@@ -92,7 +92,7 @@
 
 ## [2026-11-23] review | 本地知识库定期 Review
 
-- 新增`knowledge/wiki/local-knowledge-review-2026-11-23.md`并登记到index/catalog；健康度88/100（warn）。
+- 新增`operations/knowledge-reviews/local-knowledge-review-2026-11-23.md`并登记到index/catalog；健康度88/100（warn）。
 - 必需PDF扫描识别141个公开引用：123个原件当前可用、18个当前失败；新增Anthropic IPO原件只作资本市场披露锚点，不进入组织机制结论层。
 - 将OPM、Experis、OpenAI×Upwork、美联储、BMC、npj、TSG、OECD、Wharton及Anthropic IPO共10张卡从模板/错分状态升级，补齐阅读范围、证据边界、员工价值、标题、日期和来源类型；重扫后人工字段保持不变。
 - 当前170张PDF卡仍有107张模板卡、101条PDF记录粗分为media、127条缺有效日期；最近新增23张中17张仍待结构化。另有18个重试页、4组重复映射、25个历史待重跑日和停在7月20日的旧`daily-report/digest.json`。
@@ -122,7 +122,7 @@
 
 ## [2026-11-09] review | 本地知识库定期 Review
 
-- 新增`knowledge/wiki/local-knowledge-review-2026-11-09.md`并登记到index/catalog；健康度87/100（warn）。
+- 新增`operations/knowledge-reviews/local-knowledge-review-2026-11-09.md`并登记到index/catalog；健康度87/100（warn）。
 - 必需PDF扫描识别113个公开来源：96个原文当前可用、17个当前下载失败；未将排除目录、私有来源、凭据或本机绝对路径写入公开知识输出。
 - 核对11月2日以来17张新增机制／来源卡和8份raw PDF；将Vistry半年报从模板升级为结构化公司一手卡。当前仍有82/123张PDF模板卡、84/127条PDF catalog粗分为media、106条缺有效日期。
 - 信息库最新到11月8日，近14个专题日无缺失、非决策稿或结构缺口；11月8日严格门禁通过，11月9日在正式窗口前正确为scheduled，全历史仍有25个待重跑日。
@@ -194,7 +194,7 @@
 
 ## [2026-11-02] review | 本地知识库定期 Review
 
-- 新增 `knowledge/wiki/local-knowledge-review-2026-11-02.md` 并登记到 index/catalog；健康度 86/100（warn）。
+- 新增 `operations/knowledge-reviews/local-knowledge-review-2026-11-02.md` 并登记到 index/catalog；健康度 86/100（warn）。
 - 必需 PDF 扫描识别 109 个公开来源：92 个原文当前可用、17 个当前下载失败；未将排除目录、私有来源、凭据或本机绝对路径写入公开知识输出。
 - 核对本周六张新增 PDF 卡，均已形成中文判断、实际阅读范围、证据边界和员工价值；当前存量仍有 82/119 张模板级卡、84/124 条 PDF catalog 粗分为 media、103 张卡日期待核。
 - 信息库最新到 11 月 1 日，近 14 个专题日无缺失、非决策稿或结构缺口；11 月 2 日在正式窗口前正确为 scheduled，全历史仍有 25 个待重跑日。
@@ -259,7 +259,7 @@
 
 ## [2026-10-26] review | 本地知识库定期 Review
 
-- 新增 `knowledge/wiki/local-knowledge-review-2026-10-26.md` 并登记到 index/catalog；健康度 85/100（warn）。
+- 新增 `operations/knowledge-reviews/local-knowledge-review-2026-10-26.md` 并登记到 index/catalog；健康度 85/100（warn）。
 - 必需 PDF 扫描识别 103 个公开来源：86 个原文当前可用、17 个当前下载失败；未将排除目录、私有渠道、凭据或本机绝对路径写入公开知识输出。
 - 将 AIGW 九案例和 NAB ASX 公告从文件名式初筛模板升级为带中文判断、方法边界、证据等级、员工价值与后续验证的结构化来源卡，并修正来源类型。
 - 修复 PDF 扫描器无条件覆盖人编卡片与 catalog 字段的问题；新增人编卡、模板卡、引用刷新和 catalog 字段保护回归测试，完整重跑 103 源后未再降级。
@@ -326,7 +326,7 @@
 
 ## [2026-10-19] review | 本地知识库定期 Review
 
-- 新增 `knowledge/wiki/local-knowledge-review-2026-10-19.md` 并登记到 index/catalog；健康度 83/100（warn）。
+- 新增 `operations/knowledge-reviews/local-knowledge-review-2026-10-19.md` 并登记到 index/catalog；健康度 83/100（warn）。
 - 必需 PDF 扫描识别 97 个公开来源：80 个原文可用、17 个当前下载失败；未将排除目录、私有渠道或敏感信息写入公开知识输出。
 - 将 Anthropic 与 Wharton 卡片改为带方法边界的局部核读状态，将 Character.AI / Disney 法院文件从纯编号改为可检索且不过度结论化的待重试来源卡。
 - 主要债务为 85/107 张模板级 PDF 卡、81/111 条 PDF catalog 记录粗分为 media、4 组重复 summaryFile、25 个历史专题待重跑日期和过时 `daily-report/digest.json`。
@@ -355,7 +355,7 @@
 
 ## [2026-10-12] review | 本地知识库定期 Review
 
-- 新增 `knowledge/wiki/local-knowledge-review-2026-10-12.md` 并登记到 index/catalog；健康度 82/100（warn）。
+- 新增 `operations/knowledge-reviews/local-knowledge-review-2026-10-12.md` 并登记到 index/catalog；健康度 82/100（warn）。
 - 本轮 PDF 扫描识别 92 个公开来源，76 个原文可用、16 个当前下载失败；主要债务为 83/102 张模板级 PDF 卡、79/106 条 PDF catalog 记录粗分为 media、4 组重复 summaryFile 和 24 个历史专题待重跑日期。
 - 发现 Staffmark、WEF 等“日报已核读、独立卡仍待精读”的状态冲突；建议统一 `partially-read → structured → conclusion-ready` 生命周期。
 - 修复知识完整性测试对 `sourceFile: ""` 的误判；全部本地测试通过。站内检查 4,528 个目标且硬断链为 0，公开知识库、HR 分享页、信息库及 10 月 11/12 日页面返回 200。
@@ -406,7 +406,7 @@
 
 ## [2026-10-05] review | 本地知识库定期 Review
 
-- 新增 `knowledge/wiki/local-knowledge-review-2026-10-05.md` 并登记到 index/catalog；健康度 82/100（warn）。
+- 新增 `operations/knowledge-reviews/local-knowledge-review-2026-10-05.md` 并登记到 index/catalog；健康度 82/100（warn）。
 - 本轮 PDF 扫描识别 89 个当前公开来源，日志记录 73 个原文可用、16 个当前待重试；主要债务为 80/98 张模板级 PDF 卡、76/102 条 PDF catalog 记录粗分为 media、4 组重复 summaryFile 和 24 个历史专题待重跑日期。
 - 修复信息流把缺口记录误报为 sourceUrl 缺失的问题，并补回归测试；清理 12 份研究审计中的本机绝对路径。
 - 一方目标 4,326 个且硬断链为 0；公开信息库根页及 10 月 4、5 日页面返回 200。
@@ -461,7 +461,7 @@
 
 ## [2026-09-28] review | 本地知识库定期 Review
 
-- 新增 `knowledge/wiki/local-knowledge-review-2026-09-28.md` 并登记到 index/catalog；健康度 81/100（warn）。
+- 新增 `operations/knowledge-reviews/local-knowledge-review-2026-09-28.md` 并登记到 index/catalog；健康度 81/100（warn）。
 - 审计确认近期 6 张机制比较页均有中文判断、证据边界和行动问题；W39 明确保留 9 月 26 日信息流缺口。
 - 本轮 PDF 扫描识别 87 个公开来源，71 个原文可用、16 个当前待重试；全库主要债务为 79/96 张模板级 PDF 卡、74/100 条 PDF catalog 记录粗分为 media、4 组重复 summaryFile 和 24 个历史专题待重跑日期。
 - 一方目标 4,119 个且硬断链为 0；公开信息库根页及 9 月 27、28 日页面均返回 200。
@@ -503,7 +503,7 @@
 
 ## [2026-09-21] review | 本地知识库定期 Review
 
-- 新增 `knowledge/wiki/local-knowledge-review-2026-09-21.md` 并登记到 index/catalog；健康度 82/100（warn）。
+- 新增 `operations/knowledge-reviews/local-knowledge-review-2026-09-21.md` 并登记到 index/catalog；健康度 82/100（warn）。
 - 审计确认近期 7 张机制比较页均有中文判断、证据边界和行动问题；两份非标准地址 PDF 已连接结构化机制页，不是孤立原文。
 - 当前主要债务为 73/90 张 PDF 模板卡、67/88 条 PDF catalog 记录粗分为 media、12/14/15 三种 retry 口径、3 组重复 summaryFile 和 24 个历史专题待重跑日期。
 - 修复正式运行窗口前 fallback 被提前计入待重跑的问题；9 月 21 日在 18:00 前正确显示 scheduled。
@@ -13525,7 +13525,7 @@
 ## [2026-08-31] review | 本地知识库定期 Review
 - 健康度 80/100（warn）：知识库 lint 与系统总体均为 warn；信息流停在 2026-08-27，连续四天专题待正式重跑。
 - 已完成 73 个公开 PDF 自动入库：60 个已有原文，13 个当前待重试；未发现私有路径或被排除渠道泄露。
-- 新增 `knowledge/wiki/local-knowledge-review-2026-08-31.md`，记录结构化债务、状态冲突、公开分享页和研究缺口。
+- 新增 `operations/knowledge-reviews/local-knowledge-review-2026-08-31.md`，记录结构化债务、状态冲突、公开分享页和研究缺口。
 - 修复重复扫描覆盖首次 `ingested/uploadDate` 与重复公开安全引用的问题，并补回归测试。
 
 ## [2026-08-31] ingest | 日报 PDF 证据源自动入库
@@ -14071,7 +14071,7 @@
 - 发现 W34 周报仍把 8 月 21 日写为 fallback，而当前 manifest/quality/status 已标 formal；列为 P1 状态一致性问题。
 - 发现 55 张标准化 PDF 卡被归为 media，其中包含学术、政府、监管和公司一手材料；列为 P1 证据类型问题。
 - 一方硬断链 0，公开根页、8 月 23 日和 8 月 24 日扫描页均返回 200；未发现私有路径或被排除来源泄露。
-- 新增结构化巡检报告：`knowledge/wiki/local-knowledge-review-2026-08-24.md`。
+- 新增结构化巡检报告：`operations/knowledge-reviews/local-knowledge-review-2026-08-24.md`。
 
 ## [2026-08-24] ingest | 日报 PDF 证据源自动入库
 - 从 daily、daily-report、specials、analysis 中扫描 PDF URL，按知识库 Raw/Wiki/Catalog 规则自动建档。
@@ -14512,7 +14512,7 @@
 - 来源：`digest.md` 2026-08-19 [D01]、[D03]、[D06]；未新增或公开任何内部地址。
 
 ## [2026-08-18] review | 本地知识库定期 Review
-- 新增 `knowledge/wiki/local-knowledge-review-2026-08-18.md`，登记到知识索引与 catalog。
+- 新增 `operations/knowledge-reviews/local-knowledge-review-2026-08-18.md`，登记到知识索引与 catalog。
 - 本周健康度 84/100：仓库已恢复并通过 `git fsck`，私有路径泄露 0；8 月 17 日信息流已补档，8 月 18 日信息流、正式专题与公开分享页均可用。
 - PDF 自动扫描识别 68 个唯一公开来源，57 个已有原文、11 个当前下载待重试；76 张 PDF 卡中 61 张仍为模板级初筛。
 - 信息流状态已到 8 月 18 日，当天 15 张卡、15 个来源 URL；五个专题页全部通过质量门禁并标记为 formal；专题状态对 8 月 9 日仍存在 formal/rerun 口径冲突。
@@ -15045,7 +15045,7 @@
 - 已下载：2026 global ai jobs barometer global findings（引用 2 次）
 - 待重试：it job family career ladder matrix software engineer（引用 1 次）
 ## [2026-08-10] review | 本地知识库定期 Review
-- 新增 `knowledge/wiki/local-knowledge-review-2026-08-10.md`，登记到知识索引与 catalog。
+- 新增 `operations/knowledge-reviews/local-knowledge-review-2026-08-10.md`，登记到知识索引与 catalog。
 - 本周健康度 82/100：仓库完整、私有路径泄露 0、一方内部硬断链 0；公开 8 月 9 日分享页仍为 404。
 - PDF 自动扫描识别 61 个唯一公开来源，本地已有 51 份原文，10 个当前下载待重试；69 张 PDF 卡中 54 张仍为模板级初筛。
 - 近期专题 8 月 3—8 日已正式化；8 月 9 日仍需正式重跑，8 月 5 日信息流缺档。
@@ -15461,7 +15461,7 @@
 - 待重试：it job family career ladder matrix software engineer（引用 1 次）
 ## [2026-08-03] review | 本地知识库定期巡检
 - 完成仓库恢复、PDF 自动入库、近期内容归位、结构化结论、重复/过时、证据层级、专题连续性和公开分享入口检查。
-- 健康度 82/100；新增 `knowledge/wiki/local-knowledge-review-2026-08-03.md`。
+- 健康度 82/100；新增 `operations/knowledge-reviews/local-knowledge-review-2026-08-03.md`。
 - 修复 PDF 卡 `sourceFile` 相对路径，并增强 lint 的待重试 PDF 与重复 summaryFile 检查。
 - 当前 P1：8 月 3 日公开/专题闭环、7 月 31 日至 8 月 2 日正式重跑、42 张模板卡精读、12 个失败 PDF 替代入口。
 
@@ -16660,7 +16660,7 @@
 - 已下载：Payscale：2026 Compensation Best Practices Report（引用 6 次）
 - 待重试：it job family career ladder matrix software engineer（引用 1 次）
 ## [2026-06-29] review | 本地知识库定期 Review
-- 新增巡检报告 `knowledge/wiki/local-knowledge-review-2026-06-29.md`，记录本周健康度、PDF 入库结果、专题覆盖缺口和下一步优先级。
+- 新增巡检报告 `operations/knowledge-reviews/local-knowledge-review-2026-06-29.md`，记录本周健康度、PDF 入库结果、专题覆盖缺口和下一步优先级。
 - 修复 PDF 自动入库的仓库外 citation 脱敏逻辑，避免公开卡片写入本地扫描目录路径。
 
 ## [2026-06-29] ingest | 日报 PDF 证据源自动入库
@@ -17588,7 +17588,7 @@
 
 ## [2026-05-22] review | 知识库主题分类与去重治理建议
 - 检查 catalog 中 44 个报告/知识条目，识别到主要问题不是硬重复，而是来源页多、主题页少。
-- 新增 `knowledge/wiki/knowledge-taxonomy-dedup-review-2026-05-22.md`，定义 Source Page、Source Map、Theme Page、Concept Page、Case Page、Review Page 六类页面。
+- 新增 `operations/knowledge-reviews/knowledge-taxonomy-dedup-review-2026-05-22.md`，定义 Source Page、Source Map、Theme Page、Concept Page、Case Page、Review Page 六类页面。
 - 建议优先补 6 个主题页：AI-first Operating Model、AI能力盘点与 AI Fluency、AI-first 技术岗位族群、PeopleOps 操作系统、晋升绩效职级薪酬、组织文化领导力与变革管理。
 - 去重原则：不删除来源证据页；把重复观点收敛到主题页，来源页保留证据链和差异。
 
@@ -17600,7 +17600,7 @@
 - 处理边界：不公开复制个人 Vault 全文；对高价值 Concepts/Sources 做结构化沉淀，Daily/Templates/Inbox 只进入覆盖索引。
 
 ## [2026-05-22] review | 定时任务启动前知识库预检与本地资料补齐
-- 新增定期 Review 基线报告 `knowledge/wiki/local-knowledge-review-2026-05-22.md`，固化后续每周检查口径。
+- 新增定期 Review 基线报告 `operations/knowledge-reviews/local-knowledge-review-2026-05-22.md`，固化后续每周检查口径。
 - 检查 catalog、summary/raw 引用、重复 ID、PDF 入库脚本和分享页状态；当前 catalog 可解析，38 个既有报告条目无重复，56 个引用全部存在。
 - 修正 `knowledge/index.md` 的最后更新时间与来源摘要表编号。
 - 扫描 Downloads 近两周资料；公开资料入库，内部好未来新灵秀报告不进入可分享知识库，仅记录为后续私有/匿名化方法论候选。

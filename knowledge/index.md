@@ -7,10 +7,8 @@
 
 ## 来源摘要（Wiki）
 
-- [12月21日知识库Review](wiki/local-knowledge-review-2026-12-21.md)：本周归位、模板债务、证据与分享检查。
-- [12月14日知识库Review](wiki/local-knowledge-review-2026-12-14.md)：恢复上次未同步报告，历史结论保留。
 
-- [IES奖金池适用对象与口径](wiki/pdf-source-ies-sstip-2027.md)：SEC HTML条款已读，公司PDF403待重试，不计自动扫描可用数；[W47信息库快读](../daily/weekly-2026-W47.md)／[详细资料](../daily-report/weekly-2026-W47.md)按16—22日晨间重组，非专题周报。
+- [IES奖金池适用对象与口径](wiki/pdf-source-ies-sstip-2027.md)：SEC HTML条款已读，公司PDF403待重试，不计自动扫描可用数
 
 - [反馈、信任与实际改善](wiki/pdf-source-frontiers-feedback-trust-1999477.md)：48人虚拟工厂随机实验，区分短期信任、任务时间和实际行为；HTML方法与结果已读，9页PDF手工补录，不冒称自动扫描或完整精读。
 
@@ -22,7 +20,6 @@
 
 - [培训参与与工作安排](wiki/training-participation-work-design-2026-11.md)：22人质性访谈，先核任务、正常工时与替补；HTML指定段已读，PDF入库不等于精读。
 - [复工福利连续性](wiki/return-to-work-benefit-continuity-2026-11.md)：协议批准与未来复工、工资兑现分别核；兼职资格衔接不能仅看回岗人数。
-- [W45信息库快速导读](../daily/weekly-2026-W45.md)／[详细资料](../daily-report/weekly-2026-W45.md)：11月2—8日晨间比较、反例与日期纠正，非专题周报或独立效果验证。
 
 - [工程智能体与人工接手](wiki/engineering-agent-outcomes-2026-11.md)：已读HTML；公司自报非效果审计，首响不等于解决，额度、健康与难例转人需一起设计。
 - [客服AI人力分母](wiki/service-workforce-ai-denominators-2026-11.md)：已读官网URL工具解析；减员子样本、转岗、新专岗及回聘不相加，同波调查不当独立样本。
@@ -43,34 +40,21 @@
 
 - [同事AI成果、求教与协作成本](wiki/coworker-ai-comparison-2026-10.md)：14页PDF另行缓存，核指定段及第12页图像，非全文精读；无非AI对照，不强行增加依赖或给员工贴标签。
 
-- [W44信息库周报：快速导读](../daily/weekly-2026-W44.md) · [详细资料](../daily-report/weekly-2026-W44.md)：比较核验与停止、员工选择、评价用途和回报兑现；含29日编号口径的有日期更正，不改历史正文。
 
-- [10月信息库月报](../daily-report/monthly-2026-10.md)：跨周比较核验容量、培养任用、任务退出、治理接口与评价用途；29日计数表述更正见[11月1日采编报告](../daily-report/2026-11-01.md)，与专题月报分别治理。
 
-- [本地知识库定期 Review（2026-11-30）](wiki/local-knowledge-review-2026-11-30.md)：本周健康度 87/100；恢复完整仓库、完成180个公开PDF引用入库并升级4张重点卡，主要债务是130张模板卡、来源类型/日期、重试口径、历史重跑、重复映射和陈旧二级索引。
-- [本地知识库定期 Review（2026-11-23）](wiki/local-knowledge-review-2026-11-23.md)：本周健康度 88/100；10张重点PDF卡完成结构化，专题连续性和公开入口健康，主要债务仍是107张模板卡、来源类型/日期、18个重试页、历史重跑、重复映射和陈旧二级索引。
-- [本地知识库定期 Review（2026-11-09）](wiki/local-knowledge-review-2026-11-09.md)：本周健康度 87/100；新增沉淀、专题连续性和公开入口健康，主要债务仍是 PDF 初筛模板、来源类型、日期／生命周期、历史重跑、重复映射和陈旧二级索引。
-- [本地知识库定期 Review（2026-11-02）](wiki/local-knowledge-review-2026-11-02.md)：本周健康度 86/100；近期归位、结构化卡片、专题连续性和公开入口健康，主要债务为 PDF 初筛模板、来源类型、日期／生命周期、历史重跑和重复映射。
-- [本地知识库定期 Review（2026-10-26）](wiki/local-knowledge-review-2026-10-26.md)：本周健康度 85/100；近期专题、公开入口和人编卡片保护改善，主要债务为 PDF 初筛模板、来源类型、日期／生命周期、历史重跑和重复映射。
 - [AIGW：AI 企业劳动力架构九案例](wiki/pdf-source-gaeedu-public-files-s3-us-east-2-amazonaws-com-workforce-architecture-for-enterprise-9-cases.md)：九域工作架构诊断；已核读关键章节并保留目的性样本、员工结果和底层来源边界。
 - [NAB：简化运营模式与 FY27 人员调整公告](wiki/pdf-source-announcements-asx-com-au-075j9bxq1wc620.md)：正式计划可支持人员流动、员工支持和重组成本，不支持 AI 归因或实施成效。
 
 - [Iowa学徒激励与培养支持](wiki/iowa-launchra-incentives-2026.md)：6页公开条款已缓存，核前3页和第2页图像；资金条件不等于培养效果。
 - [HR服务与交付接口](wiki/hr-service-interfaces-2026-10-05.md)：11月2日补针对性支持不等于无限接管；维护、人工升级和答疑分别配正常工时，不增加监控或强行任务依赖。
-- [W43信息库周报：快速导读](../daily/weekly-2026-W43.md) · [详细资料](../daily-report/weekly-2026-W43.md)：覆盖19—25日晨间，比较资源、旧任务退出、阶段区分和复杂度考核；与专题周报独立。
 - [Jobstreet新加坡AI招聘广告：职责样例与方法](wiki/jobstreet-ai-gauge-sg-2026.md)：已核25页报告指定职责样例与方法页，广告词频不等于实际聘用或工资；非全文精读。
 
-- [本地知识库定期 Review（2026-10-19）](wiki/local-knowledge-review-2026-10-19.md)：本周健康度 83/100；近期内容归位与公开入口健康，主要债务为 PDF 模板卡、来源类型、生命周期口径、10 月 12 日专题重跑和重复映射。
 
-- [W42信息库周报：快速导读](../daily/weekly-2026-W42.md) · [详细资料](../daily-report/weekly-2026-W42.md)：覆盖10月12—18日晨间，比较工作接手、学习支持、职业机会与报酬口径，保留方法与净收益缺口。
 
-- [本地知识库定期 Review（2026-10-12）](wiki/local-knowledge-review-2026-10-12.md)：本周健康度 82/100；近期研究表达与公开入口健康，主要债务为 PDF 阅读状态冲突、模板卡、来源类型、生命周期、过时索引与历史专题重跑。
 
-- [9月四专题阶段性月报（速读）](../specials/ai-org-talent-mechanism/monthly/2026-09-quick.html) · [详细版](../specials/ai-org-talent-mechanism/monthly/2026-09-detailed.html)：AI来了，工作到底该怎么改？先解释经理、团队、岗位和升职四个问题，再看案例和建议。9月30日截止，10月9日补编并改写表达；与信息库月报分开维护。
 
 - [FICO重组披露：层级、岗位与实施边界](wiki/pdf-source-fico-restructuring-2026-10-06.md)：已核读三页文字；公开PDF下载403待重试，区分正式计划与实际效果。
 
-- [本地知识库定期 Review（2026-10-05）](wiki/local-knowledge-review-2026-10-05.md)：本周健康度 82/100；近期机制页与公开入口健康，主要债务为 PDF 精读、来源类型、生命周期口径、历史专题重跑和过时二级索引。
 - [HR服务与交付接口](wiki/hr-service-interfaces-2026-10-05.md)：区分知识维护、人工求助与交付责任；10月9日补充学习支持、质疑权限与承接容量。
 
 - [采用、收益与兑现边界](wiki/adoption-value-boundaries-2026-10-04.md)：区分采用、净收益与实际工作约定，连接W40信息库周报。
@@ -82,15 +66,12 @@
 - [岗位责任、人工承接与收益分配](wiki/role-handoff-rewards-2026-10-01.md)：自动化之后同时检查角色清晰、例外容量与员工收益。
 
 - [机会、能力证据与用途边界](wiki/opportunity-evidence-purpose-2026-09-30.md)：先提供成长条件，再解释评价证据，明确数据用途。
-- [9月信息库月报](../daily-report/monthly-2026-09.md)：按工作问题比较案例、冲突与10月追踪项；截止30日晨间，保留26日缺口。
 
 - [从项目选择到资源兑现](wiki/project-selection-resource-movement-2026-09-29.md)：连接场景筛选、资源转向与员工工作负担，不把任命和招聘当实施成效。
 
 - [学习与控制的闭环](wiki/learning-and-control-2026-09-28.md)：区分参与记录与实际结果，连接实践机会、停止权限和岗位资源。
 
-- [本地知识库定期 Review（2026-09-28）](wiki/local-knowledge-review-2026-09-28.md)：本周健康度 81/100；仓库与公开入口健康，主要债务为 PDF 精读、来源分类、生命周期口径和历史专题补跑。
 - [任务变化、能力证据与执行权限](wiki/task-evidence-controls-2026-09-27.md)：区分任务重设计、技能证据和岗位意图，保留边界。
-- [W39快速导读](../daily/weekly-2026-W39.md) · [W39详细资料](../daily-report/weekly-2026-W39.md)：覆盖本周六个已入库信息日，明确26日交付缺口。
 
 - [工作重设计的责任、时间与决定权](wiki/work-redesign-evidence-2026-09-25.md)：连接流程责任、团队授权与学习机会，保留使用考核的反向检验。
 
@@ -103,8 +84,6 @@
 - [人才定价与学习机会](wiki/price-and-learning-evidence-2026-09-21.md)：用同口径岗位比较、项目贡献证据和有反馈的实践，避免AI标签替代人才判断。
 
 
-- [本地知识库定期 Review（2026-09-21）](wiki/local-knowledge-review-2026-09-21.md)：本周健康度 82/100；近期机制页已结构化，主要债务为 PDF 精读、来源类型、生命周期和历史专题补跑。
-- [W38快速导读](../daily/weekly-2026-W38.md) · [W38详细资料](../daily-report/weekly-2026-W38.md)：截至9月20日晨间，按工作价值聚合本周材料，不代替四专题周报。
 - [责任、能力与授权边界](wiki/capability-and-authority-2026-09-20.md)：把专家合作、业务支持与数据用途转成试点前检查。
 
 - [岗位责任与证据：知识治理、薪酬比较和外部监督](wiki/role-charters-and-evidence-2026-09-19.md)：连接职责、同岗薪酬比较与监督权限，不将公告或关联关系写成成效。
@@ -117,7 +96,6 @@
 
 - [岗位价格与责任设计](wiki/role-price-and-control-2026-09-15.md)：区分市场价格、复合责任与人机授权问题，避免用新增岗位族解决不同诉求。
 
-- [W37信息库快速导读](../daily/weekly-2026-W37.md) · [详细资料](../daily-report/weekly-2026-W37.md)：聚合9月7—13日管理支持、权责与收益分配，不把收录数量当作独立新事件。
 - [AI责任与员工负担](wiki/ai-decision-workload-2026-09-14.md)：四个实施前检查，区分咨询建议、招聘意图与员工体验。
 - [AI组织设计的三个配套：授权、监督与支持](wiki/ai-authority-support-2026-09-13.md)：把可核承诺、咨询建议与招聘意图区分，沉淀试点的决策权、独立核验和员工支持问题。
 - [AI采用之后：责任、支持与人员去向](wiki/ai-work-allocation-2026-09-12.md)：把业务责任、员工支持、人员再配置与变更参与连接起来；保留薪酬统计年代纠偏。
@@ -127,13 +105,11 @@
 | # | 标题 | 来源 | 日期 | 标签 |
 |---|------|------|------|------|
 | 1 | [腾讯 WXG 取消“组长负责制”与项目负责制试点](wiki/tencent-wxg-project-owner-reform-2026-05.md) | 中国企业家 / 腾讯官方财报等 | 2026-05-22 | 腾讯, WXG, 项目负责制, AI组织变革 |
-| 2 | [知识库主题分类与去重治理建议](wiki/knowledge-taxonomy-dedup-review-2026-05-22.md) | OD Intelligence Center | 2026-05-22 | 知识管理, 去重, 分类体系 |
 | 3 | [Obsidian 本地知识库全量覆盖索引与主题沉淀](wiki/obsidian-vault-full-source-map-2026-05-22.md) | 本地 Obsidian | 2026-05-22 | Obsidian, 全量索引, 知识管理, AI组织设计 |
 | 4 | [Microsoft：2026 Work Trend Index Annual Report](wiki/pdf-source-microsoft-2026-work-trend-index.md) | Microsoft WorkLab | 2026-05-05 | Agent, Frontier Firm, 组织准备度, 人机协作 |
 | 5 | [McKinsey：AI-first 时代端到端技术 workforce 设计](wiki/pdf-source-mckinsey-2026-ai-first-technology-workforce.md) | McKinsey & Company | 2026-04-06 | 技术组织, Agentic AI, CIO, 技术人才 |
 | 6 | [AI 能力标准、考核与员工盘点研究](wiki/ai-capability-assessment-employee-inventory-research-2026-05-19.md) | Local Research | 2026-05-19 | AI能力框架, 员工盘点, AI治理, 技能组织 |
 | 7 | [Zapier 全公司 AI 实施复盘](wiki/zapier-ai-implementation-retrospective-local-2026-05-20.md) | Local Research | 2026-05-20 | Zapier, AI-first, 组织变革, AI fluency |
-| 8 | [知识库定期 Review 基线报告](wiki/local-knowledge-review-2026-05-22.md) | OD Intelligence Center | 2026-05-22 | 知识管理, 定期Review, 资料治理 |
 | 9 | [McKinsey：The State of Organizations 2026](wiki/pdf-source-mckinsey-2026-the-state-of-organizations.md) | McKinsey & Company | 2026-02 | AI组织设计, 组织转型, 绩效管理, 领导力 |
 | 10 | [标杆研究更新：AI如何重塑组织设计](wiki/benchmark-ai-org-design-update-2026-05-08.md) | OD Intelligence Center | 2026-05-08 | AI组织设计, 人才发展机制, 飞轮复盘 |
 | 11 | [LLM Wiki：OD 情报中心知识库运维方法](wiki/karpathy-llm-wiki-method.md) | Karpathy + Obsidian | 2026-05-13 | 知识管理, LLM Wiki |
@@ -160,30 +136,15 @@
 | 32 | [BCG: AI转型本质上是劳动力转型](summaries/r001-bcg-zh.md) | BCG | 2026-02 | AI转型, 10-20-70法则 |
 | 33 | [Deloitte: 企业AI应用现状](summaries/r002-deloitte-zh.md) | Deloitte | 2025 | 数字化转型, AI战略 |
 | 34 | [HR Analytics: Top 10 AI Solutions](summaries/r003-hr-analytics-ai-zh.md) | HR Analytics Trends | 2025 | HR Analytics, 人才发展 |
-| 35 | [本地知识库定期 Review（2026-06-29）](wiki/local-knowledge-review-2026-06-29.md) | OD Intelligence Center | 2026-06-29 | 知识管理, 定期Review, 资料治理 |
-| 36 | [本地知识库定期 Review（2026-07-06）](wiki/local-knowledge-review-2026-07-06.md) | OD Intelligence Center | 2026-07-06 | 知识管理, 定期Review, 资料治理 |
 | 37 | [微信公众号「AI组织进化论」候选来源池](wiki/wechat-ai-org-evolution-intake.md) | 微信公众号「AI组织进化论」 | 2026-06-30 | AI组织设计, 人才密度, 微信公众号, 待核验 |
 | 38 | [大厂 HR：AI 时代招聘标准与人才画像变化](wiki/bigtech-hr-ai-era-hiring-talent-2026.md) | 定焦One / 钛媒体 / 腾讯新闻 / 36氪 | 2026-05-19 | AI时代人才, 招聘标准, 人才密度, 复合型人才 |
 | 39 | [HBR：AI 时代绩效管理需要新的度量对象](wiki/hbr-ai-era-performance-metrics-2026.md) | Harvard Business Review | 2026-07-06 | 绩效管理, 人机协作, Agent治理, 晋升机制 |
 | 40 | [阿里、腾讯、字节 AI 组织路线对比线索](wiki/36kr-china-bigtech-ai-org-routes-2026.md) | Tech星球 / 36氪 | 2026-07-15 | AI组织设计, 决策权, 人才配置, 待验证 |
-| 41 | [本地知识库定期 Review（2026-08-03）](wiki/local-knowledge-review-2026-08-03.md) | OD Intelligence Center | 2026-08-03 | 知识管理, 定期Review, PDF入库, People/HR, AI fluency |
-| 42 | [本地知识库定期 Review（2026-08-10）](wiki/local-knowledge-review-2026-08-10.md) | OD Intelligence Center | 2026-08-10 | 知识管理, 定期Review, PDF入库, People/HR, AI fluency |
-| 43 | [本地知识库定期 Review（2026-08-18）](wiki/local-knowledge-review-2026-08-18.md) | OD Intelligence Center | 2026-08-18 | 知识管理, 定期Review, PDF入库, People/HR, AI fluency |
 | 44 | [Cisco：AI 智能体如何重写网络安全岗位、技能与人才入口](wiki/cisco-ai-agents-cybersecurity-workforce-2026.md) | Cisco AI Workforce Consortium | 2026-08-20 | 网络安全, AI技能, 人才管道, 岗位架构, 薪酬信号 |
-| 45 | [本地知识库定期 Review（2026-08-24）](wiki/local-knowledge-review-2026-08-24.md) | OD Intelligence Center | 2026-08-24 | 知识管理, 定期Review, PDF入库, People/HR, AI fluency |
 | 46 | [从“有模型”到“有产品”：Tibo 的研究—产品组织机制](wiki/tibo-research-product-org-mechanism-2026-08-26.md) | Tibo 访谈 / OpenAI / Google DeepMind / 组织研究 | 2026-08-26 | 研究产品协同, 决策权, 资源配置, 监督瓶颈 |
-| 47 | [本地知识库定期 Review（2026-08-31）](wiki/local-knowledge-review-2026-08-31.md) | OD Intelligence Center | 2026-08-31 | 知识管理, 定期Review, PDF入库, People/HR, AI fluency |
 | 48 | [BCG：为什么 AI 试点很少产生真实业务价值](wiki/pdf-source-bcg-2026-08-why-ai-pilots-rarely-deliver-value.md) | Boston Consulting Group | 2026-08-31 | AI组织设计, 端到端流程, 运营模型, 价值实现 |
 
 | 49 | [研究自动化测量与净收益边界](wiki/openai-research-measurement-2026-09-06.md) | OpenAI / OD 情报中心 | 2026-09-07 | 研究生产率, 人工审查 |
-| 50 | [W36 信息库快读](../daily/weekly-2026-W36.md) | OD 情报中心 | 2026-09-07 | 周报, 决策提示 |
-| 51 | [W36 信息库详细资料](../daily-report/weekly-2026-W36.md) | OD 情报中心 | 2026-09-07 | 周报, 案例, 应用试验 |
-| 52 | [本地知识库定期 Review（2026-09-21）](wiki/local-knowledge-review-2026-09-21.md) | OD Intelligence Center | 2026-09-21 | 知识管理, 定期Review, PDF入库, People/HR, AI fluency |
-| 53 | [本地知识库定期 Review（2026-09-28）](wiki/local-knowledge-review-2026-09-28.md) | OD Intelligence Center | 2026-09-28 | 知识管理, 定期Review, PDF入库, People/HR, AI fluency |
-| 54 | [本地知识库定期 Review（2026-10-05）](wiki/local-knowledge-review-2026-10-05.md) | OD Intelligence Center | 2026-10-05 | 知识管理, 定期Review, PDF入库, People/HR, AI fluency |
-| 55 | [本地知识库定期 Review（2026-10-12）](wiki/local-knowledge-review-2026-10-12.md) | OD Intelligence Center | 2026-10-12 | 知识管理, 定期Review, PDF入库, People/HR, AI fluency |
-| 56 | [本地知识库定期 Review（2026-10-19）](wiki/local-knowledge-review-2026-10-19.md) | OD Intelligence Center | 2026-10-19 | 知识管理, 定期Review, PDF入库, People/HR, AI fluency |
-| 57 | [本地知识库定期 Review（2026-10-26）](wiki/local-knowledge-review-2026-10-26.md) | OD Intelligence Center | 2026-10-26 | 知识管理, 定期Review, PDF入库, People/HR, AI fluency |
 
 ## 概念页
 

@@ -193,7 +193,7 @@
 2. `digest.md`：核对 Cognizant 既有4月／7月实践和8月“双职族人才加速器”、Cornerstone 5月 Workforce AI／技能可见性，避免把旧平台和旧培养重新算今日新增。
 3. `specials/ai-org-talent-mechanism/2026-10-06/`—`2026-10-19/` 的专题二：去重培训、技能图谱、任务相邻、项目机会、AI薪酬与候选人体验判断。
 4. `knowledge/wiki/zapier-ai-fluency-rubric-v2-2026.md`：识别与面试基线；工作样本应看核心工作嵌入、可重复系统、可测影响、责任与学习斜率。
-5. `knowledge/wiki/local-knowledge-review-2026-10-19.md`、`knowledge/catalog.json` 与 `knowledge/index.md`：知识状态与重复项校准；未把模板卡或未读PDF当成证据。
+5. `operations/knowledge-reviews/local-knowledge-review-2026-10-19.md`、`knowledge/catalog.json` 与 `knowledge/index.md`：知识状态与重复项校准；未把模板卡或未读PDF当成证据。
 6. `operations/information-editorial-standard.md`、`specials/ai-org-talent-mechanism/research-protocol.md`：信息库协作边界、证据分层、人本护栏与反例要求。
 
 ### 9.3 外部检索词记录

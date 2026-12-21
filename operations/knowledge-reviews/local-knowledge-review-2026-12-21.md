@@ -40,7 +40,7 @@ status: 本地审查完成；远端同步受网络及自动审批阻塞
 1. 恢复12月14日历史报告和四张人工整理卡：OPM原晋升备忘录、Wipro/Designit整合、两份三未信安期权程序材料。仅恢复既有研究，不称本周重新精读；同步目录和索引。
 2. 恢复覆盖审计的窗口修复与回归用例：今日目录尚未生成且未到18:00时显示scheduled，避免误报缺日。
 3. 恢复旧daily-report/digest.json的历史快照标记与当前替代入口，保留48条历史记录；不静默删除。
-4. 为[OPM FAQ](pdf-source-opm-gov-time-in-grade-final-rule-frequently-asked-questions-for-agencies.md)补写中文判断、阅读范围、L2证据和不可外推边界。它能说明制度设计，不能证明晋升更快、更公平或员工已经受益。
+4. 为[OPM FAQ](../../knowledge/wiki/pdf-source-opm-gov-time-in-grade-final-rule-frequently-asked-questions-for-agencies.md)补写中文判断、阅读范围、L2证据和不可外推边界。它能说明制度设计，不能证明晋升更快、更公平或员工已经受益。
 5. 刷新PDF引用、catalog/index/log、知识状态、信息状态、专题状态和覆盖审计。保留既有重复ID与原件，避免破坏历史链接。
 
 ## 问题与优先级

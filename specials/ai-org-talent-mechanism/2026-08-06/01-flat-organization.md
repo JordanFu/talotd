@@ -262,6 +262,6 @@ Google 的对内公开话术包含四层：
 17. [`digest.md`](../../../digest.md)：历史信息总汇；用于回溯 GitLab、Workday、中国大厂和中层角色叙事，不作本日新增。
 18. [`2026-08-05 专题一`](../2026-08-05/01-flat-organization.md)与[`2026-W31 详版`](../weekly/2026-W31-detailed.md)：近端判断、反例和搜索缺口。
 19. [`滚动基线`](../baseline/01-flat-organization.md)、[`专题基线`](../topics/flat-organization/baseline.md)、[`证据地图`](../topics/flat-organization/evidence-map.md)与[`开放问题`](../topics/flat-organization/open-questions.md)：稳定判断与不可越界边界。
-20. [`腾讯 WXG 项目负责制知识卡`](../../../knowledge/wiki/tencent-wxg-project-owner-reform-2026-05.md)、[`六家大厂中层案例复核`](../../../knowledge/summaries/wechat-six-giants-middle-management-2026-07.md)、[`本地知识源复核`](../../../knowledge/wiki/local-knowledge-review-2026-08-03.md)：国内案例与证据等级校准。
+20. [`腾讯 WXG 项目负责制知识卡`](../../../knowledge/wiki/tencent-wxg-project-owner-reform-2026-05.md)、[`六家大厂中层案例复核`](../../../knowledge/summaries/wechat-six-giants-middle-management-2026-07.md)、[`本地知识源复核`](../../../operations/knowledge-reviews/local-knowledge-review-2026-08-03.md)：国内案例与证据等级校准。
 
 > 最终事实边界：今天升级的是“战略—经营责任拆分和日常经营接口集中”这一组织动作，不是“Google 已经减少中层”或“扁平化已经提效”。任何管理建议都必须经本地流程试点、员工验证和多周期指标后，才能从 L2-L3 机制假设升级为 L4 可复制做法。

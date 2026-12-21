@@ -20,7 +20,7 @@ status: 已完成本地巡检；含 PDF 自动入库结果、问题分级与下�
 ## 已确认的积极变化
 
 1. **仓库同步能力正常。** 当前 HEAD 位于 `main`，远端同步正常，已不是上周那种残缺工作树。
-2. **状态页已追平已存在日报。** [`operations/info-library-status.md`](../../operations/info-library-status.md) 现在显示最新日期 `2026-06-18`，与当前 `daily/` 最新日期一致，说明上周“状态页滞后日报”的问题已消除。
+2. **状态页已追平已存在日报。** [`operations/info-library-status.md`](../info-library-status.md) 现在显示最新日期 `2026-06-18`，与当前 `daily/` 最新日期一致，说明上周“状态页滞后日报”的问题已消除。
 3. **公开 PDF 已形成中文结构化骨架。** 新入库的 WEF、AIHR、BCG AI-First Organization、Anthropic 等卡片至少具备“一句话判断、核心内容、相关性、后续任务”等中文结构。
 4. **本轮修复了两项低风险治理问题。** 腾讯两份 PDF 卡片已改成中文标题；公开知识库中带出的本地私有扫描地址已移除。
 
@@ -40,9 +40,9 @@ status: 已完成本地巡检；含 PDF 自动入库结果、问题分级与下�
 4. **大量 PDF 卡片仍是“结构化初筛”，不是“结论化精读”。**
    多份卡片仍保留 `date: 待核验`、`待评估：需精读后确定`、`线索层优先` 等标记，说明知识库吸纳来源的速度快于把来源升级成复用知识的速度。
 5. **索引命名质量不稳定。**
-   虽然腾讯两条已修复，但 [`knowledge/index.md`](../index.md) 附近仍有 `netflix culture`、`engineering progression framework v2 0`、`6456498`、`0000050863 26 000011` 这类文件名式标题，影响检索和去重。
+   虽然腾讯两条已修复，但 [`knowledge/index.md`](../../knowledge/index.md) 附近仍有 `netflix culture`、`engineering progression framework v2 0`、`6456498`、`0000050863 26 000011` 这类文件名式标题，影响检索和去重。
 6. **知识日志噪声偏高。**
-   [`knowledge/log.md`](../log.md) 开始的多轮 PDF 入库记录对同一报告反复记账，已不适合作为快速巡检入口。
+   [`knowledge/log.md`](../../knowledge/log.md) 开始的多轮 PDF 入库记录对同一报告反复记账，已不适合作为快速巡检入口。
 
 ### P3
 

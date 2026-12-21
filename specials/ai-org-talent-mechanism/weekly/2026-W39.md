@@ -277,7 +277,7 @@
 
 - [9/19 总览](../2026-09-19/00-overview.md)至[9/24 总览](../2026-09-24/00-overview.md)、各日四专题与 `research-audit.md`：正式专题加工链。
 - `digest.md`、`daily/2026-09-19.md` 至 `2026-09-25.md`、`daily-report/`：补充、去重与次晨接收；不增加独立来源根。
-- `knowledge/catalog.json` 截至 9 月 25 日共 183 条报告记录；[9/21 知识库 Review](../../../knowledge/wiki/local-knowledge-review-2026-09-21.md)健康度 82／100（warn）。
+- `knowledge/catalog.json` 截至 9 月 25 日共 183 条报告记录；[9/21 知识库 Review](../../../operations/knowledge-reviews/local-knowledge-review-2026-09-21.md)健康度 82／100（warn）。
 - `daily-report/digest.json` 仍停在 7 月 20 日；根目录职级追踪档案仍停在 5 月 22 日，不能承担 W39 实时判断。
 - [W38 CEO 周报](./2026-W38.md)与滚动基线：用于判断增强／削弱／修正，不作为本周独立来源。
 

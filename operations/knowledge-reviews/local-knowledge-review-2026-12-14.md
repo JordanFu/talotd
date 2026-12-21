@@ -31,7 +31,7 @@ status: 已完成本地检查与低风险修复；远端写入受审批策略阻
 
 - **归位正确。** 本周新增22份raw、20张PDF来源卡，位于`knowledge/raw/`与`knowledge/wiki/`；信息日报、采编报告和四专题分别留在`daily/`、`daily-report/`和`specials/ai-org-talent-mechanism/`。数量差异来自已有卡片后补原件，不能按新增raw数计算新增知识结论。
 - **已有4张近期非模板卡保留明确边界。** ECB卡区分任务情景的预期与真实现场效果；传音卡区分董事会决议、股东会批准和授予；EEOC卡只确认会议取消程序；法院隐私监督人卡保留实际核读范围，均不把原件存在当作已验证效果。
-- **本轮补齐4张高价值卡。** [OPM晋升门槛](pdf-source-opm-gov-elimination-of-time-in-grade-requirements-for-general-schedule-promotions.md)、[Wipro/Designit业务边界](pdf-source-nsearchives-nseindia-com-cslogin-11122026160034-pr.md)、[三未信安考核与申诉](pdf-source-static-cninfo-com-cn-1224971590.md)、[三未信安授予登记](pdf-source-static-cninfo-com-cn-1225109404.md)，均补中文判断、发布日期、来源类型、阅读范围、证据边界、员工影响及下一步证据；同步catalog和索引。
+- **本轮补齐4张高价值卡。** [OPM晋升门槛](../../knowledge/wiki/pdf-source-opm-gov-elimination-of-time-in-grade-requirements-for-general-schedule-promotions.md)、[Wipro/Designit业务边界](../../knowledge/wiki/pdf-source-nsearchives-nseindia-com-cslogin-11122026160034-pr.md)、[三未信安考核与申诉](../../knowledge/wiki/pdf-source-static-cninfo-com-cn-1224971590.md)、[三未信安授予登记](../../knowledge/wiki/pdf-source-static-cninfo-com-cn-1225109404.md)，均补中文判断、发布日期、来源类型、阅读范围、证据边界、员工影响及下一步证据；同步catalog和索引。
 - **发现并处理日期冲突。** OPM本地缓存图像写2027年1月17日，当前在线备忘录与[正式规则DATES](https://www.govinfo.gov/content/pkg/FR-2026-10-19/html/2026-21319.htm)写1月19日。来源卡记录版本差异、采用正式规则日期；不覆盖旧原件，也不宣称已经生效。
 - **按事实根区分证据。** 三未信安两份旧材料提供同一计划的考核与登记阶段，不作为12月新增授予；Wipro统一业务品牌不证明岗位消失、减层、薪酬变化或员工净减负。
 
