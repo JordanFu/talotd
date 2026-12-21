@@ -8807,9 +8807,9 @@
       "uploadDate": "2026-12-15",
       "description": "WGU Workforce Decoded 2026 Washington 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计、人才发展。相关性：待评估：需精读后确定。",
       "summaryFile": "./knowledge/wiki/pdf-source-wgu-edu-wgu-workforce-decoded-2026-washington.md",
-      "rawFile": "",
+      "rawFile": "./knowledge/raw/wgu-edu-wgu-workforce-decoded-2026-washington.pdf",
       "fileName": "wgu-edu-wgu-workforce-decoded-2026-washington.pdf",
-      "fileSize": "download pending",
+      "fileSize": "211638 bytes",
       "tags": [
         "PDF自动入库",
         "AI组织设计",
@@ -9210,21 +9210,47 @@
       "publisher": "opm.gov",
       "sourceType": "official-primary",
       "topics": [
-        "AI组织设计"
+        "晋升",
+        "人才发展",
+        "组织机制"
       ],
       "date": "",
-      "uploadDate": "2026-12-21",
+      "uploadDate": "2026-12-20",
       "description": "取消统一等待期，不代表自动晋升；需要把资格、胜任证据和一致程序分开。",
       "summaryFile": "./knowledge/wiki/pdf-source-opm-gov-time-in-grade-final-rule-frequently-asked-questions-for-agencies.md",
-      "rawFile": "",
+      "rawFile": "./knowledge/raw/opm-gov-time-in-grade-final-rule-frequently-asked-questions-for-agencies.pdf",
       "fileName": "opm-gov-time-in-grade-final-rule-frequently-asked-questions-for-agencies.pdf",
-      "fileSize": "download pending",
+      "fileSize": "124273 bytes",
       "tags": [
         "PDF自动入库",
         "AI组织设计",
         "opm.gov"
       ],
       "originalUrl": "https://www.opm.gov/chcoc/latest-memos/time-in-grade-final-rule-frequently-asked-questions-for-agencies.pdf"
+    },
+    {
+      "id": "p251",
+      "title": "dp19162",
+      "originalTitle": "dp19162",
+      "author": "docs.iza.org",
+      "publisher": "docs.iza.org",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-21",
+      "description": "dp19162 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-docs-iza-org-dp19162.md",
+      "rawFile": "./knowledge/raw/docs-iza-org-dp19162.pdf",
+      "fileName": "docs-iza-org-dp19162.pdf",
+      "fileSize": "1124496 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "docs.iza.org"
+      ],
+      "originalUrl": "https://docs.iza.org/dp19162.pdf"
     }
   ]
 }

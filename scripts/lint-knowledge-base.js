@@ -156,6 +156,11 @@ function main() {
   const duplicateSummaryFiles = duplicateReportSummaryFiles(catalog.reports || []);
   const warnings = [];
   const criticalIssues = [];
+  const misplacedReports = summaryFiles.filter((entry) =>
+    /(?:local-knowledge-review-|knowledge-taxonomy-dedup-review-|^info-(?:weekly|monthly)-|^topic-(?:weekly|monthly)-)/.test(entry.id)
+    || /(?:operations\/knowledge-reviews\/|(?:daily|daily-report)\/(?:weekly|monthly)-|specials\/[^/]+\/(?:weekly|monthly)\/)/.test(entry.summaryFile));
+  if (misplacedReports.length) criticalIssues.push(`知识库混入 ${misplacedReports.length} 份巡检或周期报告；请归回运营记录或已有报告空间。`);
+
 
   if (privatePathLeaks.length > 0) criticalIssues.push(`发现 ${privatePathLeaks.length} 处本地绝对路径或私有路径泄露。`);
   if (missingSummaryFiles.length > 0) criticalIssues.push(`发现 ${missingSummaryFiles.length} 个 catalog summaryFile 缺失或指向不存在文件。`);

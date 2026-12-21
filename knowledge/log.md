@@ -589,7 +589,7 @@
 
 ## [2026-12-21] ingest | 日报 PDF 证据源自动入库
 - 从 daily、daily-report、specials、analysis 中扫描 PDF URL，按知识库 Raw/Wiki/Catalog 规则自动建档。
-- 本次识别 242 个唯一 PDF 来源：223 个已下载原始 PDF，19 个保留 URL 与引用上下文待重试。
+- 本次识别 243 个唯一 PDF 来源：226 个已下载原始 PDF，17 个保留 URL 与引用上下文待重试。
 - 已下载：itb dia 6351 email 0（引用 4 次）
 - 已下载：itb lat dir ai 6454 web 0（引用 17 次）
 - 已下载：GoogleATLASv1（引用 7 次）
@@ -638,6 +638,7 @@
 - 已下载：任务扩展实验：工具辅助与独立理解分开看（引用 10 次）
 - 已下载：IZA：分工的产出、协调与学习取舍（引用 8 次）
 - 已下载：dp19102（引用 2 次）
+- 已下载：dp19162（引用 1 次）
 - 已下载：Mercer and Eightfold Pay for Skills（引用 2 次）
 - 已下载：new skill price（引用 3 次）
 - 已下载：12713325（引用 2 次）
@@ -763,7 +764,7 @@
 - 已下载：AI Implementation and Consulting Specialist Job Description（引用 1 次）
 - 已下载：Espresa：福利取得成本与参与的客户数据（引用 4 次）
 - 已下载：Experis AI规模化调查：旧岗扩责与新专业角色并存（引用 10 次）
-- 已下载：EY：Future of Pay Report 2026（引用 202 次）
+- 已下载：EY：Future of Pay Report 2026（引用 207 次）
 - 已下载：pip faq 2026（引用 6 次）
 - 已下载：美联储 AI与美国经济综述：初级就业信号主要来自被引研究（引用 9 次）
 - 已下载：Anthropic IPO 自由撰写招股材料：公开资本市场原件锚点（引用 1 次）
@@ -805,7 +806,7 @@
 - 已下载：OPM：高级职位名额与现有容量复核（引用 6 次）
 - 已下载：implementing the revised reduction in force regulations updated workforce reshaping handbook（引用 5 次）
 - 已下载：美国 OPM 高级专业人员绩效最终规则：季度复盘、复核权与集中校准（引用 12 次）
-- 待重试：time in grade final rule frequently asked questions for agencies（引用 1 次）
+- 已下载：time in grade final rule frequently asked questions for agencies（引用 1 次）
 - 已下载：orgvue ai research ebook 2026 final（引用 1 次）
 - 已下载：Payscale：2026 Compensation Best Practices Report（引用 20 次）
 - 已下载：For Every Future Report Pearson 1（引用 3 次）
@@ -825,17 +826,16 @@
 - 已下载：SKT智能体治理：真人责任、停止与退出（引用 16 次）
 - 待重试：it job family career ladder matrix software engineer（引用 1 次）
 - 已下载：Vistry区域重组：经营单元合并不等于管理层级减少（引用 1 次）
-- 待重试：WGU Workforce Decoded 2026 Washington（引用 1 次）
+- 已下载：WGU Workforce Decoded 2026 Washington（引用 1 次）
 - 已下载：四国电力：360试行与人才制度改革进展（引用 2 次）
 - 已下载：investor day presentation 2026（引用 16 次）
 - 已下载：2026072000261（引用 3 次）
 - 已下载：2026111600419 c（引用 11 次）
 - 已下载：美团2026年第三季度业绩公告：同内容镜像，未精读（引用 2 次）
 - 已下载：2026121700005（引用 1 次）
-
 ## [2026-12-20] ingest | 日报 PDF 证据源自动入库
 - 从 daily、daily-report、specials、analysis 中扫描 PDF URL，按知识库 Raw/Wiki/Catalog 规则自动建档。
-- 本次识别 215 个唯一 PDF 来源：199 个已下载原始 PDF，16 个保留 URL 与引用上下文待重试。
+- 本次识别 216 个唯一 PDF 来源：201 个已下载原始 PDF，15 个保留 URL 与引用上下文待重试。
 - 已下载：itb dia 6351 email 0（引用 4 次）
 - 已下载：itb lat dir ai 6454 web 0（引用 17 次）
 - 已下载：GoogleATLASv1（引用 7 次）
@@ -876,7 +876,7 @@
 - 已下载：东莞 AI 训练师竞赛：考核范围不是企业 AI fluency 或晋升标准（引用 17 次）
 - 已下载：任务扩展实验：工具辅助与独立理解分开看（引用 10 次）
 - 已下载：IZA：分工的产出、协调与学习取舍（引用 8 次）
-- 已下载：dp19102（引用 1 次）
+- 已下载：dp19102（引用 2 次）
 - 已下载：Mercer and Eightfold Pay for Skills（引用 2 次）
 - 已下载：new skill price（引用 3 次）
 - 已下载：12713325（引用 2 次）
@@ -989,7 +989,7 @@
 - 已下载：AI Implementation and Consulting Specialist Job Description（引用 1 次）
 - 已下载：Espresa：福利取得成本与参与的客户数据（引用 4 次）
 - 已下载：Experis AI规模化调查：旧岗扩责与新专业角色并存（引用 10 次）
-- 已下载：EY：Future of Pay Report 2026（引用 207 次）
+- 已下载：EY：Future of Pay Report 2026（引用 202 次）
 - 已下载：pip faq 2026（引用 6 次）
 - 已下载：美联储 AI与美国经济综述：初级就业信号主要来自被引研究（引用 9 次）
 - 已下载：2026081700406（引用 1 次）
@@ -1027,6 +1027,7 @@
 - 已下载：OPM：高级职位名额与现有容量复核（引用 6 次）
 - 已下载：implementing the revised reduction in force regulations updated workforce reshaping handbook（引用 5 次）
 - 已下载：美国 OPM 高级专业人员绩效最终规则：季度复盘、复核权与集中校准（引用 12 次）
+- 已下载：time in grade final rule frequently asked questions for agencies（引用 1 次）
 - 已下载：orgvue ai research ebook 2026 final（引用 1 次）
 - 已下载：Payscale：2026 Compensation Best Practices Report（引用 20 次）
 - 已下载：For Every Future Report Pearson 1（引用 3 次）
@@ -1045,7 +1046,7 @@
 - 已下载：SKT智能体治理：真人责任、停止与退出（引用 16 次）
 - 待重试：it job family career ladder matrix software engineer（引用 1 次）
 - 已下载：Vistry区域重组：经营单元合并不等于管理层级减少（引用 1 次）
-- 待重试：WGU Workforce Decoded 2026 Washington（引用 1 次）
+- 已下载：WGU Workforce Decoded 2026 Washington（引用 1 次）
 - 已下载：四国电力：360试行与人才制度改革进展（引用 2 次）
 - 已下载：investor day presentation 2026（引用 16 次）
 - 已下载：2026072000261（引用 1 次）

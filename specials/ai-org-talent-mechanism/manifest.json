@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:36:12.611Z",
+  "generatedAt": "2026-12-21T04:06:14.012Z",
   "module": "topic-projects",
   "project": {
     "id": "ai-org-talent-mechanism",
@@ -63,55 +63,50 @@
       "isFormal": false,
       "isFallback": false,
       "needsRerun": false,
-      "overview": null,
-      "overviewMarkdown": null,
-      "index": null,
+      "overview": "specials/ai-org-talent-mechanism/2026-12-21/00-overview.html",
+      "overviewMarkdown": "specials/ai-org-talent-mechanism/2026-12-21/00-overview.md",
+      "index": "specials/ai-org-talent-mechanism/2026-12-21/index.html",
       "topicReports": [
         {
           "title": "overview",
-          "markdown": null,
-          "html": null,
-          "exists": false
+          "markdown": "specials/ai-org-talent-mechanism/2026-12-21/00-overview.md",
+          "html": "specials/ai-org-talent-mechanism/2026-12-21/00-overview.html",
+          "exists": true
         },
         {
           "title": "flat-organization",
-          "markdown": null,
-          "html": null,
-          "exists": false
+          "markdown": "specials/ai-org-talent-mechanism/2026-12-21/01-flat-organization.md",
+          "html": "specials/ai-org-talent-mechanism/2026-12-21/01-flat-organization.html",
+          "exists": true
         },
         {
           "title": "talent-density",
-          "markdown": null,
-          "html": null,
-          "exists": false
+          "markdown": "specials/ai-org-talent-mechanism/2026-12-21/02-talent-density.md",
+          "html": "specials/ai-org-talent-mechanism/2026-12-21/02-talent-density.html",
+          "exists": true
         },
         {
           "title": "job-family-career-architecture",
-          "markdown": null,
-          "html": null,
-          "exists": false
+          "markdown": "specials/ai-org-talent-mechanism/2026-12-21/03-job-family-career-architecture.md",
+          "html": "specials/ai-org-talent-mechanism/2026-12-21/03-job-family-career-architecture.html",
+          "exists": true
         },
         {
           "title": "promotion-system",
-          "markdown": null,
-          "html": null,
-          "exists": false
+          "markdown": "specials/ai-org-talent-mechanism/2026-12-21/04-promotion-system.md",
+          "html": "specials/ai-org-talent-mechanism/2026-12-21/04-promotion-system.html",
+          "exists": true
         }
       ],
-      "missingRequired": [
-        "00-overview.md",
-        "01-flat-organization.md",
-        "02-talent-density.md",
-        "03-job-family-career-architecture.md",
-        "04-promotion-system.md"
-      ],
-      "hasFormalEntry": false,
+      "missingRequired": [],
+      "hasFormalEntry": true,
       "qualityGate": {
-        "path": null,
-        "status": "not-found"
+        "path": "specials/ai-org-talent-mechanism/quality/2026-12-21.md",
+        "status": "warn-or-unknown"
       },
       "qualityIssues": [
-        "未到今日 18:00 正式自动化运行时间"
+        "正文包含兜底/非决策稿/待正式重跑关键词",
+        "未到今日 18:00 正式自动化运行时间；现有内容仅作状态记录"
       ]
     },
     {
@@ -11055,17 +11050,17 @@
   ],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-21T04:02:22.721Z",
+    "checkedAt": "2026-12-21T04:06:37.087Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6783,
-    "externalWarnings": 21,
+    "firstPartyChecked": 6813,
+    "externalWarnings": 24,
     "brokenCount": 0,
     "publicScanBridge": [
       {
         "ok": false,
         "hardBroken": false,
         "status": null,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-20.html",
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-21.html",
         "reason": "network check warning: fetch failed"
       },
       {
@@ -11073,13 +11068,6 @@
         "hardBroken": false,
         "status": null,
         "url": "https://jordanfu.github.io/org-intelligence-info/",
-        "reason": "network check warning: fetch failed"
-      },
-      {
-        "ok": false,
-        "hardBroken": false,
-        "status": null,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-21.html",
         "reason": "network check warning: fetch failed"
       }
     ]

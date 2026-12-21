@@ -3,10 +3,10 @@ title: OPM晋升资格FAQ：等待期、胜任证据与一致程序
 source: U.S. Office of Personnel Management
 date: 待核验
 ingested: 2026-12-21
-sourceFile:
+sourceFile: ../raw/opm-gov-time-in-grade-final-rule-frequently-asked-questions-for-agencies.pdf
 sourceUrl: https://www.opm.gov/chcoc/latest-memos/time-in-grade-final-rule-frequently-asked-questions-for-agencies.pdf
 tags: [晋升, 人才发展, 组织机制]
-status: 已索引来源，PDF下载待重试
+status: 已缓存原始PDF，已核第1—5页相关问答
 ---
 
 # OPM晋升资格FAQ：等待期、胜任证据与一致程序
@@ -17,7 +17,7 @@ status: 已索引来源，PDF下载待重试
 
 ## 核心内容与阅读边界
 
-- 已核官方PDF在线解析第1—5页相关问答，未完成第6页核读；本地下载403，不能标记原件已入库。发布日期待核，不以生效日代替。
+- 已核官方PDF在线解析第1—5页相关问答，未完成第6页核读；先前本地下载403；本轮合并远端已缓存原件并核对PDF文件头。发布日期待核，不以生效日代替。
 - 第1页列生效日为2027年1月19日；第2—3页说明资格放宽不构成晋升权利，仍需岗位、经费和胜任证据。
 - 第4—5页强调预先书面标准、一致适用和既有申诉程序；不得为个别人临时设等待期。
 
@@ -31,7 +31,7 @@ L2：官方实施指引的事实观察，未证明公平或员工收益改善。
 
 ## 关联与下一步
 
-关联[OPM原备忘录及日期纠正](pdf-source-opm-gov-elimination-of-time-in-grade-requirements-for-general-schedule-promotions.md)。补缓存、第6页和发布日期；追踪实际执行与机会分布。
+关联[OPM原备忘录及日期纠正](pdf-source-opm-gov-elimination-of-time-in-grade-requirements-for-general-schedule-promotions.md)。补读第6页并核发布日期；追踪实际执行与机会分布。
 
 ## 被引用位置
 
