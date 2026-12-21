@@ -1,7 +1,7 @@
 # AI 组织设计知识库 — 索引
 
 > 按 Karpathy LLM Wiki 模式维护 · LLM 负责更新 · 人类负责审核
-> 最后更新: 2026-12-21
+> 最后更新: 2026-12-22
 
 ---
 
@@ -238,7 +238,7 @@
 | [任务扩展实验：工具辅助与独立理解分开看](wiki/pdf-source-docs-iza-org-dp18999.md) | Hanna Brosch等、IZA讨论论文 | 把任务辅助表现与岗位独立责任分开，能比单看成品更具体地发现带教需要。 | L2；旧研究，非普遍成效 | 导论、实验设计、主要结果及限制；106页含附录未逐页精读，引用 10 次 |
 | [IZA：分工的产出、协调与学习取舍](wiki/pdf-source-docs-iza-org-dp19032.md) | IZA | 分工、协调与同事学习 | 摘要、引言、数据方法、同事缺勤识别及情境实验已读，主编核封面与摘要；99页附录未逐页核查。 | 已下载并形成限定范围摘要，引用 8 次 |
 | [dp19102](wiki/pdf-source-docs-iza-org-dp19102.md) | docs.iza.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
-| [dp19162](wiki/pdf-source-docs-iza-org-dp19162.md) | docs.iza.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
+| [dp19162](wiki/pdf-source-docs-iza-org-dp19162.md) | docs.iza.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [Mercer and Eightfold Pay for Skills](wiki/pdf-source-eightfold-ai-mercer-and-eightfold-pay-for-skills.md) | eightfold.ai | AI组织设计、绩效管理、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [new skill price](wiki/pdf-source-elmerli-github-io-new-skill-price.md) | elmerli.github.io | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [12713325](wiki/pdf-source-file-finance-sina-com-cn-12713325.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
@@ -251,6 +251,7 @@
 | [9178ACBFF9 245A14B345155EF398BB1B2117068D6B](wiki/pdf-source-file-finance-sina-com-cn-9178acbff9-245a14b345155ef398bb1b2117068d6b.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 4 次 |
 | [9178ACBFF9 99AA1C751BFA01A4BFC572E4F8EFCE50](wiki/pdf-source-file-finance-sina-com-cn-9178acbff9-99aa1c751bfa01a4bfc572e4f8efce50.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [ST中珠：员工持股草案中的公司原因退出](wiki/pdf-source-file-finance-sina-com-cn-12728450.md) | 中珠医疗控股股份有限公司 | AI组织设计 | 先读同源HTML出资、解锁及处置，下载成功后补核PDF第1—3、29—30页风险与退出；非34页全文精读。 | 已下载；已核指定范围，非全文精读 |
+| [692B3AD95E 5057B94EC8E50AE46D6164C4DD3F08DD](wiki/pdf-source-file-finance-sina-com-cn-692b3ad95e-5057b94ec8e50ae46d6164c4dd3f08dd.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [Founder Reports：AI核验劳动与调查分母](wiki/pdf-source-founderreports-com-botsitting-report-2026-fr.md) | Founder Reports | 核验容量与题项分母 | L2自报观察，非净收益或裁员效果 | 缓存20页，核指定段及第10页图像，非全文精读；引用 6 次 |
 | [AIGW：AI 企业劳动力架构九案例](wiki/pdf-source-gaeedu-public-files-s3-us-east-2-amazonaws-com-workforce-architecture-for-enterprise-9-cases.md) | AIGW Policy Observatory | AI组织设计、人才发展、决策权、人员流动 | 强相关：九域劳动力架构与员工净收益诊断 | 已核读关键章节，引用 1 次 |
 | [ai index report 2026 chapter 4 economy](wiki/pdf-source-hai-stanford-edu-ai-index-report-2026-chapter-4-economy.md) | hai.stanford.edu | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
@@ -331,6 +332,7 @@
 | [2026 global investor survey jul 2026](wiki/pdf-source-bcg-2026-global-investor-survey-jul-2026.md) | BCG | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
 | [Anthropic：Employment at Anthropic](wiki/pdf-source-anthropic-employment-at-anthropic.md) | Anthropic | 工作负担、协调劳动、新人发展、人机协作 | 强相关：AI 产出、监督负担与经验管线 | 已下载原文，引用 1 次 |
 | [Claude Opus 5 System Card](wiki/pdf-source-anthropic-claude-opus-5-system-card.md) | Anthropic | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 4 次 |
+| [the adecco group annual report 2025](wiki/pdf-source-adeccogroup-com-the-adecco-group-annual-report-2025.md) | adeccogroup.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [AHRI WorkOutlook Report December 2026](wiki/pdf-source-ahri-com-au-ahri-workoutlook-report-december-2026.md) | ahri.com.au | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [AIHR：HR Priorities 2026 Report](wiki/pdf-source-aihr-aihr-hr-priorities-2026-report.md) | AIHR | 技能本位组织、HR 重构、skill count | 强相关：岗位与技能体系 | 已下载原文，引用 1 次 |
 | [Whitepaper Impact of AI on U.S. Labor Market 2026 R2 1](wiki/pdf-source-apollo-com-whitepaper-impact-of-ai-on-u-s-labor-market-2026-r2-1.md) | apollo.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 18 次 |
@@ -409,6 +411,7 @@
 | [it job family career ladder matrix software engineer](wiki/pdf-source-umassmed-edu-it-job-family-career-ladder-matrix-software-engineer.md) | umassmed.edu | AI组织设计、绩效管理 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
 | [Vistry区域重组：经营单元合并不等于管理层级减少](wiki/pdf-source-vistry-co-uk-vistry-group-plc-half-year-results-2026.md) | Vistry Group PLC | 组织设计、人才发展 | 25→12是经营单元合并，不等于管理层级减少或AI因果 | 58页缓存；专题已核相关段落，非全文精读；引用 1 次 |
 | [WGU Workforce Decoded 2026 Washington](wiki/pdf-source-wgu-edu-wgu-workforce-decoded-2026-washington.md) | wgu.edu | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
+| [6389614391480932503230822](wiki/pdf-source-wzvtc-cn-6389614391480932503230822.md) | wzvtc.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [四国电力：360试行与人才制度改革进展](wiki/pdf-source-yonden-co-jp-pr008.md) | 四国电力 | 制度用途、权责与实施阶段 | 九页材料可提取正文已读，重点核第1、4、8页；未逐图核查所有数值，不称全部精读。 | 已下载并形成限定范围摘要，引用 2 次 |
 | [investor day presentation 2026](wiki/pdf-source-zurich-com-investor-day-presentation-2026.md) | zurich.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 16 次 |
 | [2026072000261](wiki/pdf-source-www1-hkexnews-hk-2026072000261.md) | www1.hkexnews.hk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |

@@ -52,6 +52,7 @@ dp19162 已作为日报/周报 PDF 证据源入库，当前需要完成结构化
 ## 被引用位置
 
 - `daily/2026-12-21.md:8`：劳动经济研究所工作论文
+- `specials/ai-org-talent-mechanism/2026-12-21/02-talent-density.md:73`：劳动经济研究所工作论文
 
 ## 后续精读任务
 

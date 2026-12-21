@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "mode": "karpathy-llm-wiki",
   "schema": "knowledge/CLAUDE.md",
   "categories": {
@@ -9251,6 +9251,78 @@
         "docs.iza.org"
       ],
       "originalUrl": "https://docs.iza.org/dp19162.pdf"
+    },
+    {
+      "id": "p252",
+      "title": "692B3AD95E 5057B94EC8E50AE46D6164C4DD3F08DD",
+      "originalTitle": "692B3AD95E 5057B94EC8E50AE46D6164C4DD3F08DD",
+      "author": "file.finance.sina.com.cn",
+      "publisher": "file.finance.sina.com.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-22",
+      "description": "692B3AD95E 5057B94EC8E50AE46D6164C4DD3F08DD 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-file-finance-sina-com-cn-692b3ad95e-5057b94ec8e50ae46d6164c4dd3f08dd.md",
+      "rawFile": "./knowledge/raw/file-finance-sina-com-cn-692b3ad95e-5057b94ec8e50ae46d6164c4dd3f08dd.pdf",
+      "fileName": "file-finance-sina-com-cn-692b3ad95e-5057b94ec8e50ae46d6164c4dd3f08dd.pdf",
+      "fileSize": "122660 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "file.finance.sina.com.cn"
+      ],
+      "originalUrl": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-17/692B3AD95E-5057B94EC8E50AE46D6164C4DD3F08DD.PDF"
+    },
+    {
+      "id": "p253",
+      "title": "the adecco group annual report 2025",
+      "originalTitle": "the adecco group annual report 2025",
+      "author": "adeccogroup.com",
+      "publisher": "adeccogroup.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-22",
+      "description": "the adecco group annual report 2025 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-adeccogroup-com-the-adecco-group-annual-report-2025.md",
+      "rawFile": "./knowledge/raw/adeccogroup-com-the-adecco-group-annual-report-2025.pdf",
+      "fileName": "adeccogroup-com-the-adecco-group-annual-report-2025.pdf",
+      "fileSize": "19395450 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "adeccogroup.com"
+      ],
+      "originalUrl": "https://www.adeccogroup.com/-/media/project/adecco-group/adeccogroup/pdf-files/2026-march/the-adecco-group-annual-report-2025.pdf"
+    },
+    {
+      "id": "p254",
+      "title": "6389614391480932503230822",
+      "originalTitle": "6389614391480932503230822",
+      "author": "wzvtc.cn",
+      "publisher": "wzvtc.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-22",
+      "description": "6389614391480932503230822 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-wzvtc-cn-6389614391480932503230822.md",
+      "rawFile": "./knowledge/raw/wzvtc-cn-6389614391480932503230822.pdf",
+      "fileName": "wzvtc-cn-6389614391480932503230822.pdf",
+      "fileSize": "903074 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "wzvtc.cn"
+      ],
+      "originalUrl": "https://www.wzvtc.cn/UpLoadFile/2/file/20251015/6389614391480932503230822.pdf"
     }
   ]
 }
