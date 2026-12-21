@@ -10199,6 +10199,30 @@
         "opm.gov"
       ],
       "originalUrl": "https://www.opm.gov/chcoc/latest-memos/time-in-grade-final-rule-frequently-asked-questions-for-agencies.pdf"
+    },
+    {
+      "id": "p251",
+      "title": "dp19162",
+      "originalTitle": "dp19162",
+      "author": "docs.iza.org",
+      "publisher": "docs.iza.org",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-21",
+      "description": "dp19162 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-docs-iza-org-dp19162.md",
+      "rawFile": "./knowledge/raw/docs-iza-org-dp19162.pdf",
+      "fileName": "docs-iza-org-dp19162.pdf",
+      "fileSize": "1124496 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "docs.iza.org"
+      ],
+      "originalUrl": "https://docs.iza.org/dp19162.pdf"
     }
   ]
 }
