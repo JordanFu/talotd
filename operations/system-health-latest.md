@@ -1,6 +1,6 @@
 # 系统健康状态
 
-> 自动生成：2026-12-21T07:34:15.626Z
+> 自动生成：2026-12-21T10:57:26.933Z
 
 ## 一眼判断
 
@@ -26,8 +26,8 @@
 ## 专题研究状态
 
 - 今日日期：2026-12-21
-- 今日专题状态：scheduled
-- 最新正式日报日期：2026-12-20
+- 今日专题状态：formal
+- 最新正式日报日期：2026-12-21
 - 待正式重跑日期数：30
 - 待正式重跑日期：2026-12-15、2026-12-12、2026-12-08、2026-12-03、2026-12-01、2026-10-12、2026-09-16、2026-09-11、2026-08-30、2026-08-29、2026-08-16、2026-08-09 等 30 项
 
@@ -45,7 +45,7 @@
 - 信息库当日交付：published
 - 信息库线上内容一致：已核对
 - 信息库交付截止：北京时间 11:30；告警不等于内容补跑完成。
-- 本地正式任务：scheduled
+- 本地正式任务：confirmed-formal
 - GitHub Actions 角色：fallback-only
 - GitHub Actions 定时数：4
 - 信息库链路：⚠️ warn
@@ -69,7 +69,6 @@
 
 - ✅ 无 P0 fail。
 - ⚠️ 最新日期“新增事实”少于 5 条：当前 3 条；已有缺口记录，首页应诚实显示可信新增不足。
-- ⚠️ external link not hard-checked in Phase 1
 - ⚠️ external link not hard-checked in Phase 1
 - ⚠️ knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。
 - ⚠️ external link not hard-checked in Phase 1
