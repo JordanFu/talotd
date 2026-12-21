@@ -448,7 +448,13 @@
               if (!archived.ok) throw new Error('Archived report unavailable');
               const markdown = await archived.text();
               document.title = '历史报告 · OD 情报中心';
-              content.innerHTML = `<p>此报告已归回原有报告空间，不再作为知识库条目。<a href="${esc(routes[id])}">查看原文件</a></p>` + markdownToHtml(markdown);
+              content.innerHTML = markdownToHtml(markdown);
+              const archiveBase = new URL(routes[id], window.location.href);
+              content.querySelectorAll('a[href]').forEach(link => {
+                const href = link.getAttribute('href');
+                if (href && !href.startsWith('#')) link.href = new URL(href, archiveBase).href;
+              });
+              content.insertAdjacentHTML('afterbegin', `<p>此报告已归回原有报告空间，不再作为知识库条目。<a href="${esc(routes[id])}">查看原文件</a></p>`);
               return;
             }
           } catch (e) { console.log('Legacy report route unavailable'); }
