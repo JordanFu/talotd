@@ -3337,7 +3337,7 @@
           try {
             const response = await fetch('./operations/knowledge-reviews/legacy-routes.json');
             const routes = response.ok ? await response.json() : {};
-            if (routes[sharedKBId]) { window.location.replace(routes[sharedKBId]); return; }
+            if (routes[sharedKBId]) { window.location.replace('./knowledge-viewer.html?id=' + encodeURIComponent(sharedKBId)); return; }
           } catch (e) { console.log('Legacy report route unavailable'); }
         }
         switchTab('kb');
