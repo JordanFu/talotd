@@ -436,7 +436,7 @@
         return;
       }
       try {
-        const catalogResp = await fetch('./knowledge/catalog.json');
+        const catalogResp = await fetch('./knowledge/catalog.json?v=20261221-content-boundary', { cache: 'no-cache' });
         const catalog = await catalogResp.json();
         const report = (catalog.reports || []).find(item => item.id === id);
         if (!report) {

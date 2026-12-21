@@ -3300,7 +3300,7 @@
 
       // Try loading knowledge base catalog
       try {
-        const resp = await fetch('./knowledge/catalog.json');
+        const resp = await fetch('./knowledge/catalog.json?v=20261221-content-boundary', { cache: 'no-cache' });
         if (resp.ok) {
           const data = await resp.json();
           kbReports = data.reports || [];
@@ -5444,8 +5444,8 @@
 
       html += `<div class="kb-method-hero">`;
       html += `<div class="kb-method-kicker">🧠 Karpathy LLM Wiki 模式</div>`;
-      html += `<h2>知识库不是文件堆，是可持续维护的 OD Wiki</h2>`;
-      html += `<p>这里把本地 Obsidian、知音楼学习资料、外部报告和每日研究产出统一成 Raw Sources / Wiki / Schema 三层：原始资料保真，LLM 负责编译和交叉引用，页面只呈现可读、可追溯、能继续迭代的知识资产。</p>`;
+      html += `<h2>值得长期参考的外部知识</h2>`;
+      html += `<p>精选外部研究、报告、制度案例与方法，保留原始来源，提供中文结构化解读和适用边界。周报、月报与工作记录保留在各自空间。</p>`;
       html += `<div class="kb-method-grid">`;
       html += `<div class="kb-method-chip"><strong>Raw Sources</strong><span>原始资料、网页、PDF、Obsidian 笔记，只读保真。</span></div>`;
       html += `<div class="kb-method-chip"><strong>Wiki</strong><span>摘要、概念、案例、对比和方法论，由 LLM 持续维护。</span></div>`;
