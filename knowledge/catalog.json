@@ -9323,6 +9323,54 @@
         "wzvtc.cn"
       ],
       "originalUrl": "https://www.wzvtc.cn/UpLoadFile/2/file/20251015/6389614391480932503230822.pdf"
+    },
+    {
+      "id": "p255",
+      "title": "New Future Of Work2026",
+      "originalTitle": "New Future Of Work2026",
+      "author": "microsoft.com",
+      "publisher": "microsoft.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-22",
+      "description": "New Future Of Work2026 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-microsoft-com-new-future-of-work2026.md",
+      "rawFile": "./knowledge/raw/microsoft-com-new-future-of-work2026.pdf",
+      "fileName": "microsoft-com-new-future-of-work2026.pdf",
+      "fileSize": "5727112 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "microsoft.com"
+      ],
+      "originalUrl": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+    },
+    {
+      "id": "p256",
+      "title": "2026121801705",
+      "originalTitle": "2026121801705",
+      "author": "www1.hkexnews.hk",
+      "publisher": "www1.hkexnews.hk",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-22",
+      "description": "2026121801705 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-www1-hkexnews-hk-2026121801705.md",
+      "rawFile": "./knowledge/raw/www1-hkexnews-hk-2026121801705.pdf",
+      "fileName": "www1-hkexnews-hk-2026121801705.pdf",
+      "fileSize": "500540 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "www1.hkexnews.hk"
+      ],
+      "originalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801705.pdf"
     }
   ]
 }
