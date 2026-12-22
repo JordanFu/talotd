@@ -1,11 +1,11 @@
 # 系统健康状态
 
-> 自动生成：2026-12-21T21:47:15.148Z
+> 自动生成：2026-12-22T01:47:18.284Z
 
 ## 一眼判断
 
 - 总体状态：⚠️ warn
-- 情报流状态：⚠️ warn
+- 情报流状态：✅ pass
 - 专题研究状态：⚠️ warn
 - 知识库状态：⚠️ warn
 - 自动化状态：⚠️ warn
@@ -14,13 +14,13 @@
 
 ## 情报流状态
 
-- 最新日期：2026-12-21
+- 最新日期：2026-12-22
 - 今日卡片数：9
-- 今日新增事实：3
-- 旧线复核 / Context：2
-- 弱信号：3
+- 今日新增事实：6
+- 旧线复核 / Context：1
+- 弱信号：1
 - 缺口记录：1
-- 渠道覆盖：报告学术、官方、媒体、社媒公众号、JD薪酬
+- 渠道覆盖：媒体、官方、报告学术、JD薪酬、社媒公众号
 - sourceUrl 缺失：0
 
 ## 专题研究状态
@@ -35,20 +35,20 @@
 
 - Catalog 日期：2026-12-22
 - 知识源：4
-- 报告 / 知识页：361
+- 报告 / 知识页：363
 - 待重试 PDF：20
 - 本地或私有路径泄露：0
 - 缺失 summaryFile：0
 
 ## 自动化状态
 
-- 信息库当日交付：scheduled
-- 信息库线上内容一致：未确认
+- 信息库当日交付：published
+- 信息库线上内容一致：已核对
 - 信息库交付截止：北京时间 11:30；告警不等于内容补跑完成。
 - 本地正式任务：scheduled
 - GitHub Actions 角色：fallback-only
 - GitHub Actions 定时数：4
-- 信息库链路：⚠️ warn
+- 信息库链路：✅ pass
 - 专题链路：⚠️ warn
 - 知识库 lint 链路：✅ pass
 - 链接检查链路：⚠️ warn
@@ -56,7 +56,7 @@
 ## 链接检查
 
 - 一方断链数：0
-- 外部链接 warning：22
+- 外部链接 warning：24
 - 公开扫描桥接：ok:200、ok:200
 
 ## 质量语义
@@ -68,12 +68,8 @@
 ## 当前问题
 
 - ✅ 无 P0 fail。
-- ⚠️ 最新日期“新增事实”少于 5 条：当前 3 条；已有缺口记录，首页应诚实显示可信新增不足。
-- ⚠️ external link not hard-checked in Phase 1
 - ⚠️ external link not hard-checked in Phase 1
 - ⚠️ knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。
 - ⚠️ external link not hard-checked in Phase 1
-- ⚠️ 信息库交付待核验：scheduled
-- ⚠️ 信息库质量为 warn
 - ⚠️ 专题研究状态为 warn
 - ⚠️ 专题待正式重跑 30 天
