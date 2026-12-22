@@ -52,6 +52,7 @@ New Future Of Work2026 已作为日报/周报 PDF 证据源入库，当前需要
 ## 被引用位置
 
 - `daily/2026-12-22.md:42`：来源：[微软研究综述：组织章节](#page=39)
+- `specials/ai-org-talent-mechanism/2026-12-22/02-talent-density.md:76`：[S4] [微软 12 月工作研究综述：组织章节](#page=39)，本日取晨库已核章节口径，不宣称全文复核。
 
 ## 后续精读任务
 

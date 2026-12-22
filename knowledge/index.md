@@ -1,7 +1,7 @@
 # AI 组织设计知识库 — 索引
 
 > 按 Karpathy LLM Wiki 模式维护 · LLM 负责更新 · 人类负责审核
-> 最后更新: 2026-12-22
+> 最后更新: 2026-12-23
 
 ---
 
@@ -376,7 +376,7 @@
 | [people readiness report](wiki/pdf-source-kyndryl-com-people-readiness-report.md) | kyndryl.com | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 11 次 |
 | [McKinsey：The State of Organizations 2026](wiki/pdf-source-mckinsey-company-mckinsey-the-state-of-organizations-2026.md) | McKinsey & Company | AI组织设计、人才发展、变革管理 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
 | [日本裁量劳动制初值：工时认知与实际负担分开](wiki/pdf-source-mhlw-go-jp-001773621.md) | 厚生劳动省、JILPT调查 | AI组织设计 | PDF第1、2、6、7页：版本、抽样、分布与均值注释；未读全107页或微观数据。 | 已下载；已读指定范围，非效果验证 |
-| [New Future Of Work2026](wiki/pdf-source-microsoft-com-new-future-of-work2026.md) | microsoft.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
+| [New Future Of Work2026](wiki/pdf-source-microsoft-com-new-future-of-work2026.md) | microsoft.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [W020211227626977039770](wiki/pdf-source-mohrss-gov-cn-w020211227626977039770.md) | mohrss.gov.cn | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [DWN.jsp](wiki/pdf-source-molit-go-kr-dwn-jsp.md) | molit.go.kr | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [DWN.jsp](wiki/pdf-source-molit-go-kr-dwn-jsp.md) | molit.go.kr | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
