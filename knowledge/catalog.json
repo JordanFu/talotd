@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "mode": "karpathy-llm-wiki",
   "schema": "knowledge/CLAUDE.md",
   "categories": {
@@ -9371,6 +9371,78 @@
         "www1.hkexnews.hk"
       ],
       "originalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801705.pdf"
+    },
+    {
+      "id": "p257",
+      "title": "20260528200001 52572087 en",
+      "originalTitle": "20260528200001 52572087 en",
+      "author": "manager.wisdomir.com",
+      "publisher": "manager.wisdomir.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-24",
+      "description": "20260528200001 52572087 en 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-manager-wisdomir-com-20260528200001-52572087-en.md",
+      "rawFile": "./knowledge/raw/manager-wisdomir-com-20260528200001-52572087-en.pdf",
+      "fileName": "manager-wisdomir-com-20260528200001-52572087-en.pdf",
+      "fileSize": "83663 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "manager.wisdomir.com"
+      ],
+      "originalUrl": "https://manager.wisdomir.com/files/625/2026/0528/20260528200001_52572087_en.pdf"
+    },
+    {
+      "id": "p258",
+      "title": "20261222221501 28408024 en",
+      "originalTitle": "20261222221501 28408024 en",
+      "author": "manager.wisdomir.com",
+      "publisher": "manager.wisdomir.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-24",
+      "description": "20261222221501 28408024 en 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-manager-wisdomir-com-20261222221501-28408024-en.md",
+      "rawFile": "./knowledge/raw/manager-wisdomir-com-20261222221501-28408024-en.pdf",
+      "fileName": "manager-wisdomir-com-20261222221501-28408024-en.pdf",
+      "fileSize": "86091 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "manager.wisdomir.com"
+      ],
+      "originalUrl": "https://manager.wisdomir.com/files/625/2026/1222/20261222221501_28408024_en.pdf"
+    },
+    {
+      "id": "p259",
+      "title": "TEN 05 26 1",
+      "originalTitle": "TEN 05 26 1",
+      "author": "dol.gov",
+      "publisher": "dol.gov",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-24",
+      "description": "TEN 05 26 1 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-dol-gov-ten-05-26-1.md",
+      "rawFile": "",
+      "fileName": "dol-gov-ten-05-26-1.pdf",
+      "fileSize": "download pending",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "dol.gov"
+      ],
+      "originalUrl": "https://www.dol.gov/sites/dolgov/files/ETA/advisories/TEN/2026/TEN%2005-26/TEN%2005-26%201.pdf"
     }
   ]
 }

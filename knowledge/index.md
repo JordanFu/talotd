@@ -1,7 +1,7 @@
 # AI 组织设计知识库 — 索引
 
 > 按 Karpathy LLM Wiki 模式维护 · LLM 负责更新 · 人类负责审核
-> 最后更新: 2026-12-23
+> 最后更新: 2026-12-24
 
 ---
 
@@ -267,6 +267,8 @@
 | [s44282 026 00646 6](wiki/pdf-source-link-springer-com-s44282-026-00646-6.md) | link.springer.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [医学教育办公室复苏：单校行动研究中的角色、治理与工作量信用](wiki/pdf-source-link-springer-com-s12909-026-10810-w-reference.md) | BMC Medical Education | 变革管理、人才发展、晋升 | 额外职责需同步定义时间信用、补偿和治理 | 局部精读，引用 3 次 |
 | [护士实践培养：组织支持与时间条件](wiki/pdf-source-link-springer-com-s12912-026-05545-4-reference.md) | BMC Nursing / Springer Nature | 培养工时与支持 | L2质性经验，非效果 | 指定页文本已核，本地下载重试，引用 1 次 |
+| [20260528200001 52572087 en](wiki/pdf-source-manager-wisdomir-com-20260528200001-52572087-en.md) | manager.wisdomir.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
+| [20261222221501 28408024 en](wiki/pdf-source-manager-wisdomir-com-20261222221501-28408024-en.md) | manager.wisdomir.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [Fortum：业务与支持职责调整](wiki/pdf-source-mb-cision-com-4391895.md) | Fortum | 组织、领导团队和财务报告口径可以不同步，需要分别核工作归属，不能只拿报表分部当组织图。 | L2；披露事实，非普遍成效 | 三页业务公告全文；公告所提履历附件未核，引用 3 次 |
 | [BCG：AI-First Organization](wiki/pdf-source-bcg-bcg-ai-first-organization.md) | BCG | AI 默认执行、端到端流程重构、人机编排 | 强相关：组织与岗位重构 | 已下载原文，引用 3 次 |
 | [BCG Executive Perspectives AI First Companies Win the Future Issue1 10June2025](wiki/pdf-source-bcg-bcg-executive-perspectives-ai-first-companies-win-the-future-issue1-10june2025.md) | BCG | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 3 次 |
@@ -349,6 +351,7 @@
 | [人工智能相关劳动力需求的近期演变：招聘与在职薪酬分开看](wiki/pdf-source-clevelandfed-org-wp2624.md) | Federal Reserve Bank of Cleveland | 岗位需求、薪酬比较与样本边界 | 薪酬高相关；不是采用的因果效果 | 已读正文主要方法结果并形成机制摘要；附录未全部精读，引用 12 次 |
 | [德勤：从试点到规模化——打造AI原生企业](wiki/pdf-source-deloitte-deloitte-cn-building-the-ai-native-enterprise-zh-20261026.md) | Deloitte | AI组织设计 | 六维框架；非组织效果验证 | 已缓存21页，读指定段并核第19页图像；非全文精读 |
 | [us spans and layers for the modern organization 2020](wiki/pdf-source-deloitte-us-spans-and-layers-for-the-modern-organization-2020.md) | Deloitte | AI组织设计、变革管理 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
+| [TEN 05 26 1](wiki/pdf-source-dol-gov-ten-05-26-1.md) | dol.gov | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
 | [欧洲央行：员工如何看待扩大人工智能任务范围](wiki/pdf-source-ecb-europa-eu-ecb-rb261209-c609eaa618-sk.md) | 欧洲央行 | 任务范围、员工体验与复查成本 | 直接相关 | 已核读相关段落，非全文精读 |
 | [AI Implementation and Consulting Specialist Job Description](wiki/pdf-source-eggnest-ai-ai-implementation-and-consulting-specialist-job-description.md) | eggnest.ai | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [Espresa：福利取得成本与参与的客户数据](wiki/pdf-source-espresa-com-2027-lifestyle-spending-account-lsa-benchmark-and-trends-report.md) | Espresa | AI组织设计 | 福利预算之外，还要看员工能否不垫钱、少交材料 | 已下载；已读指定范围，非效果验证 |
@@ -376,7 +379,7 @@
 | [people readiness report](wiki/pdf-source-kyndryl-com-people-readiness-report.md) | kyndryl.com | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 11 次 |
 | [McKinsey：The State of Organizations 2026](wiki/pdf-source-mckinsey-company-mckinsey-the-state-of-organizations-2026.md) | McKinsey & Company | AI组织设计、人才发展、变革管理 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
 | [日本裁量劳动制初值：工时认知与实际负担分开](wiki/pdf-source-mhlw-go-jp-001773621.md) | 厚生劳动省、JILPT调查 | AI组织设计 | PDF第1、2、6、7页：版本、抽样、分布与均值注释；未读全107页或微观数据。 | 已下载；已读指定范围，非效果验证 |
-| [New Future Of Work2026](wiki/pdf-source-microsoft-com-new-future-of-work2026.md) | microsoft.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
+| [New Future Of Work2026](wiki/pdf-source-microsoft-com-new-future-of-work2026.md) | microsoft.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [W020211227626977039770](wiki/pdf-source-mohrss-gov-cn-w020211227626977039770.md) | mohrss.gov.cn | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [DWN.jsp](wiki/pdf-source-molit-go-kr-dwn-jsp.md) | molit.go.kr | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [DWN.jsp](wiki/pdf-source-molit-go-kr-dwn-jsp.md) | molit.go.kr | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |

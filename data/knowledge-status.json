@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-23T07:33:41.941Z",
+  "generatedAt": "2026-12-23T17:28:20.594Z",
   "module": "knowledge-base",
   "qualityStatus": "warn",
-  "latestCatalogDate": "2026-12-23",
+  "latestCatalogDate": "2026-12-24",
   "counts": {
-    "reports": 363,
+    "reports": 366,
     "knowledgeSources": 4,
     "sourceTypes": {
       "industry": 73,
       "academic": 30,
       "consulting": 21,
-      "media": 162,
+      "media": 165,
       "concept": 10,
       "public-safe-synthesis": 11,
       "internal": 13,
@@ -52,7 +52,7 @@
       ]
     }
   ],
-  "pdfRetryCount": 20,
+  "pdfRetryCount": 21,
   "pdfRetrySample": [
     {
       "id": "manual-guidewire-wsib-26606",
@@ -112,9 +112,9 @@
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-23T07:33:42.549Z",
+    "checkedAt": "2026-12-23T17:28:21.216Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6854,
+    "firstPartyChecked": 6888,
     "externalWarnings": 22,
     "brokenCount": 0,
     "publicScanBridge": [
