@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T19:59:21.782Z",
+  "generatedAt": "2026-12-23T02:01:57.992Z",
   "module": "info-feed",
   "qualityStatus": "warn",
-  "latestDate": "2026-12-22",
+  "latestDate": "2026-12-23",
   "latestCardCount": 9,
   "newFactCount": 6,
   "contextCount": 1,
@@ -12,13 +12,13 @@
   "channelCoverage": [
     "媒体",
     "官方",
-    "报告学术",
     "JD薪酬",
+    "报告学术",
     "社媒公众号"
   ],
   "confidenceDistribution": {
-    "L2": 7,
-    "L1": 2
+    "L2": 6,
+    "L1": 3
   },
   "subtopicConcentration": 0.333,
   "privateSignalRatio": 0,
@@ -28,7 +28,7 @@
   },
   "sourceUrlMissingCount": 0,
   "latest": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "cardCount": 9,
     "nonGapCardCount": 8,
     "newFactCount": 6,
@@ -38,49 +38,50 @@
     "gapCount": 1,
     "gapRecordCount": 1,
     "sourcePlatformCount": 9,
-    "sourceUrlCount": 13,
+    "sourceUrlCount": 12,
     "channelTypeCount": 5,
     "channelTypes": [
       "媒体",
       "官方",
-      "报告学术",
       "JD薪酬",
+      "报告学术",
       "社媒公众号"
     ],
     "infoTypeDistribution": {
       "新增事实": 6,
-      "旧线复核": 1,
       "弱信号": 1,
+      "旧线复核": 1,
       "缺口记录": 1
     },
     "channelTypeDistribution": {
       "媒体": 3,
       "官方": 3,
-      "报告学术": 1,
       "JD薪酬": 1,
+      "报告学术": 1,
       "社媒公众号": 1
     },
     "channelCoverage": {
       "媒体": 3,
       "官方": 3,
-      "报告学术": 1,
       "JD薪酬": 1,
+      "报告学术": 1,
       "社媒公众号": 1
     },
     "confidenceDistribution": {
-      "L2": 7,
-      "L1": 2
+      "L2": 6,
+      "L1": 3
     },
     "conclusionConfidenceDistribution": {
-      "L2": 7,
-      "L1": 2
+      "L2": 6,
+      "L1": 3
     },
     "subtopicDistribution": {
-      "AI治理与安全": 2,
-      "AI交付与部署": 3,
-      "其他": 2,
-      "岗位与职业架构": 1,
-      "人才密度与流动": 1
+      "其他": 3,
+      "AI治理与安全": 1,
+      "劳动力与公共治理": 1,
+      "人才密度与流动": 1,
+      "AI交付与部署": 1,
+      "岗位与职业架构": 2
     },
     "subtopicConcentration": 0.333,
     "privateSignalRatio": 0,
@@ -98,6 +99,52 @@
     "hasValidGapRecord": true
   },
   "recentDays": [
+    {
+      "date": "2026-12-23",
+      "cardCount": 9,
+      "nonGapCardCount": 8,
+      "newFactCount": 6,
+      "contextCount": 1,
+      "weakSignalCount": 1,
+      "gapRecordCount": 1,
+      "sourcePlatformCount": 9,
+      "sourceUrlCount": 12,
+      "sourceUrlMissingCount": 0,
+      "channelTypeCount": 5,
+      "channelTypes": [
+        "媒体",
+        "官方",
+        "JD薪酬",
+        "报告学术",
+        "社媒公众号"
+      ],
+      "channelCoverage": {
+        "媒体": 3,
+        "官方": 3,
+        "JD薪酬": 1,
+        "报告学术": 1,
+        "社媒公众号": 1
+      },
+      "confidenceDistribution": {
+        "L2": 6,
+        "L1": 3
+      },
+      "subtopicDistribution": {
+        "其他": 3,
+        "AI治理与安全": 1,
+        "劳动力与公共治理": 1,
+        "人才密度与流动": 1,
+        "AI交付与部署": 1,
+        "岗位与职业架构": 2
+      },
+      "subtopicConcentration": 0.333,
+      "privateSignalRatio": 0,
+      "fieldCompleteness": {
+        "requiredFieldMissingCount": 0,
+        "missingFields": []
+      },
+      "qualityIssues": []
+    },
     {
       "date": "2026-12-22",
       "cardCount": 9,
@@ -374,60 +421,18 @@
         "missingFields": []
       },
       "qualityIssues": []
-    },
-    {
-      "date": "2026-12-16",
-      "cardCount": 6,
-      "nonGapCardCount": 5,
-      "newFactCount": 1,
-      "contextCount": 2,
-      "weakSignalCount": 2,
-      "gapRecordCount": 1,
-      "sourcePlatformCount": 6,
-      "sourceUrlCount": 7,
-      "sourceUrlMissingCount": 0,
-      "channelTypeCount": 3,
-      "channelTypes": [
-        "报告学术",
-        "JD薪酬",
-        "社媒公众号"
-      ],
-      "channelCoverage": {
-        "报告学术": 3,
-        "JD薪酬": 2,
-        "社媒公众号": 1
-      },
-      "confidenceDistribution": {
-        "L2": 3,
-        "L1": 3
-      },
-      "subtopicDistribution": {
-        "岗位与职业架构": 3,
-        "其他": 1,
-        "人才密度与流动": 2
-      },
-      "subtopicConcentration": 0.5,
-      "privateSignalRatio": 0,
-      "fieldCompleteness": {
-        "requiredFieldMissingCount": 0,
-        "missingFields": []
-      },
-      "qualityIssues": [
-        "新增事实少于 5 条，已有缺口记录",
-        "渠道类型少于 4 类"
-      ]
     }
   ],
   "totals": {
-    "days": 250,
-    "cards": 2420,
-    "platforms": 1564,
-    "dailyFiles": 242,
-    "dailyReportFiles": 246,
+    "days": 251,
+    "cards": 2429,
+    "platforms": 1571,
+    "dailyFiles": 243,
+    "dailyReportFiles": 247,
     "weeklyFiles": 1
   },
   "homepageBridge": {
-    "digestLatestDate": "2026-12-22",
+    "digestLatestDate": "2026-12-23",
     "latestScanDate": "2026-12-22",
     "freshnessStatus": "pass",
     "ageDays": 1,
@@ -438,14 +443,19 @@
     "status": "pending-link-check"
   },
   "trustStats": {
+    "具名报道与工会口径": 1,
+    "具名媒体引同份备忘录": 1,
+    "公司两份公开披露": 1,
+    "具名媒体引企业受访者": 1,
+    "发布方原文": 49,
+    "公告转载": 3,
+    "雇主原文": 3,
+    "具名媒体转述研究": 1,
+    "编辑核对": 15,
     "具名报道与双方原文": 1,
-    "发布方原文": 48,
     "发布方的研究综述": 1,
     "具名公开报道": 9,
     "具名报道与有限试用": 1,
-    "雇主原文": 2,
-    "编辑核对": 14,
-    "公告转载": 2,
     "公司公开原文": 1,
     "具名采访，制度结果未核": 1,
     "具名公开载体": 1,
@@ -1084,7 +1094,7 @@
     "conclusionConfidence": 0,
     "verificationQuestion": 0,
     "insight": 0,
-    "tags": 150,
+    "tags": 159,
     "time": 26
   },
   "warnings": [
@@ -1093,10 +1103,10 @@
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-22T19:59:29.752Z",
+    "checkedAt": "2026-12-23T02:01:59.511Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6853,
-    "externalWarnings": 24,
+    "firstPartyChecked": 6880,
+    "externalWarnings": 22,
     "brokenCount": 0,
     "publicScanBridge": [
       {
