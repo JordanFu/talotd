@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-23T19:41:53.230Z",
+  "generatedAt": "2026-12-24T01:41:55.572Z",
   "module": "knowledge-base",
   "qualityStatus": "warn",
   "latestCatalogDate": "2026-12-24",
   "counts": {
-    "reports": 366,
+    "reports": 367,
     "knowledgeSources": 4,
     "sourceTypes": {
       "industry": 73,
       "academic": 30,
       "consulting": 21,
-      "media": 165,
+      "media": 166,
       "concept": 10,
       "public-safe-synthesis": 11,
       "internal": 13,
@@ -52,7 +52,7 @@
       ]
     }
   ],
-  "pdfRetryCount": 21,
+  "pdfRetryCount": 22,
   "pdfRetrySample": [
     {
       "id": "manual-guidewire-wsib-26606",
@@ -112,26 +112,21 @@
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-23T19:41:53.876Z",
+    "checkedAt": "2026-12-24T01:41:57.316Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6888,
-    "externalWarnings": 22,
+    "firstPartyChecked": 6916,
+    "externalWarnings": 16,
     "brokenCount": 0,
     "publicScanBridge": [
       {
         "ok": true,
         "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-22.html"
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-24.html"
       },
       {
         "ok": true,
         "status": 200,
         "url": "https://jordanfu.github.io/org-intelligence-info/"
-      },
-      {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-23.html"
       }
     ]
   }

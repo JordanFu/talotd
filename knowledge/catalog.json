@@ -9443,6 +9443,30 @@
         "dol.gov"
       ],
       "originalUrl": "https://www.dol.gov/sites/dolgov/files/ETA/advisories/TEN/2026/TEN%2005-26/TEN%2005-26%201.pdf"
+    },
+    {
+      "id": "p260",
+      "title": "0",
+      "originalTitle": "0",
+      "author": "cases.justia.com",
+      "publisher": "cases.justia.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-24",
+      "description": "0 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-cases-justia-com-0.md",
+      "rawFile": "",
+      "fileName": "cases-justia-com-0.pdf",
+      "fileSize": "download pending",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "cases.justia.com"
+      ],
+      "originalUrl": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2026cv09455/676078/70/0.pdf"
     }
   ]
 }
