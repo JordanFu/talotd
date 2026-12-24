@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:40:16.457Z",
+  "generatedAt": "2026-12-24T07:39:13.702Z",
   "module": "topic-projects",
   "project": {
     "id": "ai-org-talent-mechanism",
@@ -11197,9 +11197,9 @@
   ],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-24T01:41:57.316Z",
+    "checkedAt": "2026-12-24T07:39:26.634Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6916,
+    "firstPartyChecked": 6888,
     "externalWarnings": 16,
     "brokenCount": 0,
     "publicScanBridge": [
