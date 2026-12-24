@@ -1,7 +1,7 @@
 # AI 组织设计知识库 — 索引
 
 > 按 Karpathy LLM Wiki 模式维护 · LLM 负责更新 · 人类负责审核
-> 最后更新: 2026-12-24
+> 最后更新: 2026-12-25
 
 ---
 
@@ -320,6 +320,8 @@
 | [传音控股：股权激励方案的董事会决议](wiki/pdf-source-static-cninfo-com-cn-1225715263.md) | 传音控股 | 股权激励资格与后续审批 | 直接相关 | 已核读相关段落，非全文精读 |
 | [1225733867](wiki/pdf-source-static-cninfo-com-cn-1225733867.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [1225733906](wiki/pdf-source-static-cninfo-com-cn-1225733906.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
+| [1225740023](wiki/pdf-source-static-cninfo-com-cn-1225740023.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
+| [1225741636](wiki/pdf-source-static-cninfo-com-cn-1225741636.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [688568 20261128 D8CD](wiki/pdf-source-static-sse-com-cn-688568-20261128-d8cd.md) | static.sse.com.cn | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
 | [47382ae415a209fd161bc19a1f9b3704](wiki/pdf-source-static-www-tencent-com-47382ae415a209fd161bc19a1f9b3704.md) | static.www.tencent.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [gov.uscourts.cand.474095.38.0](wiki/pdf-source-storage-courtlistener-com-gov-uscourts-cand-474095-38-0.md) | storage.courtlistener.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |

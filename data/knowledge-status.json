@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-24T07:39:26.143Z",
+  "generatedAt": "2026-12-24T17:21:02.655Z",
   "module": "knowledge-base",
   "qualityStatus": "warn",
-  "latestCatalogDate": "2026-12-24",
+  "latestCatalogDate": "2026-12-25",
   "counts": {
-    "reports": 367,
+    "reports": 369,
     "knowledgeSources": 4,
     "sourceTypes": {
       "industry": 73,
       "academic": 30,
       "consulting": 21,
-      "media": 166,
+      "media": 168,
       "concept": 10,
       "public-safe-synthesis": 11,
       "internal": 13,
@@ -112,9 +112,9 @@
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-24T07:39:26.634Z",
+    "checkedAt": "2026-12-24T17:21:03.078Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 6888,
+    "firstPartyChecked": 6920,
     "externalWarnings": 16,
     "brokenCount": 0,
     "publicScanBridge": [

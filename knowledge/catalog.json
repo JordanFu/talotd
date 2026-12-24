@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-25",
   "mode": "karpathy-llm-wiki",
   "schema": "knowledge/CLAUDE.md",
   "categories": {
@@ -9467,6 +9467,54 @@
         "cases.justia.com"
       ],
       "originalUrl": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2026cv09455/676078/70/0.pdf"
+    },
+    {
+      "id": "p261",
+      "title": "1225740023",
+      "originalTitle": "1225740023",
+      "author": "static.cninfo.com.cn",
+      "publisher": "static.cninfo.com.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-25",
+      "description": "1225740023 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-static-cninfo-com-cn-1225740023.md",
+      "rawFile": "./knowledge/raw/static-cninfo-com-cn-1225740023.pdf",
+      "fileName": "static-cninfo-com-cn-1225740023.pdf",
+      "fileSize": "139957 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "static.cninfo.com.cn"
+      ],
+      "originalUrl": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740023.PDF"
+    },
+    {
+      "id": "p262",
+      "title": "1225741636",
+      "originalTitle": "1225741636",
+      "author": "static.cninfo.com.cn",
+      "publisher": "static.cninfo.com.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-25",
+      "description": "1225741636 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-static-cninfo-com-cn-1225741636.md",
+      "rawFile": "./knowledge/raw/static-cninfo-com-cn-1225741636.pdf",
+      "fileName": "static-cninfo-com-cn-1225741636.pdf",
+      "fileSize": "123609 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "static.cninfo.com.cn"
+      ],
+      "originalUrl": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741636.PDF"
     }
   ]
 }

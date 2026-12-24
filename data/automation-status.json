@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:45:00.539Z",
+  "generatedAt": "2026-12-24T17:21:04.114Z",
   "module": "automation",
   "qualityStatus": "warn",
   "chains": {
@@ -10,27 +10,32 @@
       "newFactCount": 7
     },
     "infoDelivery": {
-      "checkedAt": "2026-12-24T10:44:59.638Z",
+      "checkedAt": "2026-12-24T17:21:03.124Z",
       "module": "info-delivery",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "timezone": "Asia/Shanghai",
       "scheduledAt": "09:40",
       "deadline": "11:30",
-      "status": "published",
+      "status": "scheduled",
       "qualityStatus": "warn",
-      "cardCount": 9,
-      "gapRecordCount": 1,
-      "localReady": true,
-      "publicVerified": true,
-      "issues": [],
+      "cardCount": 0,
+      "gapRecordCount": 0,
+      "localReady": false,
+      "publicVerified": false,
+      "issues": [
+        "digest 未出现当日信息卡",
+        "当日 daily 或 daily-report 缺失日期/文件",
+        "当日导读正文缺失",
+        "信息库 manifest 日期或卡片数与当日产物不符"
+      ],
       "remoteErrors": [],
       "receiptMeaning": "只确认当日文件、审计状态及线上内容一致，不代表人工已认可内容价值。",
-      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/51568334354"
+      "runUrl": "https://github.com/JordanFu/talotd/actions/runs/51633237784"
     },
     "topicProjects": {
       "qualityStatus": "warn",
-      "today": "2026-12-24",
-      "todayStatus": "formal",
+      "today": "2026-12-25",
+      "todayStatus": "scheduled",
       "latestFormalDate": "2026-12-24",
       "pendingRerunDates": [
         "2026-12-15",
@@ -67,14 +72,14 @@
     },
     "knowledgeLint": {
       "qualityStatus": "pass",
-      "latestCatalogDate": "2026-12-24",
-      "reportCount": 367,
+      "latestCatalogDate": "2026-12-25",
+      "reportCount": 369,
       "privatePathLeakCount": 0
     },
     "linkCheck": {
       "qualityStatus": "warn",
       "brokenCount": 0,
-      "checkedAt": "2026-12-24T07:39:26.634Z"
+      "checkedAt": "2026-12-24T17:21:03.078Z"
     },
     "githubActionsFallback": {
       "status": "pass",
@@ -98,11 +103,12 @@
       "criticalIssues": []
     },
     "localFormalTask": {
-      "status": "confirmed-formal",
+      "status": "scheduled",
       "evidence": "仅根据 topic-projects manifest 判断；无法从云端伪造本地正式运行完成。"
     }
   },
   "warnings": [
+    "信息库交付待核验：scheduled",
     "信息库质量为 warn",
     "专题研究状态为 warn",
     "专题待正式重跑 30 天"
