@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-26",
   "mode": "karpathy-llm-wiki",
   "schema": "knowledge/CLAUDE.md",
   "categories": {
@@ -9539,6 +9539,78 @@
         "digitaleconomy.stanford.edu"
       ],
       "originalUrl": "https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf"
+    },
+    {
+      "id": "p264",
+      "title": "DRREDDY 24122026214600 SE CEO signed",
+      "originalTitle": "DRREDDY 24122026214600 SE CEO signed",
+      "author": "nsearchives.nseindia.in",
+      "publisher": "nsearchives.nseindia.in",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-26",
+      "description": "DRREDDY 24122026214600 SE CEO signed 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-nsearchives-nseindia-in-drreddy-24122026214600-se-ceo-signed.md",
+      "rawFile": "./knowledge/raw/nsearchives-nseindia-in-drreddy-24122026214600-se-ceo-signed.pdf",
+      "fileName": "nsearchives-nseindia-in-drreddy-24122026214600-se-ceo-signed.pdf",
+      "fileSize": "255994 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "nsearchives.nseindia.in"
+      ],
+      "originalUrl": "https://nsearchives.nseindia.in/corporate/DRREDDY_24122026214600_SE_CEO_signed.pdf"
+    },
+    {
+      "id": "p265",
+      "title": "Advertisement021126",
+      "originalTitle": "Advertisement021126",
+      "author": "ongcindia.com",
+      "publisher": "ongcindia.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-26",
+      "description": "Advertisement021126 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-ongcindia-com-advertisement021126.md",
+      "rawFile": "./knowledge/raw/ongcindia-com-advertisement021126.pdf",
+      "fileName": "ongcindia-com-advertisement021126.pdf",
+      "fileSize": "519024 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "ongcindia.com"
+      ],
+      "originalUrl": "https://ongcindia.com/documents/77751/2660534/Advertisement021126.pdf"
+    },
+    {
+      "id": "p266",
+      "title": "20261224 newsrelease 01",
+      "originalTitle": "20261224 newsrelease 01",
+      "author": "family.co.jp",
+      "publisher": "family.co.jp",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-26",
+      "description": "20261224 newsrelease 01 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-family-co-jp-20261224-newsrelease-01.md",
+      "rawFile": "./knowledge/raw/family-co-jp-20261224-newsrelease-01.pdf",
+      "fileName": "family-co-jp-20261224-newsrelease-01.pdf",
+      "fileSize": "1116323 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "family.co.jp"
+      ],
+      "originalUrl": "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20261224_newsrelease_01.pdf"
     }
   ]
 }

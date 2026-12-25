@@ -54,6 +54,10 @@ New Future Of Work2026 已作为日报/周报 PDF 证据源入库，当前需要
 - `daily/2026-12-22.md:42`：来源：[微软研究综述：组织章节](#page=39)
 - `specials/ai-org-talent-mechanism/2026-12-22/02-talent-density.md:76`：[S4] [微软 12 月工作研究综述：组织章节](#page=39)，本日取晨库已核章节口径，不宣称全文复核。
 - `specials/ai-org-talent-mechanism/2026-12-23/02-talent-density.md:71`：[S6] [微软研究综述的组织章节：Gap 教学比较](#page=39)，已有补读，非本日新事件。
+- `specials/ai-org-talent-mechanism/weekly/2026-W52-detailed.md:259`：S18 [Microsoft New Future of Work 2026，Gap教学比较](#page=39)：研究综述，L2限所列比较与方法边界；晨库12/22补读，12/25回核相关页，未声称全文精读。
+- `specials/ai-org-talent-mechanism/weekly/2026-W52.md:259`：S18 [Microsoft New Future of Work 2026，Gap教学比较](#page=39)：研究综述，L2限所列比较与方法边界；晨库12/22补读，12/25回核相关页，未声称全文精读。
+- `specials/ai-org-talent-mechanism/weekly/latest-detailed.md:259`：S18 [Microsoft New Future of Work 2026，Gap教学比较](#page=39)：研究综述，L2限所列比较与方法边界；晨库12/22补读，12/25回核相关页，未声称全文精读。
+- `specials/ai-org-talent-mechanism/weekly/latest.md:259`：S18 [Microsoft New Future of Work 2026，Gap教学比较](#page=39)：研究综述，L2限所列比较与方法边界；晨库12/22补读，12/25回核相关页，未声称全文精读。
 
 ## 后续精读任务
 

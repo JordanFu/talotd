@@ -52,6 +52,9 @@ AIEI MU Dec26 已作为日报/周报 PDF 证据源入库，当前需要完成结
 ## 被引用位置
 
 - `daily/2026-12-25.md:42`：斯坦福数字经济实验室月度指标
+- `specials/ai-org-talent-mechanism/2026-12-25/00-overview.md:16`：斯坦福数字经济实验室月度图表
+- `specials/ai-org-talent-mechanism/2026-12-25/02-talent-density.md:33`：斯坦福月度指标
+- `specials/ai-org-talent-mechanism/2026-12-25/research-audit.md:9`：斯坦福月度指标
 
 ## 后续精读任务
 

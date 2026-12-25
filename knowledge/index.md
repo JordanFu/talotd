@@ -1,7 +1,7 @@
 # AI 组织设计知识库 — 索引
 
 > 按 Karpathy LLM Wiki 模式维护 · LLM 负责更新 · 人类负责审核
-> 最后更新: 2026-12-25
+> 最后更新: 2026-12-26
 
 ---
 
@@ -235,7 +235,7 @@
 | [WP 10 26 Managers as gatekeepers comp 0](wiki/pdf-source-crawford-anu-edu-au-wp-10-26-managers-as-gatekeepers-comp-0.md) | crawford.anu.edu.au | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 9 次 |
 | [AFGE v OPM](wiki/pdf-source-democracyforward-org-afge-v-opm.md) | democracyforward.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 5 次 |
 | [东莞 AI 训练师竞赛：考核范围不是企业 AI fluency 或晋升标准](wiki/pdf-source-dgstb-dg-gov-cn-4594633.md) | 东莞市人社局、科技局等 | AI fluency与职业技能评价 | 高：区分竞赛证书与岗位/晋升证据 | 10页全文已读，引用 17 次 |
-| [AIEI MU Dec26](wiki/pdf-source-digitaleconomy-stanford-edu-aiei-mu-dec26.md) | digitaleconomy.stanford.edu | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
+| [AIEI MU Dec26](wiki/pdf-source-digitaleconomy-stanford-edu-aiei-mu-dec26.md) | digitaleconomy.stanford.edu | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 4 次 |
 | [任务扩展实验：工具辅助与独立理解分开看](wiki/pdf-source-docs-iza-org-dp18999.md) | Hanna Brosch等、IZA讨论论文 | 把任务辅助表现与岗位独立责任分开，能比单看成品更具体地发现带教需要。 | L2；旧研究，非普遍成效 | 导论、实验设计、主要结果及限制；106页含附录未逐页精读，引用 10 次 |
 | [IZA：分工的产出、协调与学习取舍](wiki/pdf-source-docs-iza-org-dp19032.md) | IZA | 分工、协调与同事学习 | 摘要、引言、数据方法、同事缺勤识别及情境实验已读，主编核封面与摘要；99页附录未逐页核查。 | 已下载并形成限定范围摘要，引用 8 次 |
 | [dp19102](wiki/pdf-source-docs-iza-org-dp19102.md) | docs.iza.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
@@ -288,8 +288,10 @@
 | [Tata乘用车：流动与绩效权益延续条件](wiki/pdf-source-nsearchives-nseindia-com-tatamotorssjs-28112026184334-nsebsepotsalballot.md) | Tata Motors Passenger Vehicles Limited | AI组织设计 | 首页、资格、归属与调动相关条款（含第14—16页）；非21页全文精读。 | 已下载；已核指定范围，非全文精读 |
 | [AR 31078 MEESHO 2025 2026 A 8578643 02092026133711](wiki/pdf-source-nsearchives-nseindia-in-ar-31078-meesho-2025-2026-a-8578643-02092026133711.md) | nsearchives.nseindia.in | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [Carysil：汇报变化与高级管理人员披露分类](wiki/pdf-source-nsearchives-nseindia-in-acrysil-27112026220309-intimation271126.md) | Carysil Limited、印度国家证券交易所 | AI组织设计 | Carysil调整汇报与披露分类，两名负责人并非离职 | 已下载；已读指定范围，非效果验证 |
+| [DRREDDY 24122026214600 SE CEO signed](wiki/pdf-source-nsearchives-nseindia-in-drreddy-24122026214600-se-ceo-signed.md) | nsearchives.nseindia.in | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 4 次 |
 | [Tata商用车：不同法人资格与独立激励计划](wiki/pdf-source-nsearchives-nseindia-in-tml2-28112026180102-final-bsense-letter-notice-1.md) | Tata Motors Limited | AI组织设计 | 首页、拟决议、资格及相关处置页（含第17、20页）；非103页全文精读。 | 已下载；已核指定范围，非全文精读 |
 | [NIST.AI.800 2.ipd](wiki/pdf-source-nvlpubs-nist-gov-nist-ai-800-2-ipd.md) | nvlpubs.nist.gov | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
+| [Advertisement021126](wiki/pdf-source-ongcindia-com-advertisement021126.md) | ongcindia.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [ccc89881 22bc 45fd 9550 c4c4faaace84](wiki/pdf-source-paper-people-com-cn-ccc89881-22bc-45fd-9550-c4c4faaace84.md) | paper.people.com.cn | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [6456498](wiki/pdf-source-papers-ssrn-com-6456498.md) | papers.ssrn.com | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 6 次 |
 | [7088100](wiki/pdf-source-papers-ssrn-com-7088100.md) | papers.ssrn.com | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 2 次 |
@@ -361,6 +363,7 @@
 | [Experis AI规模化调查：旧岗扩责与新专业角色并存](wiki/pdf-source-experis-com-experis-leadership-playbook-scaling-ai-securely-report.md) | Experis / ManpowerGroup | AI组织设计、人才发展、AI fluency | 管理者自报支持旧岗扩责与新角色并存，实际落地待核 | 局部精读，引用 10 次 |
 | [EY：Future of Pay Report 2026](wiki/pdf-source-ey-ey-future-of-pay-report-2026.md) | EY | 技能薪酬、生产率锚点、AI 人才溢价 | 强相关：薪酬与激励机制 | 已下载原文，引用 207 次 |
 | [pip faq 2026](wiki/pdf-source-facs-org-pip-faq-2026.md) | facs.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 6 次 |
+| [20261224 newsrelease 01](wiki/pdf-source-family-co-jp-20261224-newsrelease-01.md) | family.co.jp | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [美联储 AI与美国经济综述：初级就业信号主要来自被引研究](wiki/pdf-source-federalreserve-gov-2026074pap.md) | Federal Reserve Board | 人才发展、招聘、AI组织设计 | 16%为被引估计，不能当作本论文新测全美降幅 | 局部精读，引用 9 次 |
 | [2026081700406](wiki/pdf-source-geelyauto-com-hk-2026081700406.md) | geelyauto.com.hk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [2026 25349](wiki/pdf-source-govinfo-gov-2026-25349.md) | govinfo.gov | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 4 次 |
@@ -382,7 +385,7 @@
 | [people readiness report](wiki/pdf-source-kyndryl-com-people-readiness-report.md) | kyndryl.com | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 11 次 |
 | [McKinsey：The State of Organizations 2026](wiki/pdf-source-mckinsey-company-mckinsey-the-state-of-organizations-2026.md) | McKinsey & Company | AI组织设计、人才发展、变革管理 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
 | [日本裁量劳动制初值：工时认知与实际负担分开](wiki/pdf-source-mhlw-go-jp-001773621.md) | 厚生劳动省、JILPT调查 | AI组织设计 | PDF第1、2、6、7页：版本、抽样、分布与均值注释；未读全107页或微观数据。 | 已下载；已读指定范围，非效果验证 |
-| [New Future Of Work2026](wiki/pdf-source-microsoft-com-new-future-of-work2026.md) | microsoft.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
+| [New Future Of Work2026](wiki/pdf-source-microsoft-com-new-future-of-work2026.md) | microsoft.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 7 次 |
 | [W020211227626977039770](wiki/pdf-source-mohrss-gov-cn-w020211227626977039770.md) | mohrss.gov.cn | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [DWN.jsp](wiki/pdf-source-molit-go-kr-dwn-jsp.md) | molit.go.kr | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [DWN.jsp](wiki/pdf-source-molit-go-kr-dwn-jsp.md) | molit.go.kr | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
