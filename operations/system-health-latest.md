@@ -1,6 +1,6 @@
 # 系统健康状态
 
-> 自动生成：2026-12-24T19:39:30.752Z
+> 自动生成：2026-12-25T01:52:16.685Z
 
 ## 一眼判断
 
@@ -14,13 +14,13 @@
 
 ## 情报流状态
 
-- 最新日期：2026-12-24
+- 最新日期：2026-12-25
 - 今日卡片数：9
 - 今日新增事实：7
 - 旧线复核 / Context：0
 - 弱信号：1
 - 缺口记录：1
-- 渠道覆盖：官方、报告学术、媒体、JD薪酬、社媒公众号
+- 渠道覆盖：媒体、报告学术、官方、JD薪酬、社媒公众号
 - sourceUrl 缺失：0
 
 ## 专题研究状态
@@ -35,15 +35,15 @@
 
 - Catalog 日期：2026-12-25
 - 知识源：4
-- 报告 / 知识页：369
+- 报告 / 知识页：370
 - 待重试 PDF：22
 - 本地或私有路径泄露：0
 - 缺失 summaryFile：0
 
 ## 自动化状态
 
-- 信息库当日交付：scheduled
-- 信息库线上内容一致：未确认
+- 信息库当日交付：published
+- 信息库线上内容一致：已核对
 - 信息库交付截止：北京时间 11:30；告警不等于内容补跑完成。
 - 本地正式任务：scheduled
 - GitHub Actions 角色：fallback-only
@@ -56,7 +56,7 @@
 ## 链接检查
 
 - 一方断链数：0
-- 外部链接 warning：16
+- 外部链接 warning：18
 - 公开扫描桥接：ok:200、ok:200
 
 ## 质量语义
@@ -68,12 +68,10 @@
 ## 当前问题
 
 - ✅ 无 P0 fail。
-- ⚠️ 最新日期同一子主题超过 40%：44%；需要关注广谱雷达覆盖。
 - ⚠️ external link not hard-checked in Phase 1
 - ⚠️ external link not hard-checked in Phase 1
 - ⚠️ knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。
 - ⚠️ external link not hard-checked in Phase 1
-- ⚠️ 信息库交付待核验：scheduled
 - ⚠️ 信息库质量为 warn
 - ⚠️ 专题研究状态为 warn
 - ⚠️ 专题待正式重跑 30 天
