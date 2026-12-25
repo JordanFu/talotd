@@ -9515,6 +9515,30 @@
         "static.cninfo.com.cn"
       ],
       "originalUrl": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741636.PDF"
+    },
+    {
+      "id": "p263",
+      "title": "AIEI MU Dec26",
+      "originalTitle": "AIEI MU Dec26",
+      "author": "digitaleconomy.stanford.edu",
+      "publisher": "digitaleconomy.stanford.edu",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-25",
+      "description": "AIEI MU Dec26 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-digitaleconomy-stanford-edu-aiei-mu-dec26.md",
+      "rawFile": "./knowledge/raw/digitaleconomy-stanford-edu-aiei-mu-dec26.pdf",
+      "fileName": "digitaleconomy-stanford-edu-aiei-mu-dec26.pdf",
+      "fileSize": "94023 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "digitaleconomy.stanford.edu"
+      ],
+      "originalUrl": "https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf"
     }
   ]
 }
