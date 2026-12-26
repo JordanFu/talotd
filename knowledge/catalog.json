@@ -9611,6 +9611,54 @@
         "family.co.jp"
       ],
       "originalUrl": "https://www.family.co.jp/content/dam/family/company/news_releases/2026/20261224_newsrelease_01.pdf"
+    },
+    {
+      "id": "p267",
+      "title": "2024 jingdongjituanhuanjingshehuijizhilibaogao",
+      "originalTitle": "2024 jingdongjituanhuanjingshehuijizhilibaogao",
+      "author": "ir.jd.com",
+      "publisher": "ir.jd.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-26",
+      "description": "2024 jingdongjituanhuanjingshehuijizhilibaogao 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-ir-jd-com-2024-jingdongjituanhuanjingshehuijizhilibaogao.md",
+      "rawFile": "",
+      "fileName": "ir-jd-com-2024-jingdongjituanhuanjingshehuijizhilibaogao.pdf",
+      "fileSize": "download pending",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "ir.jd.com"
+      ],
+      "originalUrl": "https://ir.jd.com/system/files-encrypted/nasdaq_kms/assets/2025/06/19/15-19-22/2024_jingdongjituanhuanjingshehuijizhilibaogao_.pdf"
+    },
+    {
+      "id": "p268",
+      "title": "AI workplace survey Oct26 findings November 2026",
+      "originalTitle": "AI workplace survey Oct26 findings November 2026",
+      "author": "air.org",
+      "publisher": "air.org",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-26",
+      "description": "AI workplace survey Oct26 findings November 2026 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-air-org-ai-workplace-survey-oct26-findings-november-2026.md",
+      "rawFile": "./knowledge/raw/air-org-ai-workplace-survey-oct26-findings-november-2026.pdf",
+      "fileName": "air-org-ai-workplace-survey-oct26-findings-november-2026.pdf",
+      "fileSize": "105180 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "air.org"
+      ],
+      "originalUrl": "https://www.air.org/sites/default/files/2026-12/AI-workplace-survey-Oct26-findings-November-2026.pdf"
     }
   ]
 }

@@ -51,6 +51,7 @@ DRREDDY 24122026214600 SE CEO signed 已作为日报/周报 PDF 证据源入库�
 
 ## 被引用位置
 
+- `daily/2026-12-26.md:90`：印度国家证券交易所公司披露
 - `specials/ai-org-talent-mechanism/2026-12-25/00-overview.md:15`：印度 Dr. Reddy’s 监管披露
 - `specials/ai-org-talent-mechanism/2026-12-25/04-promotion-system.md:15`：公司在印度国家证券交易所的披露
 - `specials/ai-org-talent-mechanism/2026-12-25/04-promotion-system.md:73`：Dr. Reddy’s 印度交易所正式公告
