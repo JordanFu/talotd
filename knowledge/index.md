@@ -1,7 +1,7 @@
 # AI 组织设计知识库 — 索引
 
 > 按 Karpathy LLM Wiki 模式维护 · LLM 负责更新 · 人类负责审核
-> 最后更新: 2026-12-26
+> 最后更新: 2026-12-27
 
 ---
 
@@ -253,6 +253,8 @@
 | [9178ACBFF9 99AA1C751BFA01A4BFC572E4F8EFCE50](wiki/pdf-source-file-finance-sina-com-cn-9178acbff9-99aa1c751bfa01a4bfc572e4f8efce50.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [ST中珠：员工持股草案中的公司原因退出](wiki/pdf-source-file-finance-sina-com-cn-12728450.md) | 中珠医疗控股股份有限公司 | AI组织设计 | 先读同源HTML出资、解锁及处置，下载成功后补核PDF第1—3、29—30页风险与退出；非34页全文精读。 | 已下载；已核指定范围，非全文精读 |
 | [692B3AD95E 5057B94EC8E50AE46D6164C4DD3F08DD](wiki/pdf-source-file-finance-sina-com-cn-692b3ad95e-5057b94ec8e50ae46d6164c4dd3f08dd.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
+| [692B3AD95E FB9B3BD24933EFE403FEDDB2F2535CF5](wiki/pdf-source-file-finance-sina-com-cn-692b3ad95e-fb9b3bd24933efe403feddb2f2535cf5.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
+| [12283387](wiki/pdf-source-file-finance-sina-com-cn-12283387.md) | file.finance.sina.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [Founder Reports：AI核验劳动与调查分母](wiki/pdf-source-founderreports-com-botsitting-report-2026-fr.md) | Founder Reports | 核验容量与题项分母 | L2自报观察，非净收益或裁员效果 | 缓存20页，核指定段及第10页图像，非全文精读；引用 6 次 |
 | [AIGW：AI 企业劳动力架构九案例](wiki/pdf-source-gaeedu-public-files-s3-us-east-2-amazonaws-com-workforce-architecture-for-enterprise-9-cases.md) | AIGW Policy Observatory | AI组织设计、人才发展、决策权、人员流动 | 强相关：九域劳动力架构与员工净收益诊断 | 已核读关键章节，引用 1 次 |
 | [ai index report 2026 chapter 4 economy](wiki/pdf-source-hai-stanford-edu-ai-index-report-2026-chapter-4-economy.md) | hai.stanford.edu | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
@@ -325,6 +327,7 @@
 | [1225733906](wiki/pdf-source-static-cninfo-com-cn-1225733906.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [1225740023](wiki/pdf-source-static-cninfo-com-cn-1225740023.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [1225741636](wiki/pdf-source-static-cninfo-com-cn-1225741636.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
+| [1225747548](wiki/pdf-source-static-cninfo-com-cn-1225747548.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [688568 20261128 D8CD](wiki/pdf-source-static-sse-com-cn-688568-20261128-d8cd.md) | static.sse.com.cn | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
 | [47382ae415a209fd161bc19a1f9b3704](wiki/pdf-source-static-www-tencent-com-47382ae415a209fd161bc19a1f9b3704.md) | static.www.tencent.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [gov.uscourts.cand.474095.38.0](wiki/pdf-source-storage-courtlistener-com-gov-uscourts-cand-474095-38-0.md) | storage.courtlistener.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
@@ -342,7 +345,7 @@
 | [the adecco group annual report 2025](wiki/pdf-source-adeccogroup-com-the-adecco-group-annual-report-2025.md) | adeccogroup.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [AHRI WorkOutlook Report December 2026](wiki/pdf-source-ahri-com-au-ahri-workoutlook-report-december-2026.md) | ahri.com.au | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [AIHR：HR Priorities 2026 Report](wiki/pdf-source-aihr-aihr-hr-priorities-2026-report.md) | AIHR | 技能本位组织、HR 重构、skill count | 强相关：岗位与技能体系 | 已下载原文，引用 1 次 |
-| [AI workplace survey Oct26 findings November 2026](wiki/pdf-source-air-org-ai-workplace-survey-oct26-findings-november-2026.md) | air.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
+| [AI workplace survey Oct26 findings November 2026](wiki/pdf-source-air-org-ai-workplace-survey-oct26-findings-november-2026.md) | air.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 6 次 |
 | [Whitepaper Impact of AI on U.S. Labor Market 2026 R2 1](wiki/pdf-source-apollo-com-whitepaper-impact-of-ai-on-u-s-labor-market-2026-r2-1.md) | apollo.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 18 次 |
 | [152198](wiki/pdf-source-arabtimesonline-com-152198.md) | arabtimesonline.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [BHEF：AI软件工程能力图与培养边界](wiki/pdf-source-bhef-com-ai-enabled-software-engineer-competency-map.md) | BHEF | AI组织设计、人才发展 | 能力框架，非晋升量表 | 已缓存8页，读指定段并核第7页图像，非全文精读 |
@@ -355,6 +358,7 @@
 | [芝加哥联储：人工智能的任务收益与职业体验](wiki/pdf-source-chicagofed-org-wp2026-22.md) | Federal Reserve Bank of Chicago | 任务收益、职业机会与评价体验 | L2样本描述，非因果 | 已下载，方法与结果部分已读，引用 4 次 |
 | [the impact of agentic ai on network operations](wiki/pdf-source-cisco-com-the-impact-of-agentic-ai-on-network-operations.md) | cisco.com | AI组织设计、变革管理 | 待评估：需精读后确定 | 已索引待重试，引用 4 次 |
 | [人工智能相关劳动力需求的近期演变：招聘与在职薪酬分开看](wiki/pdf-source-clevelandfed-org-wp2624.md) | Federal Reserve Bank of Cleveland | 岗位需求、薪酬比较与样本边界 | 薪酬高相关；不是采用的因果效果 | 已读正文主要方法结果并形成机制摘要；附录未全部精读，引用 12 次 |
+| [CORRECTED TRANSCRIPT Cloudflare Inc NET US Q3 2026 Earnings Call 5 November 2026 5 00 PM ET](wiki/pdf-source-cloudflare-net-corrected-transcript-cloudflare-inc-net-us-q3-2026-earnings-call-5-november-2026-.md) | cloudflare.net | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [德勤：从试点到规模化——打造AI原生企业](wiki/pdf-source-deloitte-deloitte-cn-building-the-ai-native-enterprise-zh-20261026.md) | Deloitte | AI组织设计 | 六维框架；非组织效果验证 | 已缓存21页，读指定段并核第19页图像；非全文精读 |
 | [us spans and layers for the modern organization 2020](wiki/pdf-source-deloitte-us-spans-and-layers-for-the-modern-organization-2020.md) | Deloitte | AI组织设计、变革管理 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [TEN 05 26 1](wiki/pdf-source-dol-gov-ten-05-26-1.md) | dol.gov | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
@@ -373,12 +377,14 @@
 | [26 090 96f92aa0 37d9 4789 beaa 5c0cb87a4032](wiki/pdf-source-hbs-edu-26-090-96f92aa0-37d9-4789-beaa-5c0cb87a4032.md) | hbs.edu | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 5 次 |
 | [ENEOS：跨法人经营与战略资源权](wiki/pdf-source-hd-eneos-co-jp-20261127-03-01-mr02.md) | ENEOS Holdings | 实际阅读范围与证据边界 | L2限指定范围 | 三页原件仅前两页正文；第三页组织图未核，引用 8 次 |
 | [HiBob 2026 report AI maturity benchmarks and where the workforce stand](wiki/pdf-source-hibob-com-hibob-2026-report-ai-maturity-benchmarks-and-where-the-workforce-stand.md) | hibob.com | AI组织设计、人才发展 | 待评估：需精读后确定 | 已索引待重试，引用 5 次 |
+| [20261225 JP](wiki/pdf-source-hino-co-jp-20261225-jp.md) | hino.co.jp | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [2026090400829 c](wiki/pdf-source-hkexnews-hk-2026090400829-c.md) | hkexnews.hk | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [航空工作文件：有效人工监督的实际条件](wiki/pdf-source-icao-int-atconf7-2026-wp-112-en.md) | 阿曼、ITF、IFALPA、IFATCA；ICAO会议文件库 | 实际阅读范围与证据边界 | L2限指定范围 | 已读公开解析的四页工作文件；本地下载未成功，最终采纳结果未核，引用 4 次 |
 | [cesifo1 wp12373](wiki/pdf-source-ifo-de-cesifo1-wp12373.md) | ifo.de | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 3 次 |
 | [ILO Brief ASEAN AI v11 clean](wiki/pdf-source-ilo-org-ilo-brief-asean-ai-v11-clean.md) | ilo.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [Artificial intelligence adoption in Chinese enterprises CH](wiki/pdf-source-ilo-org-artificial-intelligence-adoption-in-chinese-enterprises-ch.md) | ilo.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 8 次 |
 | [0000050863 26 000011](wiki/pdf-source-intc-com-0000050863-26-000011.md) | intc.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
+| [Addendum dated 14 12 2026](wiki/pdf-source-ircon-org-addendum-dated-14-12-2026.md) | ircon.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [2Q26 earnings transcript](wiki/pdf-source-jpmorganchase-com-2q26-earnings-transcript.md) | jpmorganchase.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 9 次 |
 | [丘比：接班内定与正式到任分开](wiki/pdf-source-kewpie-com-ir-261130.md) | 丘比（Kewpie） | 制度用途、权责与实施阶段 | 1页全文已读。 | 已下载并形成限定范围摘要，引用 5 次 |
 | [20251126 1en](wiki/pdf-source-kuraray-com-20251126-1en.md) | kuraray.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 4 次 |

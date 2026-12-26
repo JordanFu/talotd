@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-27",
   "mode": "karpathy-llm-wiki",
   "schema": "knowledge/CLAUDE.md",
   "categories": {
@@ -9659,6 +9659,150 @@
         "air.org"
       ],
       "originalUrl": "https://www.air.org/sites/default/files/2026-12/AI-workplace-survey-Oct26-findings-November-2026.pdf"
+    },
+    {
+      "id": "p269",
+      "title": "692B3AD95E FB9B3BD24933EFE403FEDDB2F2535CF5",
+      "originalTitle": "692B3AD95E FB9B3BD24933EFE403FEDDB2F2535CF5",
+      "author": "file.finance.sina.com.cn",
+      "publisher": "file.finance.sina.com.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-27",
+      "description": "692B3AD95E FB9B3BD24933EFE403FEDDB2F2535CF5 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-file-finance-sina-com-cn-692b3ad95e-fb9b3bd24933efe403feddb2f2535cf5.md",
+      "rawFile": "./knowledge/raw/file-finance-sina-com-cn-692b3ad95e-fb9b3bd24933efe403feddb2f2535cf5.pdf",
+      "fileName": "file-finance-sina-com-cn-692b3ad95e-fb9b3bd24933efe403feddb2f2535cf5.pdf",
+      "fileSize": "147406 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "file.finance.sina.com.cn"
+      ],
+      "originalUrl": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2026/2026-12/2026-12-26/692B3AD95E-FB9B3BD24933EFE403FEDDB2F2535CF5.PDF"
+    },
+    {
+      "id": "p270",
+      "title": "12283387",
+      "originalTitle": "12283387",
+      "author": "file.finance.sina.com.cn",
+      "publisher": "file.finance.sina.com.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-27",
+      "description": "12283387 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-file-finance-sina-com-cn-12283387.md",
+      "rawFile": "./knowledge/raw/file-finance-sina-com-cn-12283387.pdf",
+      "fileName": "file-finance-sina-com-cn-12283387.pdf",
+      "fileSize": "141312 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "file.finance.sina.com.cn"
+      ],
+      "originalUrl": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-30/12283387.PDF"
+    },
+    {
+      "id": "p271",
+      "title": "1225747548",
+      "originalTitle": "1225747548",
+      "author": "static.cninfo.com.cn",
+      "publisher": "static.cninfo.com.cn",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-27",
+      "description": "1225747548 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-static-cninfo-com-cn-1225747548.md",
+      "rawFile": "./knowledge/raw/static-cninfo-com-cn-1225747548.pdf",
+      "fileName": "static-cninfo-com-cn-1225747548.pdf",
+      "fileSize": "161382 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "static.cninfo.com.cn"
+      ],
+      "originalUrl": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747548.PDF"
+    },
+    {
+      "id": "p272",
+      "title": "CORRECTED TRANSCRIPT Cloudflare Inc NET US Q3 2026 Earnings Call 5 November 2026 5 00 PM ET",
+      "originalTitle": "CORRECTED TRANSCRIPT Cloudflare Inc NET US Q3 2026 Earnings Call 5 November 2026 5 00 PM ET",
+      "author": "cloudflare.net",
+      "publisher": "cloudflare.net",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-27",
+      "description": "CORRECTED TRANSCRIPT Cloudflare Inc NET US Q3 2026 Earnings Call 5 November 2026 5 00 PM ET 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-cloudflare-net-corrected-transcript-cloudflare-inc-net-us-q3-2026-earnings-call-5-november-2026-.md",
+      "rawFile": "./knowledge/raw/cloudflare-net-corrected-transcript-cloudflare-inc-net-us-q3-2026-earnings-call-5-november-2026-.pdf",
+      "fileName": "cloudflare-net-corrected-transcript-cloudflare-inc-net-us-q3-2026-earnings-call-5-november-2026-.pdf",
+      "fileSize": "319339 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "cloudflare.net"
+      ],
+      "originalUrl": "https://www.cloudflare.net/files/doc_financials/2026/q3/CORRECTED-TRANSCRIPT-Cloudflare-Inc-NET-US-Q3-2026-Earnings-Call-5-November-2026-5-00-PM-ET.pdf"
+    },
+    {
+      "id": "p273",
+      "title": "20261225 JP",
+      "originalTitle": "20261225 JP",
+      "author": "hino.co.jp",
+      "publisher": "hino.co.jp",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-27",
+      "description": "20261225 JP 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-hino-co-jp-20261225-jp.md",
+      "rawFile": "./knowledge/raw/hino-co-jp-20261225-jp.pdf",
+      "fileName": "hino-co-jp-20261225-jp.pdf",
+      "fileSize": "507156 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "hino.co.jp"
+      ],
+      "originalUrl": "https://www.hino.co.jp/corp/news/assets/20261225_JP.pdf"
+    },
+    {
+      "id": "p274",
+      "title": "Addendum dated 14 12 2026",
+      "originalTitle": "Addendum dated 14 12 2026",
+      "author": "ircon.org",
+      "publisher": "ircon.org",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-27",
+      "description": "Addendum dated 14 12 2026 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-ircon-org-addendum-dated-14-12-2026.md",
+      "rawFile": "./knowledge/raw/ircon-org-addendum-dated-14-12-2026.pdf",
+      "fileName": "ircon-org-addendum-dated-14-12-2026.pdf",
+      "fileSize": "1213059 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "ircon.org"
+      ],
+      "originalUrl": "https://www.ircon.org/sites/default/files/2026-12/Addendum-dated-14_12_2026.pdf"
     }
   ]
 }
