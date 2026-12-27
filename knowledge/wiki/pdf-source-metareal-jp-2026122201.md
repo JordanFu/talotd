@@ -52,6 +52,9 @@ status: 已下载原始PDF，已生成结构化初筛卡片
 ## 被引用位置
 
 - `daily/2026-12-27.md:10`：MetaReal公开披露
+- `specials/ai-org-talent-mechanism/2026-12-27/00-overview.md:16`：MetaReal 披露
+- `specials/ai-org-talent-mechanism/2026-12-27/02-talent-density.md:21`：MetaReal 旧试制
+- `specials/ai-org-talent-mechanism/2026-12-27/04-promotion-system.md:71`：MetaReal 公司原件
 
 ## 后续精读任务
 

@@ -1,7 +1,7 @@
 # AI 组织设计知识库 — 索引
 
 > 按 Karpathy LLM Wiki 模式维护 · LLM 负责更新 · 人类负责审核
-> 最后更新: 2026-12-27
+> 最后更新: 2026-12-28
 
 ---
 
@@ -345,7 +345,7 @@
 | [the adecco group annual report 2025](wiki/pdf-source-adeccogroup-com-the-adecco-group-annual-report-2025.md) | adeccogroup.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [AHRI WorkOutlook Report December 2026](wiki/pdf-source-ahri-com-au-ahri-workoutlook-report-december-2026.md) | ahri.com.au | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [AIHR：HR Priorities 2026 Report](wiki/pdf-source-aihr-aihr-hr-priorities-2026-report.md) | AIHR | 技能本位组织、HR 重构、skill count | 强相关：岗位与技能体系 | 已下载原文，引用 1 次 |
-| [AI workplace survey Oct26 findings November 2026](wiki/pdf-source-air-org-ai-workplace-survey-oct26-findings-november-2026.md) | air.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 7 次 |
+| [AI workplace survey Oct26 findings November 2026](wiki/pdf-source-air-org-ai-workplace-survey-oct26-findings-november-2026.md) | air.org | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 8 次 |
 | [Whitepaper Impact of AI on U.S. Labor Market 2026 R2 1](wiki/pdf-source-apollo-com-whitepaper-impact-of-ai-on-u-s-labor-market-2026-r2-1.md) | apollo.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 18 次 |
 | [152198](wiki/pdf-source-arabtimesonline-com-152198.md) | arabtimesonline.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [BHEF：AI软件工程能力图与培养边界](wiki/pdf-source-bhef-com-ai-enabled-software-engineer-competency-map.md) | BHEF | AI组织设计、人才发展 | 能力框架，非晋升量表 | 已缓存8页，读指定段并核第7页图像，非全文精读 |
@@ -391,7 +391,7 @@
 | [可乐丽：客户导向与商业化职能承接](wiki/pdf-source-kuraray-com-20261125-1en.md) | Kuraray | 从技术导向转向客户导向，不只是改事业名称，还要说明业务开发由谁负责。 | L2；披露事实，非普遍成效 | 三页公告及组织图文字全文，引用 10 次 |
 | [people readiness report](wiki/pdf-source-kyndryl-com-people-readiness-report.md) | kyndryl.com | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 11 次 |
 | [McKinsey：The State of Organizations 2026](wiki/pdf-source-mckinsey-company-mckinsey-the-state-of-organizations-2026.md) | McKinsey & Company | AI组织设计、人才发展、变革管理 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |
-| [2026122201](wiki/pdf-source-metareal-jp-2026122201.md) | metareal.jp | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
+| [2026122201](wiki/pdf-source-metareal-jp-2026122201.md) | metareal.jp | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 4 次 |
 | [日本裁量劳动制初值：工时认知与实际负担分开](wiki/pdf-source-mhlw-go-jp-001773621.md) | 厚生劳动省、JILPT调查 | AI组织设计 | PDF第1、2、6、7页：版本、抽样、分布与均值注释；未读全107页或微观数据。 | 已下载；已读指定范围，非效果验证 |
 | [New Future Of Work2026](wiki/pdf-source-microsoft-com-new-future-of-work2026.md) | microsoft.com | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 7 次 |
 | [W020211227626977039770](wiki/pdf-source-mohrss-gov-cn-w020211227626977039770.md) | mohrss.gov.cn | AI组织设计、人才发展 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
