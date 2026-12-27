@@ -11344,16 +11344,16 @@
   ],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-26T18:17:42.376Z",
+    "checkedAt": "2026-12-27T01:40:53.526Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 7006,
-    "externalWarnings": 20,
+    "firstPartyChecked": 7044,
+    "externalWarnings": 22,
     "brokenCount": 0,
     "publicScanBridge": [
       {
         "ok": true,
         "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-26.html"
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-27.html"
       },
       {
         "ok": true,

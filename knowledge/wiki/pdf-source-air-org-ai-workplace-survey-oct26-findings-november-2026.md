@@ -52,6 +52,7 @@ AI workplace survey Oct26 findings November 2026 已作为日报/周报 PDF 证�
 ## 被引用位置
 
 - `daily/2026-12-26.md:42`：美国研究机构AIR调查简报
+- `daily/2026-12-27.md:3`：*12月26日口径更正： AIR简报所报54%，分母是现岗至少满一年的受访者，不是2004名全职受访者全样本；64%的分母是报告获得支持者。此处更正不计新增事件。[简报第2页](#page=2)
 - `specials/ai-org-talent-mechanism/2026-12-26/00-overview.md:13`：AIR 调查原简报
 - `specials/ai-org-talent-mechanism/2026-12-26/02-talent-density.md:20`：美国研究机构 AIR 11 月简报
 - `specials/ai-org-talent-mechanism/2026-12-26/02-talent-density.md:75`：AIR 美国在岗员工调查简报

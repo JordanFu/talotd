@@ -9803,6 +9803,54 @@
         "ircon.org"
       ],
       "originalUrl": "https://www.ircon.org/sites/default/files/2026-12/Addendum-dated-14_12_2026.pdf"
+    },
+    {
+      "id": "p275",
+      "title": "2026122201",
+      "originalTitle": "2026122201",
+      "author": "metareal.jp",
+      "publisher": "metareal.jp",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-27",
+      "description": "2026122201 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-metareal-jp-2026122201.md",
+      "rawFile": "./knowledge/raw/metareal-jp-2026122201.pdf",
+      "fileName": "metareal-jp-2026122201.pdf",
+      "fileSize": "302395 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "metareal.jp"
+      ],
+      "originalUrl": "https://www.metareal.jp/download/2026122201.pdf"
+    },
+    {
+      "id": "p276",
+      "title": "140120261222500636",
+      "originalTitle": "140120261222500636",
+      "author": "release.tdnet.info",
+      "publisher": "release.tdnet.info",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-27",
+      "description": "140120261222500636 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-release-tdnet-info-140120261222500636.md",
+      "rawFile": "./knowledge/raw/release-tdnet-info-140120261222500636.pdf",
+      "fileName": "release-tdnet-info-140120261222500636.pdf",
+      "fileSize": "302395 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "release.tdnet.info"
+      ],
+      "originalUrl": "https://www.release.tdnet.info/inbs/140120261222500636.pdf"
     }
   ]
 }
