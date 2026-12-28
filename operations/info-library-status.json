@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:44:21.105Z",
+  "generatedAt": "2026-12-28T08:31:05.783Z",
   "module": "info-feed",
   "qualityStatus": "warn",
   "latestDate": "2026-12-28",
@@ -1094,32 +1094,21 @@
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-28T01:34:15.219Z",
+    "checkedAt": "2026-12-28T01:44:22.251Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 7068,
-    "externalWarnings": 25,
+    "firstPartyChecked": 7066,
+    "externalWarnings": 20,
     "brokenCount": 0,
     "publicScanBridge": [
       {
-        "ok": false,
-        "hardBroken": false,
-        "status": null,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-27.html",
-        "reason": "network check warning: fetch failed"
+        "ok": true,
+        "status": 200,
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-28.html"
       },
       {
-        "ok": false,
-        "hardBroken": false,
-        "status": null,
-        "url": "https://jordanfu.github.io/org-intelligence-info/",
-        "reason": "network check warning: fetch failed"
-      },
-      {
-        "ok": false,
-        "hardBroken": false,
-        "status": null,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-28.html",
-        "reason": "network check warning: fetch failed"
+        "ok": true,
+        "status": 200,
+        "url": "https://jordanfu.github.io/org-intelligence-info/"
       }
     ]
   },
