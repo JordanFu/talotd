@@ -109,3 +109,8 @@
 ## 2026-12-20｜开工拉取超时，已恢复
 
 - 影响 2026-12-20。指定目录为完整的主线仓库，起点 `e5910ae167a4e239cab2b7a595c7ef3370cdd214`；首次 `git pull --rebase origin main` 连接 GitHub 443 超时，重试成功快进至 `1f6ba2bac5e5d331563304951fdfeed6931f0885`。无需在下期继续处理该阻塞。保持昨日原仓库备份不动。
+
+## 2026-12-28｜首次发布遇到 GitHub TLS 连接错误
+
+- 受影响日期 2026-12-28。四份专题、总览、HTML、首页索引及审计均已在本地通过正式门禁；产物提交 `1ee7463448178896fb408dc1c6a700f1246caffe`，起始远端 `b8a9538a1097b81b839aeb04bc7251cb9f158480`。
+- 首次 `./sync.sh` 推送未完成，回退的 `git pull --rebase origin main` 报 `LibreSSL SSL_connect: SSL_ERROR_SYSCALL`（github.com:443）；当时未进入 rebase、工作区无冲突。后续以主线已含产物提交及 Pages 部署和线上文件为恢复证据。若尚未恢复，下次优先只读核远端再重试同步。
