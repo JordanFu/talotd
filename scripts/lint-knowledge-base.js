@@ -125,6 +125,11 @@ function qualityStatus(criticalIssues, warnings) {
   return 'pass';
 }
 
+function isProcessRecord(entry) {
+  return /(?:local-knowledge-review-|knowledge-taxonomy-dedup-review-|^info-(?:weekly|monthly)-|^topic-(?:weekly|monthly)-|^obsidian-vault(?:$|-full-source-map-|-map-))/.test(entry.id || '')
+    || /(?:operations\/knowledge-reviews\/|(?:daily|daily-report)\/(?:weekly|monthly)-|specials\/[^/]+\/(?:weekly|monthly)\/|wiki\/obsidian-vault-(?:full-source-map|map)-)/.test(entry.summaryFile || '');
+}
+
 function main() {
   if (!fs.existsSync(catalogPath)) throw new Error('knowledge/catalog.json does not exist');
   if (!fs.existsSync(indexPath)) throw new Error('knowledge/index.md does not exist');
@@ -156,9 +161,7 @@ function main() {
   const duplicateSummaryFiles = duplicateReportSummaryFiles(catalog.reports || []);
   const warnings = [];
   const criticalIssues = [];
-  const misplacedReports = summaryFiles.filter((entry) =>
-    /(?:local-knowledge-review-|knowledge-taxonomy-dedup-review-|^info-(?:weekly|monthly)-|^topic-(?:weekly|monthly)-)/.test(entry.id)
-    || /(?:operations\/knowledge-reviews\/|(?:daily|daily-report)\/(?:weekly|monthly)-|specials\/[^/]+\/(?:weekly|monthly)\/)/.test(entry.summaryFile));
+  const misplacedReports = summaryFiles.filter(isProcessRecord);
   if (misplacedReports.length) criticalIssues.push(`知识库混入 ${misplacedReports.length} 份巡检或周期报告；请归回运营记录或已有报告空间。`);
 
 
@@ -265,4 +268,6 @@ ${duplicateSummaryRows}
   }
 }
 
-main();
+if (require.main === module) main();
+
+module.exports = { isProcessRecord };

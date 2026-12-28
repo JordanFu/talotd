@@ -75,16 +75,6 @@
   },
   "knowledgeSources": [
     {
-      "id": "obsidian-vault",
-      "title": "Obsidian 本地知识库",
-      "sourceType": "local",
-      "status": "已全量覆盖索引，2026-06-30 增量已抽取公开安全主题页",
-      "path": "本地 Obsidian Vault（公开仓库不暴露本地绝对路径）",
-      "description": "本地 Vault 当前识别 70 篇 Markdown；2026-06-30 已新增公开安全 source map（覆盖 69 篇，排除 1 篇内部敏感来源），并抽取字节跳动 AI 时代领导力原则、AI 五环协同人才体系、AI 原生组织操作模式等公开安全主题页。内部敏感来源不进入公开仓库正文或公开 source map。",
-      "summaryFile": "./knowledge/wiki/obsidian-vault-full-source-map-2026-05-22.md",
-      "rawFile": "./knowledge/raw/obsidian-vault-source-map-2026-06-30.json"
-    },
-    {
       "id": "bigtech-hr-ai-era-hiring-talent-2026",
       "title": "大厂 HR：AI 时代招聘标准与人才画像变化",
       "originalTitle": "大厂HR：AI时代，我们招什么人？",
@@ -1624,35 +1614,6 @@
         "AI时代管理"
       ],
       "originalUrl": "https://mp.weixin.qq.com/s/KnWTLLq4tOKMLh4vwJOemg"
-    },
-    {
-      "id": "obsidian-vault-full-source-map-2026-05-22",
-      "title": "Obsidian 本地知识库全量覆盖索引与主题沉淀",
-      "originalTitle": "Obsidian Vault Full Source Map",
-      "author": "Codex",
-      "publisher": "OD Intelligence Center",
-      "sourceType": "internal",
-      "topics": [
-        "知识管理",
-        "AI组织设计",
-        "人才发展",
-        "绩效管理",
-        "技能组织"
-      ],
-      "date": "2026-05-22",
-      "uploadDate": "2026-05-22",
-      "description": "对本地 Obsidian Vault 进行全量扫描，覆盖 58 篇 Markdown；建立 source map 并按 Concepts、Sources、People、Clippings、Daily、Templates、Root 分类沉淀知识价值。公开仓库不暴露本地绝对路径。",
-      "summaryFile": "./knowledge/wiki/obsidian-vault-full-source-map-2026-05-22.md",
-      "rawFile": "./knowledge/raw/obsidian-vault-source-map-2026-05-22.json",
-      "fileName": "obsidian-vault-source-map-2026-05-22.json",
-      "fileSize": "metadata only",
-      "tags": [
-        "Obsidian",
-        "知识管理",
-        "全量索引",
-        "Source Map",
-        "AI组织设计"
-      ]
     },
     {
       "id": "mckinsey-rewire-agentic-era-software-delivery-2026",
@@ -9326,25 +9287,27 @@
     },
     {
       "id": "p255",
-      "title": "New Future Of Work2026",
-      "originalTitle": "New Future Of Work2026",
-      "author": "microsoft.com",
-      "publisher": "microsoft.com",
-      "sourceType": "media",
+      "title": "微软：AI工作研究中的能力形成、管理支持与隐性负担",
+      "originalTitle": "微软：AI工作研究中的能力形成、管理支持与隐性负担",
+      "author": "Microsoft Research",
+      "publisher": "Microsoft Research",
+      "sourceType": "academic",
       "topics": [
-        "AI组织设计"
+        "人才发展",
+        "AI fluency",
+        "People/HR"
       ],
-      "date": "",
+      "date": "2026",
       "uploadDate": "2026-12-22",
-      "description": "New Future Of Work2026 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "AI让当前产出更好，并不保证员工形成持久能力；组织需同时保留练习、反馈、判断和有意义的工作。 73页中核读第1—6、10、39—41页；L2研究综述，仅限已核章节，未逐篇核验底层研究。",
       "summaryFile": "./knowledge/wiki/pdf-source-microsoft-com-new-future-of-work2026.md",
       "rawFile": "./knowledge/raw/microsoft-com-new-future-of-work2026.pdf",
       "fileName": "microsoft-com-new-future-of-work2026.pdf",
       "fileSize": "5727112 bytes",
       "tags": [
-        "PDF自动入库",
-        "AI组织设计",
-        "microsoft.com"
+        "人才发展",
+        "AI fluency",
+        "People/HR"
       ],
       "originalUrl": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
     },
@@ -9518,25 +9481,27 @@
     },
     {
       "id": "p263",
-      "title": "AIEI MU Dec26",
-      "originalTitle": "AIEI MU Dec26",
-      "author": "digitaleconomy.stanford.edu",
-      "publisher": "digitaleconomy.stanford.edu",
-      "sourceType": "media",
+      "title": "斯坦福：AI经济指标的就业、采用与用户价值口径",
+      "originalTitle": "斯坦福：AI经济指标的就业、采用与用户价值口径",
+      "author": "Stanford Digital Economy Lab",
+      "publisher": "Stanford Digital Economy Lab",
+      "sourceType": "academic",
       "topics": [
-        "AI组织设计"
+        "人才发展",
+        "初级岗位",
+        "AI采用"
       ],
-      "date": "",
+      "date": "2026-12",
       "uploadDate": "2026-12-25",
-      "description": "AIEI MU Dec26 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "就业变化、工具使用与用户价值是不同指标，不能合成一个“AI已经创造生产率”的结论。 已核读1页全文；L2月度指标综述，底层模型和数据未重新估计。",
       "summaryFile": "./knowledge/wiki/pdf-source-digitaleconomy-stanford-edu-aiei-mu-dec26.md",
       "rawFile": "./knowledge/raw/digitaleconomy-stanford-edu-aiei-mu-dec26.pdf",
       "fileName": "digitaleconomy-stanford-edu-aiei-mu-dec26.pdf",
       "fileSize": "94023 bytes",
       "tags": [
-        "PDF自动入库",
-        "AI组织设计",
-        "digitaleconomy.stanford.edu"
+        "人才发展",
+        "初级岗位",
+        "AI采用"
       ],
       "originalUrl": "https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf"
     },
@@ -9638,25 +9603,27 @@
     },
     {
       "id": "p268",
-      "title": "AI workplace survey Oct26 findings November 2026",
-      "originalTitle": "AI workplace survey Oct26 findings November 2026",
-      "author": "air.org",
-      "publisher": "air.org",
-      "sourceType": "media",
+      "title": "AIR：员工使用AI、工作便利与学习支持的不同分母",
+      "originalTitle": "AIR：员工使用AI、工作便利与学习支持的不同分母",
+      "author": "American Institutes for Research（AIR）",
+      "publisher": "American Institutes for Research（AIR）",
+      "sourceType": "academic",
       "topics": [
-        "AI组织设计"
+        "人才发展",
+        "AI fluency",
+        "员工体验"
       ],
-      "date": "",
+      "date": "2026-11",
       "uploadDate": "2026-12-26",
-      "description": "AI workplace survey Oct26 findings November 2026 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "AI使用普及，不等于员工普遍减负；培训供给、实际参与和工作便利需要分别核验。 已核读2页全文；L2概率样本加权自陈调查，不证明因果。",
       "summaryFile": "./knowledge/wiki/pdf-source-air-org-ai-workplace-survey-oct26-findings-november-2026.md",
       "rawFile": "./knowledge/raw/air-org-ai-workplace-survey-oct26-findings-november-2026.pdf",
       "fileName": "air-org-ai-workplace-survey-oct26-findings-november-2026.pdf",
       "fileSize": "105180 bytes",
       "tags": [
-        "PDF自动入库",
-        "AI组织设计",
-        "air.org"
+        "人才发展",
+        "AI fluency",
+        "员工体验"
       ],
       "originalUrl": "https://www.air.org/sites/default/files/2026-12/AI-workplace-survey-Oct26-findings-November-2026.pdf"
     },
@@ -9806,41 +9773,47 @@
     },
     {
       "id": "p275",
-      "title": "2026122201",
-      "originalTitle": "2026122201",
-      "author": "metareal.jp",
-      "publisher": "metareal.jp",
-      "sourceType": "media",
+      "title": "Metareal：AI默认执行、人工例外审批与绩效约束",
+      "originalTitle": "Metareal：AI默认执行、人工例外审批与绩效约束",
+      "author": "Metareal（日本上市公司）",
+      "publisher": "Metareal（日本上市公司）",
+      "sourceType": "company-primary",
       "topics": [
-        "AI组织设计"
+        "AI组织设计",
+        "组织机制",
+        "绩效管理",
+        "People/HR"
       ],
-      "date": "",
+      "date": "2026-12-22",
       "uploadDate": "2026-12-27",
-      "description": "2026122201 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "这是一项把人工执行设为例外并连接绩效的制度声明；尚不能证明员工净减负或组织效率已提高。 已核读3页全文；L2公司一手制度披露，实施效果未独立验证。",
       "summaryFile": "./knowledge/wiki/pdf-source-metareal-jp-2026122201.md",
       "rawFile": "./knowledge/raw/metareal-jp-2026122201.pdf",
       "fileName": "metareal-jp-2026122201.pdf",
       "fileSize": "302395 bytes",
       "tags": [
-        "PDF自动入库",
         "AI组织设计",
-        "metareal.jp"
+        "组织机制",
+        "绩效管理",
+        "People/HR"
       ],
       "originalUrl": "https://www.metareal.jp/download/2026122201.pdf"
     },
     {
       "id": "p276",
-      "title": "140120261222500636",
+      "title": "Metareal人工执行例外制度：TDnet同文镜像",
       "originalTitle": "140120261222500636",
       "author": "release.tdnet.info",
       "publisher": "release.tdnet.info",
-      "sourceType": "media",
+      "sourceType": "company-primary",
       "topics": [
-        "AI组织设计"
+        "AI组织设计",
+        "组织机制",
+        "绩效管理"
       ],
-      "date": "",
+      "date": "2026-12-22",
       "uploadDate": "2026-12-27",
-      "description": "140120261222500636 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "description": "与官网公告SHA-256一致；采用主卡中文结论，不作为独立证据。",
       "summaryFile": "./knowledge/wiki/pdf-source-release-tdnet-info-140120261222500636.md",
       "rawFile": "./knowledge/raw/release-tdnet-info-140120261222500636.pdf",
       "fileName": "release-tdnet-info-140120261222500636.pdf",
@@ -9850,7 +9823,34 @@
         "AI组织设计",
         "release.tdnet.info"
       ],
-      "originalUrl": "https://www.release.tdnet.info/inbs/140120261222500636.pdf"
+      "originalUrl": "https://www.release.tdnet.info/inbs/140120261222500636.pdf",
+      "canonicalId": "p275"
+    },
+    {
+      "id": "p277",
+      "title": "地平线与比亚迪：战略合作框架不等于组织整合落地",
+      "originalTitle": "自愿公告：订立战略合作框架协议",
+      "author": "地平线",
+      "publisher": "地平线 / HKEX",
+      "sourceType": "company-primary",
+      "topics": [
+        "战略合作",
+        "组织边界",
+        "供应链协同"
+      ],
+      "date": "2026-12-27",
+      "uploadDate": "2026-12-28",
+      "description": "已核三页公开PDF；框架不代表具体交易或岗位变更落地。L2限公司披露，作为战略背景。",
+      "summaryFile": "./knowledge/wiki/pdf-source-www1-hkexnews-hk-2026122700022-c.md",
+      "rawFile": "./knowledge/raw/www1-hkexnews-hk-2026122700022-c.pdf",
+      "fileName": "www1-hkexnews-hk-2026122700022-c.pdf",
+      "fileSize": "194050 bytes",
+      "tags": [
+        "战略合作",
+        "组织边界",
+        "供应链协同"
+      ],
+      "originalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700022_c.pdf"
     }
   ]
 }

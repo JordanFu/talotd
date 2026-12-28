@@ -3,7 +3,7 @@ title: Obsidian 本地知识库全量覆盖索引与主题沉淀
 source: 本地 Obsidian Vault（路径已脱敏）
 date: 2026-05-22
 ingested: 2026-05-22
-sourceFile: ../raw/obsidian-vault-source-map-2026-05-22.json
+sourceFile: ../../knowledge/raw/obsidian-vault-source-map-2026-05-22.json
 tags: [Obsidian, 知识管理, AI组织设计, 全量索引]
 ---
 

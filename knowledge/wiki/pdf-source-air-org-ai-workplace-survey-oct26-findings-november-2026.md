@@ -1,53 +1,39 @@
 ---
-title: AI workplace survey Oct26 findings November 2026
-source: air.org
-date: 待核验
+title: AIR：员工使用AI、工作便利与学习支持的不同分母
+source: American Institutes for Research（AIR）
+date: 2026-11
 ingested: 2026-12-26
 sourceFile: ../raw/air-org-ai-workplace-survey-oct26-findings-november-2026.pdf
 sourceUrl: https://www.air.org/sites/default/files/2026-12/AI-workplace-survey-Oct26-findings-November-2026.pdf
-tags: [AI组织设计]
-status: 已下载原始PDF，已生成结构化初筛卡片
+tags: [人才发展, AI fluency, 员工体验]
+status: 已下载原文；已核读注明范围
 ---
 
-# AI workplace survey Oct26 findings November 2026
+# AIR：员工使用AI、工作便利与学习支持的不同分母
 
 ## 一句话判断
 
-AI workplace survey Oct26 findings November 2026 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。
+AI使用普及，不等于员工普遍减负；培训供给、实际参与和工作便利需要分别核验。
 
-## 入库状态
+## 来源与阅读边界
 
-- **来源机构**：air.org
-- **来源类型**：media
-- **原文 URL**：https://www.air.org/sites/default/files/2026-12/AI-workplace-survey-Oct26-findings-November-2026.pdf
-- **原始文件**：`knowledge/raw/air-org-ai-workplace-survey-oct26-findings-november-2026.pdf`
-- **入库日期**：2026-12-26
-- **证据层级**：线索层优先；未完成精读前不进入结论层。
+- [公开原文](https://www.air.org/sites/default/files/2026-12/AI-workplace-survey-Oct26-findings-November-2026.pdf)；[本地PDF](../raw/air-org-ai-workplace-survey-oct26-findings-november-2026.pdf)。
+- 来源类型：academic。
+- 已核读2页全文；L2概率样本加权自陈调查，不证明因果。
 
-## 核心内容
+## 核心内容与证据
 
-- 当前已完成来源、引用位置和原文状态建档，避免证据散落在日报正文。
-- 尚未完成报告级摘要、关键数据口径和可复用框架抽取。
-- 需要判断它支撑的是组织设计、岗位族群、职级序列、薪酬激励，还是仅作为行业背景。
+- 第1页：83%的受访全职劳动者过去一个月至少在一项工作活动使用AI，46%至少每日使用；“工作更容易”的50%，分母仅为过去一个月使用过AI的人。
+- 第2页：23%称雇主中等或较大程度期待学习AI技能，专业与商业服务业为41%。任现职至少一年者中54%获至少一种支持；64%的参与率又只针对已获支持者。不能把这些百分比相减来推算培训缺口。
+- 方法（第2页）：2026年10月，美国18岁以上全职就业者2,004人；SSRS概率样本，四行业超额抽样，按选择、无应答和人口基准加权。发布标记为2026年11月，未确认具体日。
 
-## 你需要关注
+## 可复用判断与适用边界
 
-- 先确认发布日期、样本口径、行业范围和是否为一手材料。
-- 区分可形成结论的事实、只能作为 Context 的专家观点，以及仍需追踪的单点线索。
-- 如果报告只提供宏观背景，不应强行写入岗位/薪酬改革结论。
+用于设计“可获得支持—自愿参与—工作便利”的检查链。美国全职群体结果不能代表中国、兼职或全体员工；便利感不是净节时、加班减少或晋升收益。员工报告的担忧也不是实际失业事件。
 
-## 与近期研究主题的相关性
+## 下一步验证
 
-| 研究主题 | 相关性 | 可怎么用 |
-|---|---|---|
-| AI 组织改革 | 待验证 | 需精读后判断是否有流程、权责、岗位或治理内容。 |
-| 岗位/职级/族群 | 待验证 | 需确认是否包含岗位结构、职业通道或管理层级变化。 |
-| 薪酬/激励 | 待验证 | 需确认是否包含薪酬带宽、技能溢价、项目激励或稀缺人才定价。 |
-
-## 对日报/周报的使用方式
-
-- 先放入知识库线索层，后续按主题补充到日报/周报证据地图。
-- 精读后再决定是否拆成概念页、企业案例页或机制模板。
+比较岗位练习、带薪学习时间和求助渠道，结合员工自愿反馈及已有工作质量数据核验净负担，不新增使用日报或排名。
 
 ## 被引用位置
 
@@ -59,16 +45,3 @@ AI workplace survey Oct26 findings November 2026 已作为日报/周报 PDF 证�
 - `specials/ai-org-talent-mechanism/2026-12-26/information-candidates.md:13`：| [AIR 调查旧简报第 2 页](#page=2) | 2026 年 11 月简报；12/26 复核 | 只提口径补证，不计新事件。 晨库已引用；建议明确 54% 限在现岗至少一年者，64% 限报告获得支持者，不能写作全调查样本率。 | L2 已核原页、为自报；无因果或实际用时效果。不改信息库正文，留主编核对。 |
 - `specials/ai-org-talent-mechanism/2026-12-26/research-audit.md:9`：| 咨询、学术与制度 | AnySearch「December 26 2026 AI employee training workplace McKinsey Deloitte BCG HBR research December 25」`4087e38ca517432da9d57fd22797b2d3`。德勤趋势入口可读；麦肯锡／BCG／HBR 指定入口未直
 - `specials/ai-org-talent-mechanism/2026-12-27/02-talent-density.md:73`：[CafeRemote](https://www.caferemote.com/jobs/lt-selection-ai-trainer-apprenticeships) 标 12/26、[ApplyRemote](https://applyremote.co/jobs/ai-trainer-apprenticeships-lt-selection-cmw5
-
-## 后续精读任务
-
-- 核验报告发布日期、作者/机构、样本范围和数据口径。
-- 抽取可支撑“执行层分工合并 vs 核心专家深化”的直接证据。
-- 抽取可支撑“岗位改革背后是激励资源再配置”的薪酬、技能溢价或预算配置证据。
-- 判断是否需要拆成独立概念页、企业案例页或机制模板。
-
-## 与已有知识的关联
-
-- [[AI-First 运营模型]]
-- [[技能为本的组织]]
-- [[能力-判断评估矩阵]]

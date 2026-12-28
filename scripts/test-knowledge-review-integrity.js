@@ -1,6 +1,17 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const { isProcessRecord } = require('./lint-knowledge-base');
+
+for (const entry of [
+  { id: 'obsidian-vault' },
+  { id: 'obsidian-vault-full-source-map-2026-05-22' },
+  { id: 'renamed-import', summaryFile: './knowledge/wiki/obsidian-vault-map-2026-05-13.md' },
+  { id: 'renamed-review', summaryFile: './operations/knowledge-reviews/example.md' },
+  { id: 'info-weekly-2026-W52-quick' },
+]) assert.ok(isProcessRecord(entry), '采编、巡检与周期记录不能回流为知识资产');
+assert.equal(isProcessRecord({ id: 'gitlab-people-org-handbook-source-map-2026-05-21' }), false,
+  '外部手册的来源地图不应因 source-map 名称被误排除');
 
 const root = path.resolve(__dirname, '..');
 const wikiDir = path.join(root, 'knowledge', 'wiki');

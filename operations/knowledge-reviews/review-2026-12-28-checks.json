@@ -1,0 +1,111 @@
+{
+  "checkedAt": "2026-12-28T01:35:32.916082+00:00",
+  "baseline": "5542d1ff",
+  "pulledHead": "8ab1b5fd",
+  "pdfIntake": {
+    "urls": 269,
+    "validCached": 249,
+    "failed": 20,
+    "newRawThisRun": 1
+  },
+  "knowledge": {
+    "reports": 383,
+    "sources": 3,
+    "pdfCards": 283,
+    "templateMarkerCards": 175,
+    "pdfCatalogRecords": 287,
+    "pdfRecordsTypedMedia": 170,
+    "unknownDates": 207,
+    "yearOrMonthOnlyDates": 11,
+    "duplicateSummaryGroups": 4,
+    "identicalRawGroups": 5,
+    "retryCardCount": 23
+  },
+  "localLinks": {
+    "checked": 7068,
+    "broken": 0,
+    "externalWarnings": 25
+  },
+  "publicHttp": [
+    {
+      "url": "https://jordanfu.github.io/talotd/",
+      "status": "200",
+      "exit": 0,
+      "bytes": 208824,
+      "error": "",
+      "title": "OD 情报中心 · AI 组织设计研究"
+    },
+    {
+      "url": "https://jordanfu.github.io/talotd/hr/",
+      "status": "200",
+      "exit": 0,
+      "bytes": 1404,
+      "error": "",
+      "title": "OD 情报中心｜HR 分享版"
+    },
+    {
+      "url": "https://jordanfu.github.io/talotd/?report=info-weekly-2026-W43-quick",
+      "status": "200",
+      "exit": 0,
+      "bytes": 208824,
+      "error": "",
+      "title": "OD 情报中心 · AI 组织设计研究"
+    },
+    {
+      "url": "https://jordanfu.github.io/org-intelligence-info/",
+      "status": "200",
+      "exit": 0,
+      "bytes": 73069,
+      "error": "",
+      "title": "组织情报信息"
+    },
+    {
+      "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-27.html",
+      "status": "200",
+      "exit": 0,
+      "bytes": 17379,
+      "error": "",
+      "title": "组织情报信息"
+    },
+    {
+      "url": "https://jordanfu.github.io/talotd/knowledge/catalog.json",
+      "status": "200",
+      "exit": 0,
+      "bytes": 362906,
+      "error": "",
+      "title": ""
+    }
+  ],
+  "failedPdfUrls": [
+    "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2026cv09455/676078/70/0.pdf",
+    "https://ir.gitlab.com/sec-filings/all-sec-filings/content/0001628280-26-023407/0001628280-26-023407.pdf",
+    "https://ir.jd.com/system/files-encrypted/nasdaq_kms/assets/2025/06/19/15-19-22/2024_jingdongjituanhuanjingshehuijizhilibaogao_.pdf",
+    "https://media-publications.bcg.com/BCG-Executive-Perspectives-AI-First-Companies-Win-the-Future-Issue1-10June2025.pdf",
+    "https://papers.ssrn.com/sol3/Delivery.cfm/6456498.pdf?abstractid=6456498&mirid=1",
+    "https://papers.ssrn.com/sol3/Delivery.cfm/7088100.pdf?abstractid=7088100&mirid=1",
+    "https://papers.ssrn.com/sol3/Delivery.cfm/7520958.pdf?abstractid=7520958&mirid=1",
+    "https://rsj.beijing.gov.cn/ywsite/zyjd/zyjd_zcwj/202603/P020260323570181571620.pdf",
+    "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-28/688568_20261128_D8CD.pdf",
+    "https://web-assets.bcg.com/63/bd/63f67c5e44c19abd49fbc5916cfe/everyone-gets-the-same-models-the-edge-is-your-workforce.pdf",
+    "https://web-assets.bcg.com/73/8e/cc44cbc14a3b81695f8a3de28ff1/ai-radar-2026-web-jan-2026-edit.pdf",
+    "https://web-assets.bcg.com/dc/c5/1bcbfdc0405c85fb14972a57c20a/the-emerging-agentic-enterprise-how-leaders-must-navigate-a-new-age-of-ai.pdf",
+    "https://web-assets.bcg.com/e5/62/d97347af4faf8355ca0400f5dbee/2026-global-investor-survey-jul-2026.pdf",
+    "https://www.booker.senate.gov/imo/media/doc/12172026_sen_bookers_reply_to_121626_response_to_112526preserverationrequestfinal.pdf",
+    "https://www.cisco.com/c/dam/en/us/solutions/artificial-intelligence/the-impact-of-agentic-ai-on-network-operations.pdf",
+    "https://www.dol.gov/sites/dolgov/files/ETA/advisories/TEN/2026/TEN%2005-26/TEN%2005-26%201.pdf",
+    "https://www.hibob.com/wp-content/uploads/HiBob_2026-report_AI-maturity-benchmarks-and-where-the-workforce-stand.pdf",
+    "https://www.mckinsey.com/~/media/mckinsey/business%20functions/people%20and%20organizational%20performance/our%20insights/the%20state%20of%20organizations/2026/the-state-of-organizations-2026.pdf",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000038/a2026-annualxreportxwebxfi.pdf",
+    "https://www.umassmed.edu/globalassets/human-resources/documents/compensation/job-families/it-job-family-career-ladder-matrix_software-engineer.pdf"
+  ],
+  "tests": {
+    "localScriptsPassed": 16,
+    "strictTopicDate": "2026-12-27",
+    "strictTopicPassed": true
+  },
+  "limitations": [
+    "HTTP可用性不等于全部交互已验证",
+    "通用模板筛查不能认定其余卡均已全文精读",
+    "公网检查发生于提交前；部署状态由任务最终结果提供"
+  ]
+}
