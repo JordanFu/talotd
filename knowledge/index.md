@@ -1,7 +1,7 @@
 # AI 组织设计知识库 — 索引
 
 > 按 Karpathy LLM Wiki 模式维护 · LLM 负责更新 · 人类负责审核
-> 最后更新: 2026-12-28
+> 最后更新: 2026-12-29
 
 ---
 
@@ -324,6 +324,7 @@
 | [1225733867](wiki/pdf-source-static-cninfo-com-cn-1225733867.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [1225733906](wiki/pdf-source-static-cninfo-com-cn-1225733906.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [1225740023](wiki/pdf-source-static-cninfo-com-cn-1225740023.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
+| [1225740256](wiki/pdf-source-static-cninfo-com-cn-1225740256.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [1225741636](wiki/pdf-source-static-cninfo-com-cn-1225741636.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 2 次 |
 | [1225747548](wiki/pdf-source-static-cninfo-com-cn-1225747548.md) | static.cninfo.com.cn | AI组织设计 | 待评估：需精读后确定 | 已下载原文，引用 1 次 |
 | [688568 20261128 D8CD](wiki/pdf-source-static-sse-com-cn-688568-20261128-d8cd.md) | static.sse.com.cn | AI组织设计 | 待评估：需精读后确定 | 已索引待重试，引用 1 次 |

@@ -32,3 +32,6 @@ L2公司一手披露，仅支持合作范围与约束边界。没有人员、汇
 ## 被引用位置
 
 - `daily/2026-12-28.md:8`：地平线港交所公告
+- `specials/ai-org-talent-mechanism/2026-12-28/00-overview.md:31`：签署五年框架
+- `specials/ai-org-talent-mechanism/2026-12-28/01-flat-organization.md:78`：F7–F8 [地平线港交所公告](#page=3)，12/27，前两页核合作范围，第 3 页核交易边界；[18:32 智通公开报道](https://cn.investing.com/news/stock-market-news/article-3728729)用于校时，L2，同根。
+- `specials/ai-org-talent-mechanism/2026-12-28/03-job-family-career-architecture.md:77`：地平线港交所公告
