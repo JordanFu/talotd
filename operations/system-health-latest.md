@@ -1,6 +1,6 @@
 # 系统健康状态
 
-> 自动生成：2026-12-28T23:28:42.113Z
+> 自动生成：2026-12-29T01:45:20.109Z
 
 ## 一眼判断
 
@@ -14,7 +14,7 @@
 
 ## 情报流状态
 
-- 最新日期：2026-12-28
+- 最新日期：2026-12-29
 - 今日卡片数：9
 - 今日新增事实：6
 - 旧线复核 / Context：1
@@ -42,8 +42,8 @@
 
 ## 自动化状态
 
-- 信息库当日交付：scheduled
-- 信息库线上内容一致：未确认
+- 信息库当日交付：published
+- 信息库线上内容一致：已核对
 - 信息库交付截止：北京时间 11:30；告警不等于内容补跑完成。
 - 本地正式任务：scheduled
 - GitHub Actions 角色：fallback-only
@@ -68,12 +68,10 @@
 ## 当前问题
 
 - ✅ 无 P0 fail。
-- ⚠️ 最新日期同一子主题超过 40%：67%；需要关注广谱雷达覆盖。
 - ⚠️ external link not hard-checked in Phase 1
 - ⚠️ external link not hard-checked in Phase 1
 - ⚠️ knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。
 - ⚠️ external link not hard-checked in Phase 1
-- ⚠️ 信息库交付待核验：scheduled
 - ⚠️ 信息库质量为 warn
 - ⚠️ 专题研究状态为 warn
 - ⚠️ 专题待正式重跑 30 天
