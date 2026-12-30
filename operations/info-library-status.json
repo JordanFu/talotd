@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:12:44.016Z",
+  "generatedAt": "2026-12-30T17:47:16.145Z",
   "module": "info-feed",
   "qualityStatus": "pass",
   "latestDate": "2026-12-30",
@@ -421,7 +421,7 @@
     "digestLatestDate": "2026-12-30",
     "latestScanDate": "2026-12-30",
     "freshnessStatus": "pass",
-    "ageDays": 0,
+    "ageDays": 1,
     "maxAgeDays": 1,
     "latestScanUrl": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-30.html",
     "publicMirrorUrl": "https://jordanfu.github.io/org-intelligence-info/",
@@ -1093,9 +1093,9 @@
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-30T01:51:33.208Z",
+    "checkedAt": "2026-12-30T08:12:52.529Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 7126,
+    "firstPartyChecked": 7095,
     "externalWarnings": 16,
     "brokenCount": 0,
     "publicScanBridge": [
