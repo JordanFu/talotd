@@ -9875,6 +9875,54 @@
         "static.cninfo.com.cn"
       ],
       "originalUrl": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740256.PDF"
+    },
+    {
+      "id": "p279",
+      "title": "Challenger Report November 2026",
+      "originalTitle": "Challenger Report November 2026",
+      "author": "challengergray.com",
+      "publisher": "challengergray.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-30",
+      "description": "Challenger Report November 2026 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-challengergray-com-challenger-report-november-2026.md",
+      "rawFile": "./knowledge/raw/challengergray-com-challenger-report-november-2026.pdf",
+      "fileName": "challengergray-com-challenger-report-november-2026.pdf",
+      "fileSize": "720798 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "challengergray.com"
+      ],
+      "originalUrl": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf"
+    },
+    {
+      "id": "p280",
+      "title": "Letter from Senator Sanders to AI CEOs",
+      "originalTitle": "Letter from Senator Sanders to AI CEOs",
+      "author": "sanders.senate.gov",
+      "publisher": "sanders.senate.gov",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-30",
+      "description": "Letter from Senator Sanders to AI CEOs 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-sanders-senate-gov-letter-from-senator-sanders-to-ai-ceos.md",
+      "rawFile": "",
+      "fileName": "sanders-senate-gov-letter-from-senator-sanders-to-ai-ceos.pdf",
+      "fileSize": "download pending",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "sanders.senate.gov"
+      ],
+      "originalUrl": "https://www.sanders.senate.gov/wp-content/uploads/Letter-from-Senator-Sanders-to-AI-CEOs.pdf"
     }
   ]
 }
