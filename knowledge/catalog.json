@@ -9923,6 +9923,54 @@
         "sanders.senate.gov"
       ],
       "originalUrl": "https://www.sanders.senate.gov/wp-content/uploads/Letter-from-Senator-Sanders-to-AI-CEOs.pdf"
+    },
+    {
+      "id": "p281",
+      "title": "Gateway Packaging Company ProAmpac WARN Kansas City",
+      "originalTitle": "Gateway Packaging Company ProAmpac WARN Kansas City",
+      "author": "content.govdelivery.com",
+      "publisher": "content.govdelivery.com",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-31",
+      "description": "Gateway Packaging Company ProAmpac WARN Kansas City 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-content-govdelivery-com-gateway-packaging-company-proampac-warn-kansas-city.md",
+      "rawFile": "./knowledge/raw/content-govdelivery-com-gateway-packaging-company-proampac-warn-kansas-city.pdf",
+      "fileName": "content-govdelivery-com-gateway-packaging-company-proampac-warn-kansas-city.pdf",
+      "fileSize": "277408 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "content.govdelivery.com"
+      ],
+      "originalUrl": "https://content.govdelivery.com/attachments/MODHEWD/2026/11/23/file_attachments/3868268/Gateway%20Packaging%20Company-ProAmpac%20WARN%20-%20Kansas%20City.pdf"
+    },
+    {
+      "id": "p282",
+      "title": "proposed stipulated judgment",
+      "originalTitle": "proposed stipulated judgment",
+      "author": "oag.ca.gov",
+      "publisher": "oag.ca.gov",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2026-12-31",
+      "description": "proposed stipulated judgment 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-oag-ca-gov-proposed-stipulated-judgment.md",
+      "rawFile": "./knowledge/raw/oag-ca-gov-proposed-stipulated-judgment.pdf",
+      "fileName": "oag-ca-gov-proposed-stipulated-judgment.pdf",
+      "fileSize": "894224 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "oag.ca.gov"
+      ],
+      "originalUrl": "https://oag.ca.gov/system/files/attachments/press-docs/proposed-stipulated-judgment.pdf"
     }
   ]
 }
