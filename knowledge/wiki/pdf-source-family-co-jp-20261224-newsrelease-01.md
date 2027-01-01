@@ -53,6 +53,10 @@ status: 已下载原始PDF，已生成结构化初筛卡片
 
 - `specials/ai-org-talent-mechanism/2026-12-25/01-flat-organization.md:17`：全家公司原件 S7
 - `specials/ai-org-talent-mechanism/2026-12-25/01-flat-organization.md:72`：公告 PDF 含第 15–17 页附图
+- `specials/ai-org-talent-mechanism/weekly/2026-W53-detailed.md:243`：17页原PDF
+- `specials/ai-org-talent-mechanism/weekly/2026-W53.md:243`：17页原PDF
+- `specials/ai-org-talent-mechanism/weekly/latest-detailed.md:243`：17页原PDF
+- `specials/ai-org-talent-mechanism/weekly/latest.md:243`：17页原PDF
 
 ## 后续精读任务
 

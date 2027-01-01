@@ -43,5 +43,3 @@ AI让当前产出更好，并不保证员工形成持久能力；组织需同时
 - `specials/ai-org-talent-mechanism/2026-12-23/02-talent-density.md:71`：[S6] [微软研究综述的组织章节：Gap 教学比较](#page=39)，已有补读，非本日新事件。
 - `specials/ai-org-talent-mechanism/weekly/2026-W52-detailed.md:259`：S18 [Microsoft New Future of Work 2026，Gap教学比较](#page=39)：研究综述，L2限所列比较与方法边界；晨库12/22补读，12/25回核相关页，未声称全文精读。
 - `specials/ai-org-talent-mechanism/weekly/2026-W52.md:259`：S18 [Microsoft New Future of Work 2026，Gap教学比较](#page=39)：研究综述，L2限所列比较与方法边界；晨库12/22补读，12/25回核相关页，未声称全文精读。
-- `specials/ai-org-talent-mechanism/weekly/latest-detailed.md:259`：S18 [Microsoft New Future of Work 2026，Gap教学比较](#page=39)：研究综述，L2限所列比较与方法边界；晨库12/22补读，12/25回核相关页，未声称全文精读。
-- `specials/ai-org-talent-mechanism/weekly/latest.md:259`：S18 [Microsoft New Future of Work 2026，Gap教学比较](#page=39)：研究综述，L2限所列比较与方法边界；晨库12/22补读，12/25回核相关页，未声称全文精读。

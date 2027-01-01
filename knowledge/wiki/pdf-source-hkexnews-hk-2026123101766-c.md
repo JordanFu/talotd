@@ -52,6 +52,7 @@ status: 已下载原始PDF，已生成结构化初筛卡片
 ## 被引用位置
 
 - `daily/2027-01-01.md:8`：美团任职公告
+- `specials/ai-org-talent-mechanism/weekly/2026-W53-evidence.md:135`：任职公告
 
 ## 后续精读任务
 
