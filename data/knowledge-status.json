@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-31T20:39:01.738Z",
+  "generatedAt": "2027-01-01T01:45:47.245Z",
   "module": "knowledge-base",
   "qualityStatus": "warn",
   "latestCatalogDate": "2027-01-01",
   "counts": {
-    "reports": 388,
+    "reports": 392,
     "knowledgeSources": 3,
     "sourceTypes": {
       "industry": 73,
       "academic": 33,
       "consulting": 21,
-      "media": 182,
+      "media": 186,
       "concept": 10,
       "public-safe-synthesis": 11,
       "internal": 12,
@@ -106,28 +106,15 @@
     }
   ],
   "warnings": [
-    "knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。",
-    "external link not hard-checked in Phase 1"
+    "knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。"
   ],
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2026-12-31T20:39:02.163Z",
-    "qualityStatus": "warn",
-    "firstPartyChecked": 7154,
-    "externalWarnings": 24,
-    "brokenCount": 0,
-    "publicScanBridge": [
-      {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2026-12-31.html"
-      },
-      {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/"
-      }
-    ]
+    "checkedAt": null,
+    "qualityStatus": "pending",
+    "firstPartyChecked": 0,
+    "externalWarnings": 0,
+    "brokenCount": 0
   }
 }
