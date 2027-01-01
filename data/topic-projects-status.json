@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:41:31.898Z",
+  "generatedAt": "2027-01-01T18:19:10.977Z",
   "module": "topic-projects",
   "project": {
     "id": "ai-org-talent-mechanism",
@@ -8,11 +8,12 @@
   },
   "qualityStatus": "warn",
   "latestFormalDate": "2026-12-28",
-  "latestAnyDate": "2027-01-01",
-  "today": "2027-01-01",
+  "latestAnyDate": "2027-01-02",
+  "today": "2027-01-02",
   "todayStatus": "scheduled",
   "latestStatus": "scheduled",
   "pendingRerunDates": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",
@@ -49,7 +50,7 @@
   ],
   "statusCounts": {
     "scheduled": 1,
-    "fallback": 33,
+    "fallback": 34,
     "formal": 200
   },
   "statusDefinitions": {
@@ -61,11 +62,63 @@
   },
   "dates": [
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "status": "scheduled",
       "isFormal": false,
       "isFallback": false,
       "needsRerun": false,
+      "overview": "specials/ai-org-talent-mechanism/2027-01-02/00-overview.html",
+      "overviewMarkdown": "specials/ai-org-talent-mechanism/2027-01-02/00-overview.md",
+      "index": "specials/ai-org-talent-mechanism/2027-01-02/index.html",
+      "topicReports": [
+        {
+          "title": "overview",
+          "markdown": "specials/ai-org-talent-mechanism/2027-01-02/00-overview.md",
+          "html": "specials/ai-org-talent-mechanism/2027-01-02/00-overview.html",
+          "exists": true
+        },
+        {
+          "title": "flat-organization",
+          "markdown": "specials/ai-org-talent-mechanism/2027-01-02/01-flat-organization.md",
+          "html": "specials/ai-org-talent-mechanism/2027-01-02/01-flat-organization.html",
+          "exists": true
+        },
+        {
+          "title": "talent-density",
+          "markdown": "specials/ai-org-talent-mechanism/2027-01-02/02-talent-density.md",
+          "html": "specials/ai-org-talent-mechanism/2027-01-02/02-talent-density.html",
+          "exists": true
+        },
+        {
+          "title": "job-family-career-architecture",
+          "markdown": "specials/ai-org-talent-mechanism/2027-01-02/03-job-family-career-architecture.md",
+          "html": "specials/ai-org-talent-mechanism/2027-01-02/03-job-family-career-architecture.html",
+          "exists": true
+        },
+        {
+          "title": "promotion-system",
+          "markdown": "specials/ai-org-talent-mechanism/2027-01-02/04-promotion-system.md",
+          "html": "specials/ai-org-talent-mechanism/2027-01-02/04-promotion-system.html",
+          "exists": true
+        }
+      ],
+      "missingRequired": [],
+      "hasFormalEntry": true,
+      "qualityGate": {
+        "path": "specials/ai-org-talent-mechanism/quality/2027-01-02.md",
+        "status": "warn-or-unknown"
+      },
+      "qualityIssues": [
+        "正文包含兜底/非决策稿/待正式重跑关键词",
+        "未到今日 18:00 正式自动化运行时间；现有内容仅作状态记录"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "status": "fallback",
+      "isFormal": false,
+      "isFallback": true,
+      "needsRerun": true,
       "overview": "specials/ai-org-talent-mechanism/2027-01-01/00-overview.html",
       "overviewMarkdown": "specials/ai-org-talent-mechanism/2027-01-01/00-overview.md",
       "index": "specials/ai-org-talent-mechanism/2027-01-01/index.html",
@@ -108,8 +161,7 @@
         "status": "warn-or-unknown"
       },
       "qualityIssues": [
-        "正文包含兜底/非决策稿/待正式重跑关键词",
-        "未到今日 18:00 正式自动化运行时间；现有内容仅作状态记录"
+        "正文包含兜底/非决策稿/待正式重跑关键词"
       ]
     },
     {
@@ -11598,9 +11650,9 @@
   ],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2027-01-01T08:41:41.990Z",
+    "checkedAt": "2027-01-01T18:19:20.030Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 7163,
+    "firstPartyChecked": 7189,
     "externalWarnings": 30,
     "brokenCount": 0,
     "publicScanBridge": [

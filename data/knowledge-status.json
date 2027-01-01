@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T08:41:41.488Z",
+  "generatedAt": "2027-01-01T18:19:19.582Z",
   "module": "knowledge-base",
   "qualityStatus": "warn",
-  "latestCatalogDate": "2027-01-01",
+  "latestCatalogDate": "2027-01-02",
   "counts": {
     "reports": 392,
     "knowledgeSources": 3,
@@ -112,9 +112,9 @@
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2027-01-01T08:41:41.990Z",
+    "checkedAt": "2027-01-01T18:19:20.030Z",
     "qualityStatus": "warn",
-    "firstPartyChecked": 7163,
+    "firstPartyChecked": 7189,
     "externalWarnings": 30,
     "brokenCount": 0,
     "publicScanBridge": [
