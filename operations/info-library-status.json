@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:44:10.426Z",
+  "generatedAt": "2027-01-02T08:01:27.748Z",
   "module": "info-feed",
   "qualityStatus": "warn",
   "latestDate": "2027-01-02",
@@ -1138,16 +1138,16 @@
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2027-01-01T20:59:49.571Z",
+    "checkedAt": "2027-01-02T01:44:17.412Z",
     "qualityStatus": "warn",
     "firstPartyChecked": 7189,
-    "externalWarnings": 30,
+    "externalWarnings": 34,
     "brokenCount": 0,
     "publicScanBridge": [
       {
         "ok": true,
         "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2027-01-01.html"
+        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2027-01-02.html"
       },
       {
         "ok": true,
