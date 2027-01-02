@@ -10067,6 +10067,78 @@
         "www1.hkexnews.hk"
       ],
       "originalUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123101810_c.pdf"
+    },
+    {
+      "id": "p287",
+      "title": "104 0538",
+      "originalTitle": "104 0538",
+      "author": "ilga.gov",
+      "publisher": "ilga.gov",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2027-01-02",
+      "description": "104 0538 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-ilga-gov-104-0538.md",
+      "rawFile": "",
+      "fileName": "ilga-gov-104-0538.pdf",
+      "fileSize": "download pending",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "ilga.gov"
+      ],
+      "originalUrl": "https://ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0538.pdf"
+    },
+    {
+      "id": "p288",
+      "title": "LCO Letter to Employers New Laws 2027",
+      "originalTitle": "LCO Letter to Employers New Laws 2027",
+      "author": "dir.ca.gov",
+      "publisher": "dir.ca.gov",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2027-01-02",
+      "description": "LCO Letter to Employers New Laws 2027 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-dir-ca-gov-lco-letter-to-employers-new-laws-2027.md",
+      "rawFile": "./knowledge/raw/dir-ca-gov-lco-letter-to-employers-new-laws-2027.pdf",
+      "fileName": "dir-ca-gov-lco-letter-to-employers-new-laws-2027.pdf",
+      "fileSize": "473443 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "dir.ca.gov"
+      ],
+      "originalUrl": "https://www.dir.ca.gov/DLSE/LCO-Letter-to-Employers-New-Laws-2027.pdf"
+    },
+    {
+      "id": "p289",
+      "title": "USCOURTS cand 5 26 cv 13201 0",
+      "originalTitle": "USCOURTS cand 5 26 cv 13201 0",
+      "author": "govinfo.gov",
+      "publisher": "govinfo.gov",
+      "sourceType": "media",
+      "topics": [
+        "AI组织设计"
+      ],
+      "date": "",
+      "uploadDate": "2027-01-02",
+      "description": "USCOURTS cand 5 26 cv 13201 0 已作为日报/周报 PDF 证据源入库，当前需要完成结构化精读后再进入结论层。 关注重点：AI组织设计。相关性：待评估：需精读后确定。",
+      "summaryFile": "./knowledge/wiki/pdf-source-govinfo-gov-uscourts-cand-5-26-cv-13201-0.md",
+      "rawFile": "./knowledge/raw/govinfo-gov-uscourts-cand-5-26-cv-13201-0.pdf",
+      "fileName": "govinfo-gov-uscourts-cand-5-26-cv-13201-0.pdf",
+      "fileSize": "641192 bytes",
+      "tags": [
+        "PDF自动入库",
+        "AI组织设计",
+        "govinfo.gov"
+      ],
+      "originalUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-5_26-cv-13201/pdf/USCOURTS-cand-5_26-cv-13201-0.pdf"
     }
   ]
 }

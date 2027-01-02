@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2027-01-01T20:59:49.168Z",
+  "generatedAt": "2027-01-02T01:44:41.292Z",
   "module": "knowledge-base",
   "qualityStatus": "warn",
   "latestCatalogDate": "2027-01-02",
   "counts": {
-    "reports": 392,
+    "reports": 395,
     "knowledgeSources": 3,
     "sourceTypes": {
       "industry": 73,
       "academic": 33,
       "consulting": 21,
-      "media": 186,
+      "media": 189,
       "concept": 10,
       "public-safe-synthesis": 11,
       "internal": 12,
@@ -52,7 +52,7 @@
       ]
     }
   ],
-  "pdfRetryCount": 24,
+  "pdfRetryCount": 25,
   "pdfRetrySample": [
     {
       "id": "manual-guidewire-wsib-26606",
@@ -106,28 +106,15 @@
     }
   ],
   "warnings": [
-    "knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。",
-    "external link not hard-checked in Phase 1"
+    "knowledge/catalog.json 的 reports 存在 4 组重复 summaryFile。"
   ],
   "criticalIssues": [],
   "brokenLinks": [],
   "links": {
-    "checkedAt": "2027-01-01T20:59:49.571Z",
-    "qualityStatus": "warn",
-    "firstPartyChecked": 7189,
-    "externalWarnings": 30,
-    "brokenCount": 0,
-    "publicScanBridge": [
-      {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/daily-log/2027-01-01.html"
-      },
-      {
-        "ok": true,
-        "status": 200,
-        "url": "https://jordanfu.github.io/org-intelligence-info/"
-      }
-    ]
+    "checkedAt": null,
+    "qualityStatus": "pending",
+    "firstPartyChecked": 0,
+    "externalWarnings": 0,
+    "brokenCount": 0
   }
 }
